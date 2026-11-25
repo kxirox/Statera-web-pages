@@ -105,6 +105,7 @@ function sitemap(lastmods) {
   }
   const items = [];
   for (const name of pageNames()) {
+    if (/<meta name="robots" content="noindex/.test(read(path.join(SRC, 'pages', name)))) continue;
     const m = meta[name] || { changefreq: 'monthly', priority: '0.7' };
     const lastmod = lastmods[name] || m.lastmod || new Date().toISOString().slice(0, 10);
     const xl = LANGS.map(l => `    <xhtml:link rel="alternate" hreflang="${l}" href="${pageUrl(name, l)}" />`).join('\n')

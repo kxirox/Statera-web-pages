@@ -1071,6 +1071,78 @@
   "5022130ee0",
   "c75ee72f88"
  ],
+ "desinscription.titre": [
+  "c8adc31197",
+  "f1f73ca0c8"
+ ],
+ "desinscription.description": [
+  "439b64e50e",
+  "d43542f8cc"
+ ],
+ "desinscription.etiquette": [
+  "a2976418a0",
+  "6ed05e720c"
+ ],
+ "desinscription.h1": [
+  "d72d5b959a",
+  "b6a02d0fad"
+ ],
+ "desinscription.intro": [
+  "b72e502744",
+  "4e58595835"
+ ],
+ "desinscription.sans-script": [
+  "ad5bc0fc40",
+  "3b382b470a"
+ ],
+ "desinscription.lien-titre": [
+  "8105c501eb",
+  "7b9788f15b"
+ ],
+ "desinscription.lien-texte": [
+  "d4d725e739",
+  "17961b8b3d"
+ ],
+ "desinscription.lien-bouton": [
+  "6abf4e3dce",
+  "6ba4d24069"
+ ],
+ "desinscription.adresse-titre": [
+  "d4473c4aa8",
+  "f565caa8ee"
+ ],
+ "desinscription.adresse-texte": [
+  "72b0860907",
+  "1b052ddc6a"
+ ],
+ "desinscription.adresse-label": [
+  "e0edc016bd",
+  "394c802657"
+ ],
+ "desinscription.adresse-bouton": [
+  "fc17dc8f8d",
+  "789604ced4"
+ ],
+ "desinscription.fait-lien": [
+  "934175ac6b",
+  "c99d07628d"
+ ],
+ "desinscription.fait-adresse": [
+  "02139fafeb",
+  "88eb74bf5b"
+ ],
+ "desinscription.trop": [
+  "495404998a",
+  "ffbb431e36"
+ ],
+ "desinscription.erreur": [
+  "fab1935455",
+  "a2eb8281df"
+ ],
+ "desinscription.note": [
+  "049fc75274",
+  "8f35605814"
+ ],
  "devises.multi-devises-chf-eur-et": [
   "d0a5df2ec3",
   "b30e29accf"
