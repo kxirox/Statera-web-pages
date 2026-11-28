@@ -309,4 +309,116 @@ export default {
     "Web (application web installable, Android, iOS, ordinateur)",
     "Web (installable web app, Android, iOS, desktop)",
   ],
+  "index.pc-etiquette": [
+    "Sur ordinateur",
+    "On a computer",
+  ],
+  "index.pc-titre": [
+    "Où part votre argent ?<br /> <span class=\"g\">Voyez-le en grand.</span>",
+    "Where does your money go?<br /> <span class=\"g\">See it on a big screen.</span>",
+  ],
+  "index.pc-intro": [
+    "Noter ses dépenses, c'est s'en rendre compte. L'application web a une mise en page pour ordinateur : ouvrez app.stateri.fr dans votre navigateur.",
+    "Writing down your expenses is how you notice them. The web app has a layout for computers: open app.stateri.fr in your browser.",
+  ],
+  "index.pc-note": [
+    "Captures avec des données fictives. Cliquez sur une image pour l'agrandir.",
+    "Screenshots show made-up data. Click an image to enlarge it.",
+  ],
+  "index.pc-saisie-image": [
+    "pc-saisie-fr.webp",
+    "pc-add-en.webp",
+  ],
+  "index.pc-saisie-titre": [
+    "Saisie",
+    "Add an expense",
+  ],
+  "index.pc-saisie-texte": [
+    "Notez une dépense et choisissez sa catégorie.",
+    "Record an expense and pick its category.",
+  ],
+  "index.pc-saisie-alt": [
+    "Stateri sur ordinateur : fenêtre pour ajouter une dépense, avec montant, catégorie, compte et date",
+    "Stateri on a computer: window to add an expense, with amount, category, account and date",
+  ],
+  "index.pc-historique-image": [
+    "pc-historique-fr.webp",
+    "pc-history-en.webp",
+  ],
+  "index.pc-historique-titre": [
+    "Historique",
+    "History",
+  ],
+  "index.pc-historique-texte": [
+    "Une ligne par opération, avec recherche et filtres.",
+    "One line per operation, with search and filters.",
+  ],
+  "index.pc-historique-alt": [
+    "Stateri sur ordinateur : historique des opérations en tableau, avec date, libellé, catégorie, compte et montant",
+    "Stateri on a computer: operation history as a table, with date, label, category, account and amount",
+  ],
+  "index.pc-budgets-image": [
+    "pc-budgets-fr.webp",
+    "pc-budgets-en.webp",
+  ],
+  "index.pc-budgets-titre": [
+    "Budgets",
+    "Budgets",
+  ],
+  "index.pc-budgets-texte": [
+    "Un montant par catégorie, et ce qu'il reste ce mois-ci.",
+    "One amount per category, and what is left this month.",
+  ],
+  "index.pc-budgets-alt": [
+    "Stateri sur ordinateur : budgets par catégorie avec barres d'avancement et reste à dépenser",
+    "Stateri on a computer: category budgets with progress bars and the amount left",
+  ],
+  "index.pc-statistiques-image": [
+    "pc-statistiques-fr.webp",
+    "pc-stats-en.webp",
+  ],
+  "index.pc-statistiques-titre": [
+    "Statistiques",
+    "Statistics",
+  ],
+  "index.pc-statistiques-texte": [
+    "La répartition de vos dépenses par catégorie.",
+    "How your spending splits between categories.",
+  ],
+  "index.pc-statistiques-alt": [
+    "Stateri sur ordinateur : deux camemberts, répartition des dépenses et moyenne mensuelle par catégorie",
+    "Stateri on a computer: two pie charts, spending breakdown and monthly average by category",
+  ],
+  "index.pc-previsionnel-image": [
+    "pc-previsionnel-fr.webp",
+    "pc-forecast-en.webp",
+  ],
+  "index.pc-previsionnel-titre": [
+    "Prévisionnel",
+    "Forecast",
+  ],
+  "index.pc-previsionnel-texte": [
+    "Une estimation de votre solde pour les prochains mois.",
+    "An estimate of your balance for the coming months.",
+  ],
+  "index.pc-previsionnel-alt": [
+    "Stateri sur ordinateur : courbe du solde prévu sur trois mois et origine du chiffre",
+    "Stateri on a computer: expected balance curve over three months and where the figure comes from",
+  ],
+  "index.pc-patrimoine-image": [
+    "pc-patrimoine-fr.webp",
+    "pc-net-worth-en.webp",
+  ],
+  "index.pc-patrimoine-titre": [
+    "Patrimoine",
+    "Net worth",
+  ],
+  "index.pc-patrimoine-texte": [
+    "Le total de vos comptes et placements, et son évolution.",
+    "The total of your accounts and investments, and how it changes.",
+  ],
+  "index.pc-patrimoine-alt": [
+    "Stateri sur ordinateur : patrimoine total, courbe d'évolution et répartition par banque",
+    "Stateri on a computer: total net worth, trend curve and breakdown by bank",
+  ],
 };

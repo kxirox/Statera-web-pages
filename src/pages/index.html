@@ -690,6 +690,14 @@
     .trust-item::before { color: var(--gold); }
     .reassurance { background: #efe8d8; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
     footer { background: #15261d; }
+    .pc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 1.75rem; }
+    .pc-item a { display: block; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; background: var(--surface); }
+    .pc-item a:hover { border-color: var(--gold); }
+    .pc-item img { display: block; width: 100%; height: auto; }
+    .pc-item figcaption { margin-top: 0.8rem; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+    .pc-item figcaption strong { display: block; font-family: var(--title); font-size: 1.35rem; font-weight: 600; color: var(--dark); }
+    .pc-note { margin-top: 2rem; text-align: center; font-size: 0.85rem; color: var(--muted); }
+    @media (max-width: 768px) { .pc-grid { grid-template-columns: 1fr; } }
     @media (max-width: 700px) { .nav-cta { display: none; } .footer-links { flex-wrap: wrap; } }
   </style>
 </head>
@@ -874,6 +882,56 @@
         <div class="priv-card-desc">{{index.on-ne-peut-pas-vendre}}</div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ===== SUR ORDINATEUR ===== -->
+<section class="section" id="ordinateur">
+  <div class="section-inner">
+    <div class="section-header fu">
+      <div class="s-tag">{{index.pc-etiquette}}</div>
+      <h2 class="s-title">{{index.pc-titre}}</h2>
+      <p class="s-desc">{{index.pc-intro}}</p>
+    </div>
+    <div class="pc-grid">
+      <figure class="pc-item">
+        <a href="{{index.pc-saisie-image}}" target="_blank" rel="noopener">
+          <img src="{{index.pc-saisie-image}}" alt="{{index.pc-saisie-alt}}" width="1600" height="1000" loading="lazy" />
+        </a>
+        <figcaption><strong>{{index.pc-saisie-titre}}</strong>{{index.pc-saisie-texte}}</figcaption>
+      </figure>
+      <figure class="pc-item">
+        <a href="{{index.pc-historique-image}}" target="_blank" rel="noopener">
+          <img src="{{index.pc-historique-image}}" alt="{{index.pc-historique-alt}}" width="1600" height="1000" loading="lazy" />
+        </a>
+        <figcaption><strong>{{index.pc-historique-titre}}</strong>{{index.pc-historique-texte}}</figcaption>
+      </figure>
+      <figure class="pc-item">
+        <a href="{{index.pc-budgets-image}}" target="_blank" rel="noopener">
+          <img src="{{index.pc-budgets-image}}" alt="{{index.pc-budgets-alt}}" width="1600" height="1000" loading="lazy" />
+        </a>
+        <figcaption><strong>{{index.pc-budgets-titre}}</strong>{{index.pc-budgets-texte}}</figcaption>
+      </figure>
+      <figure class="pc-item">
+        <a href="{{index.pc-statistiques-image}}" target="_blank" rel="noopener">
+          <img src="{{index.pc-statistiques-image}}" alt="{{index.pc-statistiques-alt}}" width="1600" height="1000" loading="lazy" />
+        </a>
+        <figcaption><strong>{{index.pc-statistiques-titre}}</strong>{{index.pc-statistiques-texte}}</figcaption>
+      </figure>
+      <figure class="pc-item">
+        <a href="{{index.pc-previsionnel-image}}" target="_blank" rel="noopener">
+          <img src="{{index.pc-previsionnel-image}}" alt="{{index.pc-previsionnel-alt}}" width="1600" height="1000" loading="lazy" />
+        </a>
+        <figcaption><strong>{{index.pc-previsionnel-titre}}</strong>{{index.pc-previsionnel-texte}}</figcaption>
+      </figure>
+      <figure class="pc-item">
+        <a href="{{index.pc-patrimoine-image}}" target="_blank" rel="noopener">
+          <img src="{{index.pc-patrimoine-image}}" alt="{{index.pc-patrimoine-alt}}" width="1600" height="1000" loading="lazy" />
+        </a>
+        <figcaption><strong>{{index.pc-patrimoine-titre}}</strong>{{index.pc-patrimoine-texte}}</figcaption>
+      </figure>
+    </div>
+    <p class="pc-note">{{index.pc-note}}</p>
   </div>
 </section>
 

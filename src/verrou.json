@@ -2079,6 +2079,118 @@
   "751b746155",
   "42d496b31d"
  ],
+ "index.pc-etiquette": [
+  "7c70e9a010",
+  "2138152c55"
+ ],
+ "index.pc-titre": [
+  "f400bd13db",
+  "133680ccd2"
+ ],
+ "index.pc-intro": [
+  "f06bf79c73",
+  "43deff626f"
+ ],
+ "index.pc-note": [
+  "49231d8008",
+  "133e99bf50"
+ ],
+ "index.pc-saisie-image": [
+  "342a4cc92b",
+  "0dbc543d18"
+ ],
+ "index.pc-saisie-titre": [
+  "3e86f8d789",
+  "528520d60e"
+ ],
+ "index.pc-saisie-texte": [
+  "1ca4c86866",
+  "22f380e8f9"
+ ],
+ "index.pc-saisie-alt": [
+  "9936333285",
+  "d3514ffeeb"
+ ],
+ "index.pc-historique-image": [
+  "51f4718837",
+  "a37c731e8d"
+ ],
+ "index.pc-historique-titre": [
+  "34f3a06a72",
+  "90ccd64974"
+ ],
+ "index.pc-historique-texte": [
+  "c5004e7282",
+  "e6a41ad52a"
+ ],
+ "index.pc-historique-alt": [
+  "f9b7c92be3",
+  "42d60233e6"
+ ],
+ "index.pc-budgets-image": [
+  "b41ef5c1cf",
+  "2452959e9c"
+ ],
+ "index.pc-budgets-titre": [
+  "c13c824248",
+  "c13c824248"
+ ],
+ "index.pc-budgets-texte": [
+  "0bbb696cc4",
+  "2b6cb5a074"
+ ],
+ "index.pc-budgets-alt": [
+  "3309d7235a",
+  "1a01b32766"
+ ],
+ "index.pc-statistiques-image": [
+  "9ee3e5a815",
+  "d55886e330"
+ ],
+ "index.pc-statistiques-titre": [
+  "fdce305a50",
+  "2086b21f8f"
+ ],
+ "index.pc-statistiques-texte": [
+  "82b8d15897",
+  "74e692eeb7"
+ ],
+ "index.pc-statistiques-alt": [
+  "694e7d0f22",
+  "df74dce6b1"
+ ],
+ "index.pc-previsionnel-image": [
+  "f745248104",
+  "b3c00e7fe1"
+ ],
+ "index.pc-previsionnel-titre": [
+  "0995a40774",
+  "528bc4bc38"
+ ],
+ "index.pc-previsionnel-texte": [
+  "24aecc7cf8",
+  "c8bb10afbc"
+ ],
+ "index.pc-previsionnel-alt": [
+  "400732388e",
+  "dc32ef99f4"
+ ],
+ "index.pc-patrimoine-image": [
+  "bdd141a9d6",
+  "5824ec75bd"
+ ],
+ "index.pc-patrimoine-titre": [
+  "808a9d4696",
+  "0ec2a74fcb"
+ ],
+ "index.pc-patrimoine-texte": [
+  "14af6dc7a5",
+  "762f8c2bca"
+ ],
+ "index.pc-patrimoine-alt": [
+  "7cc66b528e",
+  "1ee51aab60"
+ ],
  "installer.installer-stateri-guide-d-installati": [
   "28013152be",
   "4fd82ae4ab"
