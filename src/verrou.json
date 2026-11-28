@@ -3228,8 +3228,8 @@
   "ee8f3a3fc8"
  ],
  "privacy.derniere-mise-a-jour-14": [
-  "28aaf7203d",
-  "2020792a65"
+  "65e726909c",
+  "fdfb1c12d6"
  ],
  "privacy.resume-en-une-phrase": [
   "a8bcbfdaa4",
@@ -3400,8 +3400,8 @@
   "3ac7b3a8e0"
  ],
  "privacy.envoi-les-e-mails-sont": [
-  "ad726c35b9",
-  "c84e5745e4"
+  "371f58c104",
+  "e8e173551e"
  ],
  "privacy.vous-retirez-votre-accord-quand": [
   "0676ffde3b",
@@ -3550,6 +3550,10 @@
  "privacy.vercel-hebergement-de-l-application": [
   "fa1a9d21e9",
   "63406227c0"
+ ],
+ "privacy.brevo-envoi-de-la-lettre": [
+  "3ddb0a3a3b",
+  "1d33197d74"
  ],
  "privacy.github-pages-hebergement-du-site": [
   "41909f0159",

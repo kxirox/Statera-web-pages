@@ -18,8 +18,8 @@ export default {
     "Your data stays<br /><span class=\"g\">with you.</span>",
   ],
   "privacy.derniere-mise-a-jour-14": [
-    "Dernière mise à jour : 14 novembre 2026",
-    "Last updated: November 14, 2026",
+    "Dernière mise à jour : 28 novembre 2026",
+    "Last updated: November 28, 2026",
   ],
   "privacy.resume-en-une-phrase": [
     "Résumé en une phrase",
@@ -190,8 +190,8 @@ export default {
     "<strong>What is recorded:</strong> your choice, the date of that choice and the version of the text displayed at that time, in the same record as the one described above.",
   ],
   "privacy.envoi-les-e-mails-sont": [
-    "<strong>Envoi :</strong> les e-mails sont envoyés par un prestataire d'envoi d'e-mails qui agit pour le compte de Stateri et ne peut utiliser votre adresse à aucune autre fin. Chaque e-mail contient un lien de désinscription.",
-    "<strong>Sending:</strong> the e-mails are sent by an e-mail delivery provider that acts on behalf of Stateri and cannot use your address for any other purpose. Each e-mail contains an unsubscribe link.",
+    "<strong>Envoi :</strong> les e-mails sont envoyés par Brevo (société française), qui agit pour le compte de Stateri dans le cadre d'un accord de traitement des données. Seule votre adresse e-mail lui est transmise. Chaque e-mail contient un lien de désinscription. Les ouvertures et les clics de la lettre sont comptés de façon globale, sans être rattachés à votre adresse.",
+    "<strong>Sending:</strong> the e-mails are sent by Brevo (a French company), which acts on behalf of Stateri under a data processing agreement. Only your e-mail address is passed on to it. Each e-mail contains an unsubscribe link. Opens and clicks of the newsletter are counted globally, without being linked to your address.",
   ],
   "privacy.vous-retirez-votre-accord-quand": [
     "<strong>Vous retirez votre accord quand vous voulez :</strong> en décochant la case dans l'application, par le lien de désinscription de chaque e-mail, ou en écrivant à <a href=\"mailto:contact@stateri.fr\">contact@stateri.fr</a>. Le retrait est aussi simple que l'inscription et n'a aucune incidence sur votre usage de Stateri.",
@@ -340,6 +340,10 @@ export default {
   "privacy.vercel-hebergement-de-l-application": [
     "<strong>Vercel</strong> : hébergement de l'application, échange sécurisé du code d'autorisation Google et mesure d'audience anonymisée (Vercel Analytics).",
     "<strong>Vercel</strong>: hosting of the app, secure exchange of the Google authorization code and anonymized audience measurement (Vercel Analytics).",
+  ],
+  "privacy.brevo-envoi-de-la-lettre": [
+    "<strong>Brevo</strong> : envoi de la lettre d'information, si vous l'avez demandée. Hébergement principal en France et en Belgique ; certains de ses propres prestataires sont américains, avec les garanties prévues par le RGPD (<a href=\"https://www.brevo.com/legal/termsofuse/\" target=\"_blank\" rel=\"noopener\">détail chez Brevo →</a>).",
+    "<strong>Brevo</strong>: sending of the newsletter, if you asked for it. Main hosting in France and Belgium; some of its own providers are American, with the safeguards required by the GDPR (<a href=\"https://www.brevo.com/legal/termsofuse/\" target=\"_blank\" rel=\"noopener\">details at Brevo →</a>).",
   ],
   "privacy.github-pages-hebergement-du-site": [
     "<strong>GitHub Pages</strong> : hébergement du site vitrine.",
