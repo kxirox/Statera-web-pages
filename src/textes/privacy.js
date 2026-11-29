@@ -178,12 +178,12 @@ export default {
     "Newsletter (optional)",
   ],
   "privacy.dans-l-application-sur-l": [
-    "Dans l'application, sur l'écran <em>Connexion &amp; sauvegarde</em>, une case <strong>décochée par défaut</strong> vous permet de recevoir, de temps en temps, des nouvelles de Stateri (nouveautés, améliorations) à l'adresse e-mail de votre compte Google. Se connecter à Google ne vous inscrit jamais : seule cette case compte.",
-    "In the app, on the <em>Sign-in &amp; backup</em> screen, a box that is <strong>unchecked by default</strong> lets you receive news about Stateri from time to time (new features, improvements) at the e-mail address of your Google account. Signing in with Google never subscribes you: only this box counts.",
+    "Vous pouvez recevoir, de temps en temps, des nouvelles de Stateri (nouveautés, améliorations) à l'adresse e-mail de votre compte Google. Deux façons de le demander dans l'application : cocher la case de l'écran <em>Connexion &amp; sauvegarde</em>, <strong>décochée par défaut</strong>, ou répondre oui à la question <em>Recevoir des nouvelles de Stateri</em>, posée une seule fois après une sauvegarde sur Google Drive. Se connecter à Google ne vous inscrit jamais : seul l'un de ces deux gestes compte.",
+    "You can receive news about Stateri from time to time (new features, improvements) at the e-mail address of your Google account. There are two ways to ask for it in the app: tick the box on the <em>Sign-in &amp; backup</em> screen, which is <strong>unchecked by default</strong>, or answer yes to the question <em>Get news from Stateri</em>, asked only once after a backup to Google Drive. Signing in with Google never subscribes you: only one of these two actions counts.",
   ],
   "privacy.base-legale-votre-consentement-artic": [
-    "<strong>Base légale :</strong> votre consentement (article 6.1.a du RGPD), donné en cochant la case.",
-    "<strong>Legal basis:</strong> your consent (Article 6.1.a of the GDPR), given by checking the box.",
+    "<strong>Base légale :</strong> votre consentement (article 6.1.a du RGPD), donné en cochant la case ou en répondant oui à la question.",
+    "<strong>Legal basis:</strong> your consent (Article 6.1.a of the GDPR), given by checking the box or by answering yes to the question.",
   ],
   "privacy.ce-qui-est-enregistre-votre": [
     "<strong>Ce qui est enregistré :</strong> votre choix, la date de ce choix et la version du texte affiché à ce moment-là. Si vous êtes inscrit : la langue de la lettre et un code de désinscription aléatoire. Après un retrait : son origine (application, e-mail ou page du site). Le tout dans la même fiche que celle décrite ci-dessus.",

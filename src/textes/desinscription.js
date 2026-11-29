@@ -42,8 +42,8 @@ export default {
     "Enter your address",
   ],
   "desinscription.adresse-texte": [
-    "Celle du compte Google avec lequel vous avez coché la case.",
-    "The one of the Google account you used when you ticked the box.",
+    "Celle du compte Google utilisé pour vous inscrire.",
+    "The one of the Google account you subscribed with.",
   ],
   "desinscription.adresse-label": [
     "Adresse e-mail",
