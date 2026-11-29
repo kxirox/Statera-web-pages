@@ -421,4 +421,64 @@ export default {
     "Stateri sur ordinateur : patrimoine total, courbe d'évolution et répartition par banque",
     "Stateri on a computer: total net worth, trend curve and breakdown by bank",
   ],
+  "index.jardin-etiquette": [
+    "Jardin financier",
+    "Financial garden",
+  ],
+  "index.jardin-grand-titre": [
+    "Tenir le rythme,<br /> <span class=\"g\">sans culpabiliser.</span>",
+    "Keep it up,<br /> <span class=\"g\">without the guilt.</span>",
+  ],
+  "index.jardin-intro": [
+    "Chaque semaine où vous notez une dépense compte. Votre jardin pousse avec votre régularité.",
+    "Every week you record an expense counts. Your garden grows with your consistency.",
+  ],
+  "index.jardin-jardin-titre": [
+    "Le jardin",
+    "The garden",
+  ],
+  "index.jardin-jardin-texte": [
+    "Vos semaines d'affilée, un défi et votre niveau.",
+    "Your weeks in a row, a challenge and your level.",
+  ],
+  "index.jardin-badges-titre": [
+    "Les badges",
+    "Badges",
+  ],
+  "index.jardin-badges-texte": [
+    "Ils marquent vos progrès. Certains font découvrir l'application.",
+    "They mark your progress. Some help you discover the app.",
+  ],
+  "index.jardin-theme-nuit-titre": [
+    "Nuit minérale",
+    "Mineral night",
+  ],
+  "index.jardin-theme-nuit-texte": [
+    "Un thème sombre de la boutique : 26 semaines d'affilée et 400 points gagnés.",
+    "A dark theme from the shop: 26 weeks in a row and 400 earned points.",
+  ],
+  "index.jardin-jardin-alt": [
+    "Stateri : jardin financier, nombre de semaines d'affilée, défi de la semaine et niveau",
+    "Stateri: financial garden, weeks in a row, weekly challenge and level",
+  ],
+  "index.jardin-badges-alt": [
+    "Stateri : liste des badges de découverte, obtenus ou à obtenir",
+    "Stateri: list of discovery badges, earned or still to earn",
+  ],
+  "index.jardin-theme-nuit-alt": [
+    "Stateri en thème sombre Nuit minérale : écran Patrimoine",
+    "Stateri in the Mineral night dark theme: net worth screen",
+  ],
+  "index.jardin-jardin-image": [
+    "tel-jardin-fr.webp",
+    "tel-jardin-en.webp",
+  ],
+  "index.jardin-badges-image": [
+    "tel-badges-fr.webp",
+    "tel-badges-en.webp",
+  ],
+  "index.jardin-theme-nuit-image": [
+    "tel-theme-nuit-fr.webp",
+    "tel-theme-nuit-en.webp",
+  ],
 };

@@ -694,6 +694,11 @@
     .pc-note { margin-top: 2rem; text-align: center; font-size: 0.85rem; color: var(--muted); }
     @media (max-width: 768px) { .pc-grid { grid-template-columns: 1fr; } }
     @media (max-width: 700px) { .nav-cta { display: none; } .footer-links { flex-wrap: wrap; } }
+    .jardin-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 2rem; max-width: 960px; margin: 0 auto; }
+    .jardin-item img.tel { border: 1px solid var(--border); border-radius: 6px; max-width: 280px; }
+    .jardin-item figcaption { max-width: 280px; margin: 0.8rem auto 0; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+    .jardin-item figcaption strong { display: block; font-family: var(--title); font-size: 1.35rem; font-weight: 600; color: var(--dark); }
+    @media (max-width: 768px) { .jardin-grid { grid-template-columns: 1fr; } }
     /* ===== Captures téléphone ===== */
     .hero-mockup-wrap { max-width: 320px; }
     .hero-mockup-bg img { height: auto; }
@@ -961,6 +966,31 @@
           <img class="tel" src="tel-patrimoine-fr.webp" width="780" height="1688" alt="Stateri — Suivi du patrimoine" loading="lazy" />
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== JARDIN ===== -->
+<section class="section" id="jardin">
+  <div class="section-inner">
+    <div class="section-header fu">
+      <div class="s-tag">Jardin financier</div>
+      <h2 class="s-title">Tenir le rythme,<br /> <span class="g">sans culpabiliser.</span></h2>
+      <p class="s-desc">Chaque semaine où vous notez une dépense compte. Votre jardin pousse avec votre régularité.</p>
+    </div>
+    <div class="jardin-grid">
+      <figure class="jardin-item">
+        <img class="tel" loading="lazy" src="tel-jardin-fr.webp" width="780" height="1688" alt="Stateri : jardin financier, nombre de semaines d'affilée, défi de la semaine et niveau" />
+        <figcaption><strong>Le jardin</strong>Vos semaines d'affilée, un défi et votre niveau.</figcaption>
+      </figure>
+      <figure class="jardin-item">
+        <img class="tel" loading="lazy" src="tel-badges-fr.webp" width="780" height="1688" alt="Stateri : liste des badges de découverte, obtenus ou à obtenir" />
+        <figcaption><strong>Les badges</strong>Ils marquent vos progrès. Certains font découvrir l'application.</figcaption>
+      </figure>
+      <figure class="jardin-item">
+        <img class="tel" loading="lazy" src="tel-theme-nuit-fr.webp" width="780" height="1688" alt="Stateri en thème sombre Nuit minérale : écran Patrimoine" />
+        <figcaption><strong>Nuit minérale</strong>Un thème sombre de la boutique : 26 semaines d'affilée et 400 points gagnés.</figcaption>
+      </figure>
     </div>
   </div>
 </section>

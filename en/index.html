@@ -694,6 +694,11 @@
     .pc-note { margin-top: 2rem; text-align: center; font-size: 0.85rem; color: var(--muted); }
     @media (max-width: 768px) { .pc-grid { grid-template-columns: 1fr; } }
     @media (max-width: 700px) { .nav-cta { display: none; } .footer-links { flex-wrap: wrap; } }
+    .jardin-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 2rem; max-width: 960px; margin: 0 auto; }
+    .jardin-item img.tel { border: 1px solid var(--border); border-radius: 6px; max-width: 280px; }
+    .jardin-item figcaption { max-width: 280px; margin: 0.8rem auto 0; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+    .jardin-item figcaption strong { display: block; font-family: var(--title); font-size: 1.35rem; font-weight: 600; color: var(--dark); }
+    @media (max-width: 768px) { .jardin-grid { grid-template-columns: 1fr; } }
     /* ===== Captures téléphone ===== */
     .hero-mockup-wrap { max-width: 320px; }
     .hero-mockup-bg img { height: auto; }
@@ -961,6 +966,31 @@
           <img class="tel" src="/tel-patrimoine-en.webp" width="780" height="1688" alt="Stateri — Net worth tracking" loading="lazy" />
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== JARDIN ===== -->
+<section class="section" id="jardin">
+  <div class="section-inner">
+    <div class="section-header fu">
+      <div class="s-tag">Financial garden</div>
+      <h2 class="s-title">Keep it up,<br /> <span class="g">without the guilt.</span></h2>
+      <p class="s-desc">Every week you record an expense counts. Your garden grows with your consistency.</p>
+    </div>
+    <div class="jardin-grid">
+      <figure class="jardin-item">
+        <img class="tel" loading="lazy" src="/tel-jardin-en.webp" width="780" height="1688" alt="Stateri: financial garden, weeks in a row, weekly challenge and level" />
+        <figcaption><strong>The garden</strong>Your weeks in a row, a challenge and your level.</figcaption>
+      </figure>
+      <figure class="jardin-item">
+        <img class="tel" loading="lazy" src="/tel-badges-en.webp" width="780" height="1688" alt="Stateri: list of discovery badges, earned or still to earn" />
+        <figcaption><strong>Badges</strong>They mark your progress. Some help you discover the app.</figcaption>
+      </figure>
+      <figure class="jardin-item">
+        <img class="tel" loading="lazy" src="/tel-theme-nuit-en.webp" width="780" height="1688" alt="Stateri in the Mineral night dark theme: net worth screen" />
+        <figcaption><strong>Mineral night</strong>A dark theme from the shop: 26 weeks in a row and 400 earned points.</figcaption>
+      </figure>
     </div>
   </div>
 </section>

@@ -2307,6 +2307,66 @@
   "7cc66b528e",
   "1ee51aab60"
  ],
+ "index.jardin-etiquette": [
+  "d3be5a5171",
+  "287dd4c997"
+ ],
+ "index.jardin-grand-titre": [
+  "5e078667c6",
+  "c7d9c8e92b"
+ ],
+ "index.jardin-intro": [
+  "9719eec1f5",
+  "15d4ba892e"
+ ],
+ "index.jardin-jardin-titre": [
+  "c709219f2d",
+  "c63590b07d"
+ ],
+ "index.jardin-jardin-texte": [
+  "2d771466f8",
+  "04552546e6"
+ ],
+ "index.jardin-badges-titre": [
+  "2a24124e78",
+  "2c578dc888"
+ ],
+ "index.jardin-badges-texte": [
+  "8a96460a34",
+  "697fa6cce4"
+ ],
+ "index.jardin-theme-nuit-titre": [
+  "55f9182ca6",
+  "caa633decd"
+ ],
+ "index.jardin-theme-nuit-texte": [
+  "23d519d214",
+  "b52985014c"
+ ],
+ "index.jardin-jardin-alt": [
+  "2a79a65bc9",
+  "3b079e1a14"
+ ],
+ "index.jardin-badges-alt": [
+  "52ef9fed7c",
+  "31f663edf4"
+ ],
+ "index.jardin-theme-nuit-alt": [
+  "8fd2c922c5",
+  "02b487172a"
+ ],
+ "index.jardin-jardin-image": [
+  "8369ead514",
+  "e8cb1ff4da"
+ ],
+ "index.jardin-badges-image": [
+  "46cfdf3df8",
+  "2ad483d73e"
+ ],
+ "index.jardin-theme-nuit-image": [
+  "e8f5801327",
+  "3089c9568c"
+ ],
  "installer.installer-stateri-guide-d-installati": [
   "28013152be",
   "4fd82ae4ab"

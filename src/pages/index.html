@@ -689,6 +689,11 @@
     .pc-note { margin-top: 2rem; text-align: center; font-size: 0.85rem; color: var(--muted); }
     @media (max-width: 768px) { .pc-grid { grid-template-columns: 1fr; } }
     @media (max-width: 700px) { .nav-cta { display: none; } .footer-links { flex-wrap: wrap; } }
+    .jardin-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 2rem; max-width: 960px; margin: 0 auto; }
+    .jardin-item img.tel { border: 1px solid var(--border); border-radius: 6px; max-width: 280px; }
+    .jardin-item figcaption { max-width: 280px; margin: 0.8rem auto 0; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+    .jardin-item figcaption strong { display: block; font-family: var(--title); font-size: 1.35rem; font-weight: 600; color: var(--dark); }
+    @media (max-width: 768px) { .jardin-grid { grid-template-columns: 1fr; } }
     /* ===== Captures téléphone ===== */
     .hero-mockup-wrap { max-width: 320px; }
     .hero-mockup-bg img { height: auto; }
@@ -955,6 +960,31 @@
           <img class="tel" src="{{commun.tel-patrimoine}}" width="780" height="1688" alt="{{index.stateri-suivi-du-patrimoine}}" loading="lazy" />
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== JARDIN ===== -->
+<section class="section" id="jardin">
+  <div class="section-inner">
+    <div class="section-header fu">
+      <div class="s-tag">{{index.jardin-etiquette}}</div>
+      <h2 class="s-title">{{index.jardin-grand-titre}}</h2>
+      <p class="s-desc">{{index.jardin-intro}}</p>
+    </div>
+    <div class="jardin-grid">
+      <figure class="jardin-item">
+        <img class="tel" loading="lazy" src="{{index.jardin-jardin-image}}" width="780" height="1688" alt="{{index.jardin-jardin-alt}}" />
+        <figcaption><strong>{{index.jardin-jardin-titre}}</strong>{{index.jardin-jardin-texte}}</figcaption>
+      </figure>
+      <figure class="jardin-item">
+        <img class="tel" loading="lazy" src="{{index.jardin-badges-image}}" width="780" height="1688" alt="{{index.jardin-badges-alt}}" />
+        <figcaption><strong>{{index.jardin-badges-titre}}</strong>{{index.jardin-badges-texte}}</figcaption>
+      </figure>
+      <figure class="jardin-item">
+        <img class="tel" loading="lazy" src="{{index.jardin-theme-nuit-image}}" width="780" height="1688" alt="{{index.jardin-theme-nuit-alt}}" />
+        <figcaption><strong>{{index.jardin-theme-nuit-titre}}</strong>{{index.jardin-theme-nuit-texte}}</figcaption>
+      </figure>
     </div>
   </div>
 </section>
