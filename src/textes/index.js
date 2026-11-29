@@ -206,8 +206,8 @@ export default {
     "Explore the different views of the app.",
   ],
   "index.stateri-transactions-et-import-de": [
-    "Stateri — Transactions et import de relevés",
-    "Stateri — Transactions and statement import",
+    "Stateri : historique des opérations",
+    "Stateri: operation history",
   ],
   "index.stateri-statistiques-et-graphiques": [
     "Stateri — Statistiques et graphiques",

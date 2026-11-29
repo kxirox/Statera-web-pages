@@ -186,6 +186,9 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -209,7 +212,7 @@
     </div>
   </div>
   <div class="hero-img">
-    <img src="devises-parametres.png" alt="{{devises.stateri-reglage-de-la-devise}}" />
+    <img class="tel" src="{{commun.tel-devises-comptes}}" width="780" height="1688" alt="{{devises.stateri-reglage-de-la-devise}}" />
   </div>
 </div>
 
@@ -235,7 +238,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="devises-parametres.png" alt="{{devises.stateri-liste-des-comptes-avec}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-devises-comptes}}" width="780" height="1688" alt="{{devises.stateri-liste-des-comptes-avec}}" />
       </div>
     </div>
   </div>
@@ -263,7 +266,7 @@
 
     <div class="zoom-callout">
       <div class="zoom-callout-img">
-        <img src="devises-taux.png" alt="{{devises.stateri-section-taux-de-change}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-devises-taux}}" width="780" height="1688" alt="{{devises.stateri-section-taux-de-change}}" />
       </div>
       <div class="zoom-callout-text">
         <h3> {{devises.le-taux-affiche-dans-les}}</h3>
@@ -296,7 +299,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="devises-historique.png" alt="{{devises.stateri-historique-filtre-sur-compte}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-devises-historique}}" width="780" height="1688" alt="{{devises.stateri-historique-filtre-sur-compte}}" />
       </div>
     </div>
   </div>

@@ -206,6 +206,9 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -229,7 +232,7 @@
     </div>
   </div>
   <div class="hero-img">
-    <img src="recurrences-overview.png" alt="{{recurrences.stateri-liste-des-depenses-recurrent}}" />
+    <img class="tel" src="{{commun.tel-recurrences}}" width="780" height="1688" alt="{{recurrences.stateri-liste-des-depenses-recurrent}}" />
   </div>
 </div>
 
@@ -263,7 +266,7 @@
       </div>
 
       <div class="app-img">
-        <img src="recurrences-form.png" alt="{{recurrences.stateri-formulaire-d-ajout-d}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-recurrences-formulaire}}" width="780" height="1688" alt="{{recurrences.stateri-formulaire-d-ajout-d}}" />
       </div>
     </div>
 
@@ -402,7 +405,7 @@
       </div>
 
       <div class="app-img">
-        <img src="recurrences-frequence.png" alt="{{recurrences.stateri-configuration-de-la-frequenc}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-recurrences-frequence}}" width="780" height="1688" alt="{{recurrences.stateri-configuration-de-la-frequenc}}" />
       </div>
     </div>
   </div>

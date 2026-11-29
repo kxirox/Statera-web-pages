@@ -183,6 +183,9 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -206,7 +209,7 @@
     </div>
   </div>
   <div class="hero-img">
-    <img src="stats-overview.png" alt="{{statistiques.stateri-vue-d-ensemble-de}}" />
+    <img class="tel" src="{{commun.tel-stats}}" width="780" height="1688" alt="{{statistiques.stateri-vue-d-ensemble-de}}" />
   </div>
 </div>
 
@@ -233,13 +236,13 @@
 
       <div>
         <div class="app-img large">
-          <img src="stats-overview.png" alt="{{statistiques.stateri-vue-d-ensemble-statistiques}}" />
+          <img loading="lazy" class="tel" src="{{commun.tel-patrimoine}}" width="780" height="1688" alt="{{statistiques.stateri-vue-d-ensemble-statistiques}}" />
         </div>
 
         <!-- ZOOM 30 JOURS -->
         <div class="zoom-callout" style="margin-top: 1.5rem;">
           <div class="zoom-callout-img">
-            <img src="stats-30jours.png" alt="{{statistiques.bouton-30-jours-glissants-dans}}" />
+            <img loading="lazy" class="tel" src="{{commun.tel-stats-periode}}" width="780" height="1688" alt="{{statistiques.bouton-30-jours-glissants-dans}}" />
           </div>
           <div class="zoom-callout-text">
             <h3> {{statistiques.30-jours-glissants}}</h3>
@@ -259,7 +262,7 @@
     <p class="section-desc">{{statistiques.en-scrollant-dans-l-onglet}}</p>
 
     <div class="full-img">
-      <img src="stats-categories.png" alt="{{statistiques.stateri-histogramme-12-mois-et}}" />
+      <img loading="lazy" class="tel" src="{{commun.tel-stats-tendances}}" width="780" height="1688" alt="{{statistiques.stateri-histogramme-12-mois-et}}" />
     </div>
 
     <div class="two-col" style="margin-top: 3rem;">
@@ -289,7 +292,7 @@
 
     <div class="historique-filtre-grid">
       <div class="app-img historique-filtre-img" style="box-shadow: 0 20px 56px rgba(0,0,0,0.14), 0 6px 18px rgba(0,0,0,0.08);">
-        <img src="stats-historique-filtre.png" alt="{{statistiques.stateri-onglet-historique-filtre-par}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-stats-historique}}" width="780" height="1688" alt="{{statistiques.stateri-onglet-historique-filtre-par}}" />
       </div>
       <div>
         <h3 style="font-size: 1rem; font-weight: 500; margin-bottom: 0.6rem;">{{statistiques.l-historique-s-ouvre-filtre}}</h3>
@@ -321,7 +324,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="stats-sous-categories.png" alt="{{statistiques.stateri-depenses-par-sous-categorie}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-stats-souscategories}}" width="780" height="1688" alt="{{statistiques.stateri-depenses-par-sous-categorie}}" />
       </div>
     </div>
   </div>
@@ -353,7 +356,7 @@
       </div>
 
       <div class="app-img dark-shadow">
-        <img src="stats-solde.png" alt="{{statistiques.stateri-evolution-du-solde-et}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-stats-solde}}" width="780" height="1688" alt="{{statistiques.stateri-evolution-du-solde-et}}" />
       </div>
     </div>
   </div>

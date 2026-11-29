@@ -222,6 +222,9 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -246,7 +249,7 @@
     </div>
   </div>
   <div class="hero-img">
-    <img src="patrimoine-overview.png" alt="Stateri — Onglet Patrimoine, fortune totale nette et Time Freedom" />
+    <img class="tel" src="tel-patrimoine-fr.webp" width="780" height="1688" alt="Stateri — Onglet Patrimoine, fortune totale nette et Time Freedom" />
   </div>
 </div>
 
@@ -272,7 +275,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="patrimoine-overview.png" alt="Stateri — Fortune totale nette avec répartition comptes courants, livrets et investissements" />
+        <img loading="lazy" class="tel" src="tel-patrimoine-fr.webp" width="780" height="1688" alt="Stateri — Fortune totale nette avec répartition comptes courants, livrets et investissements" />
       </div>
     </div>
   </div>
@@ -339,7 +342,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="patrimoine-overview.png" alt="Stateri — Graphique évolution du patrimoine avec filtres 6 mois à Tout" />
+        <img loading="lazy" class="tel" src="tel-patrimoine-evolution-fr.webp" width="780" height="1688" alt="Stateri — Graphique évolution du patrimoine avec filtres 6 mois à Tout" />
       </div>
     </div>
   </div>
@@ -353,7 +356,7 @@
     <p class="section-desc" style="max-width: 680px;">Deux graphiques en donut vous donnent une lecture instantanée de la concentration de votre patrimoine : par établissement bancaire, et par nature d'actifs.</p>
 
     <div class="full-img">
-      <img src="patrimoine-repartition.png" alt="Stateri — Répartition du patrimoine par banque et par type de compte" />
+      <img loading="lazy" class="tel" src="tel-patrimoine-repartition-fr.webp" width="780" height="1688" alt="Stateri — Répartition du patrimoine par banque et par type de compte" />
     </div>
 
     <div class="repartition-boxes">
@@ -389,7 +392,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="patrimoine-investissements.png" alt="Stateri — Investissements par ligne d'actif : ETF, actions, or, crypto" />
+        <img loading="lazy" class="tel" src="tel-patrimoine-placements-fr.webp" width="780" height="1688" alt="Stateri — Investissements par ligne d'actif : ETF, actions, or, crypto" />
       </div>
     </div>
   </div>
@@ -424,7 +427,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="invest-overview.png" alt="Stateri — Onglet Investissements : évolution du portefeuille et métriques globales" />
+        <img loading="lazy" class="tel" src="tel-invest-fr.webp" width="780" height="1688" alt="Stateri — Onglet Investissements : évolution du portefeuille et métriques globales" />
       </div>
     </div>
 
@@ -480,7 +483,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="invest-comptes.png" alt="Stateri — Détail des comptes d'investissement avec XIRR, performance et historique" />
+        <img loading="lazy" class="tel" src="tel-invest-compte-fr.webp" width="780" height="1688" alt="Stateri — Détail des comptes d'investissement avec XIRR, performance et historique" />
       </div>
     </div>
   </div>

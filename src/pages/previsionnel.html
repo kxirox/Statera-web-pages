@@ -203,6 +203,9 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -226,7 +229,7 @@
     </div>
   </div>
   <div class="hero-img">
-    <img src="previsionnel-overview.png" alt="{{previsionnel.stateri-budget-previsionnel-avec-pro}}" />
+    <img class="tel" src="{{commun.tel-previsionnel}}" width="780" height="1688" alt="{{previsionnel.stateri-budget-previsionnel-avec-pro}}" />
   </div>
 </div>
 
@@ -260,7 +263,7 @@
       </div>
 
       <div class="app-img">
-        <img src="previsionnel-projection.png" alt="{{previsionnel.stateri-solde-actuel-et-projection}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-previsionnel-mois}}" width="780" height="1688" alt="{{previsionnel.stateri-solde-actuel-et-projection}}" />
       </div>
     </div>
   </div>
@@ -319,7 +322,7 @@
       </div>
 
       <div class="app-img">
-        <img src="previsionnel-alerte.png" alt="{{previsionnel.stateri-alerte-seuil-dans-le}}" />
+        <img loading="lazy" class="tel" src="{{commun.tel-previsionnel-seuil}}" width="780" height="1688" alt="{{previsionnel.stateri-alerte-seuil-dans-le}}" />
       </div>
     </div>
   </div>

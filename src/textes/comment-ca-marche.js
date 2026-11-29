@@ -126,8 +126,8 @@ export default {
     "No need to fill everything in from the start. Begin with a single account and add the others over time — Stateri adapts to your pace.",
   ],
   "comment-ca-marche.stateri-ajout-d-un-compte": [
-    "Stateri — Ajout d'un compte bancaire et saisie de la première dépense",
-    "Stateri — Adding a bank account and entering the first expense",
+    "Stateri : saisie d'une dépense",
+    "Stateri: adding an expense",
   ],
   "comment-ca-marche.ensuite": [
     "Ensuite",

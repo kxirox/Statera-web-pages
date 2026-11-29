@@ -222,6 +222,9 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -246,7 +249,7 @@
     </div>
   </div>
   <div class="hero-img">
-    <img src="/patrimoine-overview.png" alt="Stateri — Net worth tab, total net worth and Time Freedom" />
+    <img class="tel" src="/tel-patrimoine-en.webp" width="780" height="1688" alt="Stateri — Net worth tab, total net worth and Time Freedom" />
   </div>
 </div>
 
@@ -272,7 +275,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="/patrimoine-overview.png" alt="Stateri — Total net worth with breakdown into checking, savings and investments" />
+        <img loading="lazy" class="tel" src="/tel-patrimoine-en.webp" width="780" height="1688" alt="Stateri — Total net worth with breakdown into checking, savings and investments" />
       </div>
     </div>
   </div>
@@ -339,7 +342,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="/patrimoine-overview.png" alt="Stateri — Net worth evolution chart with filters from 6 months to All" />
+        <img loading="lazy" class="tel" src="/tel-patrimoine-evolution-en.webp" width="780" height="1688" alt="Stateri — Net worth evolution chart with filters from 6 months to All" />
       </div>
     </div>
   </div>
@@ -353,7 +356,7 @@
     <p class="section-desc" style="max-width: 680px;">Two donut charts give you an instant reading of how concentrated your wealth is: by bank, and by type of asset.</p>
 
     <div class="full-img">
-      <img src="/patrimoine-repartition.png" alt="Stateri — Net worth breakdown by bank and by account type" />
+      <img loading="lazy" class="tel" src="/tel-patrimoine-repartition-en.webp" width="780" height="1688" alt="Stateri — Net worth breakdown by bank and by account type" />
     </div>
 
     <div class="repartition-boxes">
@@ -389,7 +392,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="/patrimoine-investissements.png" alt="Stateri — Investments by asset line: ETFs, stocks, gold, crypto" />
+        <img loading="lazy" class="tel" src="/tel-patrimoine-placements-en.webp" width="780" height="1688" alt="Stateri — Investments by asset line: ETFs, stocks, gold, crypto" />
       </div>
     </div>
   </div>
@@ -424,7 +427,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="/invest-overview.png" alt="Stateri — Investments tab: portfolio evolution and overall metrics" />
+        <img loading="lazy" class="tel" src="/tel-invest-en.webp" width="780" height="1688" alt="Stateri — Investments tab: portfolio evolution and overall metrics" />
       </div>
     </div>
 
@@ -480,7 +483,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="/invest-comptes.png" alt="Stateri — Investment account details with XIRR, performance and history" />
+        <img loading="lazy" class="tel" src="/tel-invest-compte-en.webp" width="780" height="1688" alt="Stateri — Investment account details with XIRR, performance and history" />
       </div>
     </div>
   </div>

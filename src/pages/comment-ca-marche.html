@@ -168,6 +168,10 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    .step.reverse .step-img:has(img.tel) { order: 0; }
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -225,7 +229,7 @@
       </div>
     </div>
     <div class="step-img">
-      <img src="screenshot-settings.png" alt="{{comment-ca-marche.stateri-connexion-et-synchronisation}}" />
+      <img class="tel" src="{{commun.tel-connexion}}" width="780" height="1688" alt="{{comment-ca-marche.stateri-connexion-et-synchronisation}}" />
     </div>
   </div>
 
@@ -247,7 +251,7 @@
       </div>
     </div>
     <div class="step-img">
-      <img src="screenshot1.png" alt="{{comment-ca-marche.stateri-ajout-d-un-compte}}" />
+      <img loading="lazy" class="tel" src="{{commun.tel-saisie}}" width="780" height="1688" alt="{{comment-ca-marche.stateri-ajout-d-un-compte}}" />
     </div>
   </div>
 

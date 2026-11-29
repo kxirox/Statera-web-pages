@@ -190,6 +190,9 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -214,7 +217,7 @@
     </div>
   </div>
   <div class="hero-img">
-    <img src="partage-taux.png" alt="Stateri — Taux de contribution par compte bancaire dans les paramètres" />
+    <img class="tel" src="tel-partage-taux-fr.webp" width="780" height="1688" alt="Stateri — Taux de contribution par compte bancaire dans les paramètres" />
   </div>
 </div>
 
@@ -240,7 +243,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="partage-taux.png" alt="Stateri — Taux de contribution par compte : 100% personnel, 50% partagé" />
+        <img loading="lazy" class="tel" src="tel-partage-taux-fr.webp" width="780" height="1688" alt="Stateri — Taux de contribution par compte : 100% personnel, 50% partagé" />
       </div>
     </div>
   </div>
@@ -268,7 +271,7 @@
 
     <div class="zoom-callout">
       <div class="zoom-callout-img">
-        <img src="partage-contributions.png" alt="Stateri — Tableau des contributions mensuelles sur le compte commun" />
+        <img loading="lazy" class="tel" src="tel-partage-contributions-fr.webp" width="780" height="1688" alt="Stateri — Tableau des contributions mensuelles sur le compte commun" />
       </div>
       <div class="zoom-callout-text">
         <h3> Contributions détaillées mois par mois</h3>
@@ -284,7 +287,7 @@
   <div class="section-inner">
     <div class="two-col wide-img-left">
       <div class="app-img large">
-        <img src="partage-toggle.png" alt="Stateri — Boutons Dépenses brutes, Mes dépenses réelles, Ma part dans l'historique" />
+        <img loading="lazy" class="tel" src="tel-partage-vues-fr.webp" width="780" height="1688" alt="Stateri : filtres Dépenses brutes, Mes dépenses réelles, Ma part" />
       </div>
 
       <div>

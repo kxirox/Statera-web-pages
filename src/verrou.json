@@ -500,8 +500,8 @@
   "4dc206b71c"
  ],
  "comment-ca-marche.stateri-ajout-d-un-compte": [
-  "f603f9f8d2",
-  "c470b8ab87"
+  "99002f158b",
+  "326f662445"
  ],
  "comment-ca-marche.ensuite": [
   "421a648aec",
@@ -730,6 +730,122 @@
  "commun.loyer": [
   "e382814870",
   "5c4e6c2789"
+ ],
+ "commun.tel-connexion": [
+  "70f32a06fb",
+  "366fe002cd"
+ ],
+ "commun.tel-devises-comptes": [
+  "10a07e9589",
+  "c84a066387"
+ ],
+ "commun.tel-devises-historique": [
+  "72f5735be8",
+  "20257f408e"
+ ],
+ "commun.tel-devises-taux": [
+  "c895a91dc1",
+  "dd5c660d32"
+ ],
+ "commun.tel-export": [
+  "af875396a6",
+  "2c8f1adc74"
+ ],
+ "commun.tel-historique": [
+  "ca8aa469fd",
+  "4b15c47141"
+ ],
+ "commun.tel-invest": [
+  "a2ab583811",
+  "0fb3dd841a"
+ ],
+ "commun.tel-invest-compte": [
+  "1c7dc9b58b",
+  "758a08bf66"
+ ],
+ "commun.tel-partage-contributions": [
+  "7c9d3f800e",
+  "d84324fd7b"
+ ],
+ "commun.tel-partage-taux": [
+  "7a63f85ec1",
+  "44482b8b7d"
+ ],
+ "commun.tel-partage-vues": [
+  "57122c0ba5",
+  "75ae3723c2"
+ ],
+ "commun.tel-patrimoine": [
+  "2b67709564",
+  "e6b596bf85"
+ ],
+ "commun.tel-patrimoine-evolution": [
+  "1ff336ed3c",
+  "55b5b05beb"
+ ],
+ "commun.tel-patrimoine-placements": [
+  "7cfb6d35cd",
+  "53324439b4"
+ ],
+ "commun.tel-patrimoine-repartition": [
+  "b3bfd55431",
+  "6713748bb1"
+ ],
+ "commun.tel-previsionnel": [
+  "cc18d01cc9",
+  "bc5bc37975"
+ ],
+ "commun.tel-previsionnel-mois": [
+  "35017aae4e",
+  "fc05101049"
+ ],
+ "commun.tel-previsionnel-seuil": [
+  "3c7b83175d",
+  "7496e33325"
+ ],
+ "commun.tel-recurrences": [
+  "763b5b3a0c",
+  "3bb4a03fcd"
+ ],
+ "commun.tel-recurrences-formulaire": [
+  "e731f06cc5",
+  "98766c934b"
+ ],
+ "commun.tel-recurrences-frequence": [
+  "90ec518b02",
+  "b43499bae4"
+ ],
+ "commun.tel-saisie": [
+  "a3ad09f0a1",
+  "ec657a8711"
+ ],
+ "commun.tel-stats": [
+  "a32c897b61",
+  "6882746bde"
+ ],
+ "commun.tel-stats-historique": [
+  "57ddb5a883",
+  "8966d92127"
+ ],
+ "commun.tel-stats-periode": [
+  "7bc8dae711",
+  "a1a7c48ab6"
+ ],
+ "commun.tel-stats-solde": [
+  "ffd6e98a98",
+  "e905a5ec34"
+ ],
+ "commun.tel-stats-souscategories": [
+  "f05af9a94f",
+  "bef76b6448"
+ ],
+ "commun.tel-stats-tendances": [
+  "fefedc2cb3",
+  "d91d5ede11"
+ ],
+ "commun.tel-partage-image": [
+  "c052f1894b",
+  "d928017490"
  ],
  "comparatif.gerer-son-budget-stateri-face": [
   "18fa2a8756",
@@ -1064,8 +1180,8 @@
   "8194627b8b"
  ],
  "devises.stateri-section-taux-de-change": [
-  "04d2fd3558",
-  "45ee922525"
+  "da6e3323a1",
+  "8decb7d2a7"
  ],
  "devises.le-taux-affiche-dans-les": [
   "3a8a04dd91",
@@ -1112,8 +1228,8 @@
   "0bb19b3b8f"
  ],
  "devises.stateri-historique-filtre-sur-compte": [
-  "de43a09880",
-  "650dcd49a4"
+  "30b8fd3949",
+  "b08a1908d3"
  ],
  "devises.coherence-globale": [
   "bd6c3b1049",
@@ -1976,8 +2092,8 @@
   "84dd99cee1"
  ],
  "index.stateri-transactions-et-import-de": [
-  "4e3e6e9310",
-  "40409bd63d"
+  "da267fea4d",
+  "4f43b47b69"
  ],
  "index.stateri-statistiques-et-graphiques": [
   "b639900649",
@@ -2536,8 +2652,8 @@
   "ec4cbbfb28"
  ],
  "partage.stateri-boutons-depenses-brutes-mes": [
-  "d5a4746f35",
-  "260a8d1d34"
+  "bf86eb91d3",
+  "bd568cc053"
  ],
  "partage.onglet-historique-stats": [
   "cefcc520d9",
@@ -4328,8 +4444,8 @@
   "ade620ae73"
  ],
  "statistiques.stateri-vue-d-ensemble-statistiques": [
-  "84cb9a1546",
-  "43f1e581f7"
+  "2bb76a789b",
+  "540a76af67"
  ],
  "statistiques.bouton-30-jours-glissants-dans": [
   "c3435b1930",
@@ -4444,8 +4560,8 @@
   "6ed6fe55bc"
  ],
  "statistiques.stateri-depenses-par-sous-categorie": [
-  "152c77adf1",
-  "e2e7422bdd"
+  "e07dd8667c",
+  "8279dd5041"
  ],
  "statistiques.evolution": [
   "58d5412ae0",

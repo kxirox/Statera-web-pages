@@ -122,8 +122,8 @@ export default {
     "Here: in January 2026, you paid in <strong>2 400 €</strong> vs 3 050 € → a coefficient of <strong>44%</strong>. In February: 1 453 € vs 750 € → <strong>66%</strong>. The coefficient faithfully reflects the reality of each month.",
   ],
   "partage.stateri-boutons-depenses-brutes-mes": [
-    "Stateri — Boutons Dépenses brutes, Mes dépenses réelles, Ma part dans l'historique",
-    "Stateri — Gross expenses, My actual expenses, My share buttons in the history",
+    "Stateri : filtres Dépenses brutes, Mes dépenses réelles, Ma part",
+    "Stateri: Gross expenses, My real expenses and My share filters",
   ],
   "partage.onglet-historique-stats": [
     "Onglet Historique & Stats",

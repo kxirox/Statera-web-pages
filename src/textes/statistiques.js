@@ -74,8 +74,8 @@ export default {
     "<strong>The \"Rolling 30 days\" button</strong> is a flagship feature of Stateri: instead of analyzing the current calendar month (1st to 31st), it calculates your spending over the <strong>exact last 30 days</strong> from today. Ideal for an always up-to-date view of your spending habits.",
   ],
   "statistiques.stateri-vue-d-ensemble-statistiques": [
-    "Stateri — Vue d'ensemble statistiques avec solde et filtres",
-    "Stateri — Statistics overview with balance and filters",
+    "Stateri : variation du solde sur la période choisie",
+    "Stateri: balance change over the chosen period",
   ],
   "statistiques.bouton-30-jours-glissants-dans": [
     "Bouton 30 jours glissants dans Stateri",
@@ -190,8 +190,8 @@ export default {
     "Subcategories are created directly when you enter an expense. For example, the <strong>Shopping</strong> category can contain <strong>Home</strong>, <strong>Tech</strong>, <strong>Clothing</strong>, etc.",
   ],
   "statistiques.stateri-depenses-par-sous-categorie": [
-    "Stateri — Dépenses par sous-catégorie (camembert Shopping)",
-    "Stateri — Spending by subcategory (Shopping pie chart)",
+    "Stateri : dépenses par sous-catégorie (Logement)",
+    "Stateri: spending by subcategory (Housing)",
   ],
   "statistiques.evolution": [
     "Évolution",

@@ -13,7 +13,7 @@
   <meta property="og:description" content="One budget for accounts in euros and Swiss francs: cross-border workers, residents of Switzerland, Revolut or Wise accounts. Each account in its own currency, automatic conversion, data on your device." />
   <meta property="og:url" content="https://stateri.fr/en/budget-euro-franc-suisse.html" />
   <meta property="og:type" content="article" />
-  <meta property="og:image" content="https://stateri.fr/screenshot1.png" />
+  <meta property="og:image" content="https://stateri.fr/tel-apercu-en.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
@@ -267,6 +267,9 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -318,7 +321,7 @@
         </div>
       </div>
       <div class="app-img large">
-        <img src="/devises-parametres.png" alt="Stateri: currency setting (CHF or EUR) for each bank account" />
+        <img class="tel" src="/tel-devises-comptes-en.webp" width="780" height="1688" alt="Stateri: currency setting (CHF or EUR) for each bank account" />
       </div>
     </div>
   </div>
@@ -358,7 +361,7 @@
         </ul>
       </div>
       <div class="app-img large">
-        <img src="/devises-historique.png" alt="Stateri: history of a CHF account with conversion into euros" />
+        <img loading="lazy" class="tel" src="/tel-devises-historique-en.webp" width="780" height="1688" alt="Stateri: history of a CHF account with conversion into euros" />
       </div>
     </div>
   </div>

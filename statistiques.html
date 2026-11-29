@@ -188,6 +188,9 @@
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
+    /* ===== Captures téléphone ===== */
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -212,7 +215,7 @@
     </div>
   </div>
   <div class="hero-img">
-    <img src="stats-overview.png" alt="Stateri — Vue d'ensemble de l'onglet Statistiques" />
+    <img class="tel" src="tel-stats-fr.webp" width="780" height="1688" alt="Stateri — Vue d'ensemble de l'onglet Statistiques" />
   </div>
 </div>
 
@@ -239,13 +242,13 @@
 
       <div>
         <div class="app-img large">
-          <img src="stats-overview.png" alt="Stateri — Vue d'ensemble statistiques avec solde et filtres" />
+          <img loading="lazy" class="tel" src="tel-patrimoine-fr.webp" width="780" height="1688" alt="Stateri : variation du solde sur la période choisie" />
         </div>
 
         <!-- ZOOM 30 JOURS -->
         <div class="zoom-callout" style="margin-top: 1.5rem;">
           <div class="zoom-callout-img">
-            <img src="stats-30jours.png" alt="Bouton 30 jours glissants dans Stateri" />
+            <img loading="lazy" class="tel" src="tel-stats-periode-fr.webp" width="780" height="1688" alt="Bouton 30 jours glissants dans Stateri" />
           </div>
           <div class="zoom-callout-text">
             <h3> 30 jours glissants</h3>
@@ -265,7 +268,7 @@
     <p class="section-desc">En scrollant dans l'onglet Statistiques, vous accédez à deux graphiques complémentaires : l'histogramme des 12 derniers mois et le camembert de répartition des dépenses sur la période.</p>
 
     <div class="full-img">
-      <img src="stats-categories.png" alt="Stateri — Histogramme 12 mois et camembert des dépenses par catégorie" />
+      <img loading="lazy" class="tel" src="tel-stats-tendances-fr.webp" width="780" height="1688" alt="Stateri — Histogramme 12 mois et camembert des dépenses par catégorie" />
     </div>
 
     <div class="two-col" style="margin-top: 3rem;">
@@ -295,7 +298,7 @@
 
     <div class="historique-filtre-grid">
       <div class="app-img historique-filtre-img" style="box-shadow: 0 20px 56px rgba(0,0,0,0.14), 0 6px 18px rgba(0,0,0,0.08);">
-        <img src="stats-historique-filtre.png" alt="Stateri — Onglet Historique filtré par catégorie" />
+        <img loading="lazy" class="tel" src="tel-stats-historique-fr.webp" width="780" height="1688" alt="Stateri — Onglet Historique filtré par catégorie" />
       </div>
       <div>
         <h3 style="font-size: 1rem; font-weight: 500; margin-bottom: 0.6rem;">L'historique s'ouvre filtré sur votre catégorie</h3>
@@ -327,7 +330,7 @@
       </div>
 
       <div class="app-img large">
-        <img src="stats-sous-categories.png" alt="Stateri — Dépenses par sous-catégorie (camembert Shopping)" />
+        <img loading="lazy" class="tel" src="tel-stats-souscategories-fr.webp" width="780" height="1688" alt="Stateri : dépenses par sous-catégorie (Logement)" />
       </div>
     </div>
   </div>
@@ -359,7 +362,7 @@
       </div>
 
       <div class="app-img dark-shadow">
-        <img src="stats-solde.png" alt="Stateri — Évolution du solde et top catégories" />
+        <img loading="lazy" class="tel" src="tel-stats-solde-fr.webp" width="780" height="1688" alt="Stateri — Évolution du solde et top catégories" />
       </div>
     </div>
   </div>

@@ -110,8 +110,8 @@ export default {
     "The rate you enter applies immediately to all conversions in the app.",
   ],
   "devises.stateri-section-taux-de-change": [
-    "Stateri — Section taux de change avec 1 CHF = 1.08742 EUR",
-    "Stateri — Exchange rate section showing 1 CHF = 1.08742 EUR",
+    "Stateri : taux de change, 1 CHF = 1,08742 EUR",
+    "Stateri: exchange rate, 1 CHF = 1.08742 EUR",
   ],
   "devises.le-taux-affiche-dans-les": [
     "Le taux affiché dans les paramètres",
@@ -158,8 +158,8 @@ export default {
     "The <strong>Bank → BCGE</strong> filter isolated in the example opposite shows only the transactions of the Swiss account. You can combine it with the category, account type or period filters.",
   ],
   "devises.stateri-historique-filtre-sur-compte": [
-    "Stateri — Historique filtré sur compte BCGE CHF avec conversion EUR",
-    "Stateri — History filtered on the BCGE CHF account with EUR conversion",
+    "Stateri : historique d'un compte en CHF avec conversion en euros",
+    "Stateri: history of a CHF account with conversion to euros",
   ],
   "devises.coherence-globale": [
     "Cohérence globale",

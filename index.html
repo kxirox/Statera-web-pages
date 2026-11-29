@@ -13,7 +13,7 @@
   <meta property="og:description" content="Application de budget gratuite : vos données financières restent sur votre appareil, sauvegarde dans votre propre Google Drive." />
   <meta property="og:url" content="https://stateri.fr/" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://stateri.fr/screenshot1.png" />
+  <meta property="og:image" content="https://stateri.fr/tel-apercu-fr.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -465,16 +465,6 @@
       box-shadow: 0 24px 72px rgba(0,0,0,0.12), 0 4px 16px rgba(0,0,0,0.06);
       border: 1px solid var(--border);
     }
-    .browser-bar {
-      display: flex; align-items: center; gap: 7px;
-      padding: 12px 18px;
-      background: #e4e0d6;
-      border-bottom: 1px solid rgba(0,0,0,0.06);
-    }
-    .b-dot { width: 11px; height: 11px; border-radius: 50%; }
-    .b-dot:nth-child(1) { background: #FF5F57; }
-    .b-dot:nth-child(2) { background: #FEBC2E; }
-    .b-dot:nth-child(3) { background: #28C840; }
     .browser-frame img { width: 100%; display: block; }
 
     /* ===== INSTALL SECTION ===== */
@@ -704,6 +694,11 @@
     .pc-note { margin-top: 2rem; text-align: center; font-size: 0.85rem; color: var(--muted); }
     @media (max-width: 768px) { .pc-grid { grid-template-columns: 1fr; } }
     @media (max-width: 700px) { .nav-cta { display: none; } .footer-links { flex-wrap: wrap; } }
+    /* ===== Captures téléphone ===== */
+    .hero-mockup-wrap { max-width: 320px; }
+    .hero-mockup-bg img { height: auto; }
+    img.tel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+    :is(.hero-img, .app-img, .full-img, .zoom-callout-img, .screenshot-img, .step-img, .browser-frame):has(img.tel) { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; }
   </style>
 </head>
 <body>
@@ -764,7 +759,7 @@
     <div class="hero-visual fu" style="--d:.18s">
       <div class="hero-mockup-wrap">
         <div class="hero-mockup-bg">
-          <img src="screenshot1.png" alt="Stateri — Interface de gestion de budget et de patrimoine" />
+          <img src="tel-patrimoine-fr.webp" width="780" height="1688" alt="Stateri — Interface de gestion de budget et de patrimoine" />
         </div>
       </div>
     </div>
@@ -956,19 +951,14 @@
         <button class="tab-btn" data-tab="patrimoine">Patrimoine</button>
       </div>
       <div class="browser-frame">
-        <div class="browser-bar">
-          <div class="b-dot"></div>
-          <div class="b-dot"></div>
-          <div class="b-dot"></div>
-        </div>
         <div id="tab-transactions" class="tab-panel active">
-          <img src="import-export-ui.png" alt="Stateri — Transactions et import de relevés" loading="lazy" />
+          <img class="tel" src="tel-historique-fr.webp" width="780" height="1688" alt="Stateri : historique des opérations" loading="lazy" />
         </div>
         <div id="tab-statistiques" class="tab-panel">
-          <img src="stats-overview.png" alt="Stateri — Statistiques et graphiques" loading="lazy" />
+          <img class="tel" src="tel-stats-fr.webp" width="780" height="1688" alt="Stateri — Statistiques et graphiques" loading="lazy" />
         </div>
         <div id="tab-patrimoine" class="tab-panel">
-          <img src="patrimoine-overview.png" alt="Stateri — Suivi du patrimoine" loading="lazy" />
+          <img class="tel" src="tel-patrimoine-fr.webp" width="780" height="1688" alt="Stateri — Suivi du patrimoine" loading="lazy" />
         </div>
       </div>
     </div>
