@@ -18,8 +18,8 @@ export default {
     "Your data stays<br /><span class=\"g\">with you.</span>",
   ],
   "privacy.derniere-mise-a-jour-14": [
-    "Dernière mise à jour : 28 novembre 2026",
-    "Last updated: November 28, 2026",
+    "Dernière mise à jour : 29 novembre 2026",
+    "Last updated: November 29, 2026",
   ],
   "privacy.resume-en-une-phrase": [
     "Résumé en une phrase",
@@ -46,8 +46,8 @@ export default {
     "<span class=\"toc-num\">3</span><a href=\"#s3\">Account and e-mail address</a>",
   ],
   "privacy.4-google-drive-sauvegarde-optionnell": [
-    "<span class=\"toc-num\">4</span><a href=\"#s4\">Google Drive (sauvegarde optionnelle)</a>",
-    "<span class=\"toc-num\">4</span><a href=\"#s4\">Google Drive (optional backup)</a>",
+    "<span class=\"toc-num\">4</span><a href=\"#s4\">Sauvegarder sur votre propre Google Drive</a>",
+    "<span class=\"toc-num\">4</span><a href=\"#s4\">Back up to your own Google Drive</a>",
   ],
   "privacy.5-formulaire-de-contact": [
     "<span class=\"toc-num\">5</span><a href=\"#s5\">Formulaire de contact</a>",
@@ -214,8 +214,8 @@ export default {
     "This database only contains your e-mail address, your usage dates and your status. Your transactions stay on your device and on your Google Drive.",
   ],
   "privacy.google-drive-sauvegarde-optionnelle": [
-    "Google Drive (sauvegarde optionnelle)",
-    "Google Drive (optional backup)",
+    "Sauvegarder sur votre propre Google Drive",
+    "Back up to your own Google Drive",
   ],
   "privacy.si-vous-choisissez-d-activer": [
     "Si vous choisissez d'activer la sauvegarde Google Drive, Stateri vous demandera l'autorisation d'accéder à votre Google Drive via le protocole OAuth 2.0 de Google.",
@@ -452,5 +452,9 @@ export default {
   "privacy.formulaire-de-contact-feedback": [
     "Formulaire de contact : <a href=\"feedback.html\">feedback →</a>",
     "Contact form: <a href=\"feedback.html\">feedback →</a>",
+  ],
+  "privacy.drive-oui": [
+    "Oui, vous pouvez sauvegarder votre budget sur votre propre Google Drive. C'est facultatif.",
+    "Yes, you can back up your budget to your own Google Drive. It is optional.",
   ],
 };

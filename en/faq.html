@@ -485,10 +485,34 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Is my data sent to a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your expenses, accounts and net worth are never sent to Stateri. They are saved on your device. If you turn on backup, a copy goes to your own Google Drive, hosted by Google. Signing in with Google goes through a server: see the privacy policy. AI voice entry, optional and off by default, sends the dictated sentence to the service you choose."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I back up my budget to my own Google Drive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It is optional. Sign in with Google on the \"Sign-in & backup\" screen. A backup is then made after your changes. Backups from the last 3 days are kept. You restore from the same screen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to my data if I change phones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With Drive backup, sign in with the same Google account on the new device, then restore. Without backup, your data is only on the device: clearing browser data erases it."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Is my financial data really private?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Stateri neither receives nor stores any of your financial data. All your transactions, balances, budgets and investments are written directly to a file on your own Google Drive. Stateri itself has no access to it — only your Google account can read that file."
+        "text": "Your expenses, accounts and net worth are never sent to Stateri. No connection to your bank. Backup, if you want it, goes to your own Drive."
       }
     },
     {
@@ -496,7 +520,7 @@
       "name": "Can Stateri access all my Google Drive files?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Stateri asks for a restricted permission: it can only create and modify the files it created itself (stateri-YYYY-MM-DD-HH-MM.json). Your other Drive files, photos, documents and e-mails are completely out of the app's reach."
+        "text": "No. Stateri asks for a limited permission (drive.file): only the files it created. Your other files, photos and documents are not accessible to it."
       }
     },
     {
@@ -504,7 +528,7 @@
       "name": "What happens if I want to stop using Stateri?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Simply delete the stateri-YYYY-MM-DD-HH-MM.json files from your Google Drive and revoke the app's access in your Google account settings. Your data disappears entirely — there is nothing to delete on Stateri's side because nothing is stored there."
+        "text": "Export your operations as CSV if you want to keep them. Delete the backup files in your Drive. Remove access in your Google account settings. To delete your Stateri account, write to contact@stateri.fr. Finally, clear browser data or uninstall the app."
       }
     },
     {
@@ -512,7 +536,7 @@
       "name": "Is there any advertising or tracking in the app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None. Stateri contains no tracking tool, no advertising, no behavioural analytics. The app has no interest in monetizing your spending habits — your budget never leaves your phone and your Drive."
+        "text": "No advertising. No tracking cookies, no Google Analytics. App traffic is measured anonymously, with no financial data."
       }
     },
     {
@@ -735,11 +759,44 @@
 
     <div class="faq-item open" data-group="confidentialite">
       <button class="faq-question" onclick="toggleFaq(this)">
+        Is my data sent to a server? <span class="faq-chevron">▾</span>
+      </button>
+      <div class="faq-body-wrap">
+        <div class="faq-answer">
+          Your expenses, accounts and net worth are never sent to Stateri. They are saved on your device. If you turn on backup, a copy goes to your own Google Drive, hosted by Google. Signing in with Google goes through a server: see the <a href="privacy.html">privacy policy</a>. AI voice entry, optional and off by default, sends the dictated sentence to the service you choose.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item" data-group="confidentialite">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Can I back up my budget to my own Google Drive? <span class="faq-chevron">▾</span>
+      </button>
+      <div class="faq-body-wrap">
+        <div class="faq-answer">
+          Yes. It is optional. Sign in with Google on the "Sign-in & backup" screen. A backup is then made after your changes. Backups from the last 3 days are kept. You restore from the same screen.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item" data-group="confidentialite">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        What happens to my data if I change phones? <span class="faq-chevron">▾</span>
+      </button>
+      <div class="faq-body-wrap">
+        <div class="faq-answer">
+          With Drive backup, sign in with the same Google account on the new device, then restore. Without backup, your data is only on the device: clearing browser data erases it.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item" data-group="confidentialite">
+      <button class="faq-question" onclick="toggleFaq(this)">
         Is my financial data really private? <span class="faq-chevron">▾</span>
       </button>
       <div class="faq-body-wrap">
         <div class="faq-answer">
-          Yes. Stateri <strong>neither receives nor stores any</strong> of your financial data. All your transactions, balances, budgets and investments are written directly to a file on <strong>your own Google Drive</strong>. Stateri itself has no access to it — only your Google account can read that file.
+          Your expenses, accounts and net worth are never sent to Stateri. No connection to your bank. Backup, if you want it, goes to your own Drive.
         </div>
       </div>
     </div>
@@ -750,7 +807,7 @@
       </button>
       <div class="faq-body-wrap">
         <div class="faq-answer">
-          No. Stateri asks for a <strong>restricted</strong> permission: it can only create and modify the files it created itself (<code>stateri-YYYY-MM-DD-HH-MM.json</code>). Your other Drive files, photos, documents and e-mails are completely out of the app's reach.
+          No. Stateri asks for a limited permission (drive.file): only the files it created. Your other files, photos and documents are not accessible to it.
         </div>
       </div>
     </div>
@@ -761,7 +818,7 @@
       </button>
       <div class="faq-body-wrap">
         <div class="faq-answer">
-          Simply delete the <code>stateri-YYYY-MM-DD-HH-MM.json</code> files from your Google Drive and revoke the app's access in your Google account settings. Your data disappears entirely — there is nothing to delete on Stateri's side because nothing is stored there.
+          Export your operations as CSV if you want to keep them. Delete the backup files in your Drive. Remove access in your Google account settings. To delete your Stateri account, write to contact@stateri.fr. Finally, clear browser data or uninstall the app.
         </div>
       </div>
     </div>
@@ -772,7 +829,7 @@
       </button>
       <div class="faq-body-wrap">
         <div class="faq-answer">
-          <strong>None.</strong> Stateri contains no tracking tool, no advertising, no behavioural analytics. The app has no interest in monetizing your spending habits — your budget never leaves your phone and your Drive.
+          No advertising. No tracking cookies, no Google Analytics. App traffic is measured anonymously, with no financial data.
         </div>
       </div>
     </div>

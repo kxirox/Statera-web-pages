@@ -14,32 +14,32 @@ export default {
     "Is my financial data really private?",
   ],
   "faq.oui-stateri-ne-possede-aucun": [
-    "Oui. Stateri ne reçoit et ne stocke aucune de vos données financières. Toutes vos transactions, soldes, budgets et investissements sont écrits directement dans un fichier sur votre propre Google Drive. Stateri lui-même n'y a pas accès — seul votre compte Google peut lire ce fichier.",
-    "Yes. Stateri neither receives nor stores any of your financial data. All your transactions, balances, budgets and investments are written directly to a file on your own Google Drive. Stateri itself has no access to it — only your Google account can read that file.",
+    "Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri. Pas de connexion à votre banque. La sauvegarde, si vous la voulez, va dans votre propre Drive.",
+    "Your expenses, accounts and net worth are never sent to Stateri. No connection to your bank. Backup, if you want it, goes to your own Drive.",
   ],
   "faq.stateri-peut-il-acceder-a": [
     "Stateri peut-il accéder à tous mes fichiers Google Drive ?",
     "Can Stateri access all my Google Drive files?",
   ],
   "faq.non-stateri-demande-une-permission": [
-    "Non. Stateri demande une permission restreinte : il peut uniquement créer et modifier les fichiers qu'il a lui-même créés ( stateri-AAAA-MM-JJ-HH-MM.json ). Vos autres fichiers Drive, photos, documents et e-mails sont totalement inaccessibles pour l'application.",
-    "No. Stateri asks for a restricted permission: it can only create and modify the files it created itself (stateri-YYYY-MM-DD-HH-MM.json). Your other Drive files, photos, documents and e-mails are completely out of the app's reach.",
+    "Non. Stateri demande une permission limitée (drive.file) : seulement les fichiers qu'il a créés. Vos autres fichiers, photos et documents ne lui sont pas accessibles.",
+    "No. Stateri asks for a limited permission (drive.file): only the files it created. Your other files, photos and documents are not accessible to it.",
   ],
   "faq.que-se-passe-t-il": [
     "Que se passe-t-il si je veux arrêter d'utiliser Stateri ?",
     "What happens if I want to stop using Stateri?",
   ],
   "faq.supprimez-simplement-les-fichiers-st": [
-    "Supprimez simplement les fichiers stateri-AAAA-MM-JJ-HH-MM.json de votre Google Drive et révoquez l'accès de l'application depuis les paramètres de votre compte Google. Vos données disparaissent intégralement — il n'y a rien à supprimer côté Stateri puisque rien n'y est stocké.",
-    "Simply delete the stateri-YYYY-MM-DD-HH-MM.json files from your Google Drive and revoke the app's access in your Google account settings. Your data disappears entirely — there is nothing to delete on Stateri's side because nothing is stored there.",
+    "Exportez vos opérations en CSV si vous voulez les garder. Supprimez les fichiers de sauvegarde dans votre Drive. Retirez l'accès dans les réglages de votre compte Google. Pour supprimer votre compte Stateri, écrivez à contact@stateri.fr. Effacez enfin les données du navigateur ou désinstallez l'application.",
+    "Export your operations as CSV if you want to keep them. Delete the backup files in your Drive. Remove access in your Google account settings. To delete your Stateri account, write to contact@stateri.fr. Finally, clear browser data or uninstall the app.",
   ],
   "faq.y-a-t-il-de": [
     "Y a-t-il de la publicité ou du tracking dans l'application ?",
     "Is there any advertising or tracking in the app?",
   ],
   "faq.aucun-stateri-ne-contient-aucun": [
-    "Aucun. Stateri ne contient aucun outil de tracking, aucune publicité, aucune analyse comportementale. L'application n'a aucun intérêt à monétiser vos habitudes de dépense — votre budget ne quitte jamais votre téléphone et votre Drive.",
-    "None. Stateri contains no tracking tool, no advertising, no behavioural analytics. The app has no interest in monetizing your spending habits — your budget never leaves your phone and your Drive.",
+    "Pas de publicité. Pas de cookie de traçage, pas de Google Analytics. La fréquentation de l'application est mesurée de façon anonyme, sans donnée financière.",
+    "No advertising. No tracking cookies, no Google Analytics. App traffic is measured anonymously, with no financial data.",
   ],
   "faq.stateri-fonctionne-t-il-sans": [
     "Stateri fonctionne-t-il sans connexion internet ?",
@@ -178,32 +178,32 @@ export default {
     "Is my financial data really private? <span class=\"faq-chevron\">▾</span>",
   ],
   "faq.oui-stateri-ne-possede-aucun-2": [
-    "Oui. Stateri <strong>ne reçoit et ne stocke aucune</strong> de vos données financières. Toutes vos transactions, soldes, budgets et investissements sont écrits directement dans un fichier sur <strong>votre propre Google Drive</strong>. Stateri lui-même n'y a pas accès — seul votre compte Google peut lire ce fichier.",
-    "Yes. Stateri <strong>neither receives nor stores any</strong> of your financial data. All your transactions, balances, budgets and investments are written directly to a file on <strong>your own Google Drive</strong>. Stateri itself has no access to it — only your Google account can read that file.",
+    "Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri. Pas de connexion à votre banque. La sauvegarde, si vous la voulez, va dans votre propre Drive.",
+    "Your expenses, accounts and net worth are never sent to Stateri. No connection to your bank. Backup, if you want it, goes to your own Drive.",
   ],
   "faq.stateri-peut-il-acceder-a-2": [
     "Stateri peut-il accéder à tous mes fichiers Google Drive ? <span class=\"faq-chevron\">▾</span>",
     "Can Stateri access all my Google Drive files? <span class=\"faq-chevron\">▾</span>",
   ],
   "faq.non-stateri-demande-une-permission-2": [
-    "Non. Stateri demande une permission <strong>restreinte</strong> : il peut uniquement créer et modifier les fichiers qu'il a lui-même créés (<code>stateri-AAAA-MM-JJ-HH-MM.json</code>). Vos autres fichiers Drive, photos, documents et e-mails sont totalement inaccessibles pour l'application.",
-    "No. Stateri asks for a <strong>restricted</strong> permission: it can only create and modify the files it created itself (<code>stateri-YYYY-MM-DD-HH-MM.json</code>). Your other Drive files, photos, documents and e-mails are completely out of the app's reach.",
+    "Non. Stateri demande une permission limitée (drive.file) : seulement les fichiers qu'il a créés. Vos autres fichiers, photos et documents ne lui sont pas accessibles.",
+    "No. Stateri asks for a limited permission (drive.file): only the files it created. Your other files, photos and documents are not accessible to it.",
   ],
   "faq.que-se-passe-t-il-2": [
     "Que se passe-t-il si je veux arrêter d'utiliser Stateri ? <span class=\"faq-chevron\">▾</span>",
     "What happens if I want to stop using Stateri? <span class=\"faq-chevron\">▾</span>",
   ],
   "faq.supprimez-simplement-les-fichiers-st-2": [
-    "Supprimez simplement les fichiers <code>stateri-AAAA-MM-JJ-HH-MM.json</code> de votre Google Drive et révoquez l'accès de l'application depuis les paramètres de votre compte Google. Vos données disparaissent intégralement — il n'y a rien à supprimer côté Stateri puisque rien n'y est stocké.",
-    "Simply delete the <code>stateri-YYYY-MM-DD-HH-MM.json</code> files from your Google Drive and revoke the app's access in your Google account settings. Your data disappears entirely — there is nothing to delete on Stateri's side because nothing is stored there.",
+    "Exportez vos opérations en CSV si vous voulez les garder. Supprimez les fichiers de sauvegarde dans votre Drive. Retirez l'accès dans les réglages de votre compte Google. Pour supprimer votre compte Stateri, écrivez à contact@stateri.fr. Effacez enfin les données du navigateur ou désinstallez l'application.",
+    "Export your operations as CSV if you want to keep them. Delete the backup files in your Drive. Remove access in your Google account settings. To delete your Stateri account, write to contact@stateri.fr. Finally, clear browser data or uninstall the app.",
   ],
   "faq.y-a-t-il-de-2": [
     "Y a-t-il de la publicité ou du tracking dans l'application ? <span class=\"faq-chevron\">▾</span>",
     "Is there any advertising or tracking in the app? <span class=\"faq-chevron\">▾</span>",
   ],
   "faq.aucun-stateri-ne-contient-aucun-2": [
-    "<strong>Aucun.</strong> Stateri ne contient aucun outil de tracking, aucune publicité, aucune analyse comportementale. L'application n'a aucun intérêt à monétiser vos habitudes de dépense — votre budget ne quitte jamais votre téléphone et votre Drive.",
-    "<strong>None.</strong> Stateri contains no tracking tool, no advertising, no behavioural analytics. The app has no interest in monetizing your spending habits — your budget never leaves your phone and your Drive.",
+    "Pas de publicité. Pas de cookie de traçage, pas de Google Analytics. La fréquentation de l'application est mesurée de façon anonyme, sans donnée financière.",
+    "No advertising. No tracking cookies, no Google Analytics. App traffic is measured anonymously, with no financial data.",
   ],
   "faq.stateri-fonctionne-t-il-sans-2": [
     "Stateri fonctionne-t-il sans connexion internet ? <span class=\"faq-chevron\">▾</span>",
@@ -312,5 +312,45 @@ export default {
   "faq.essayer-l-application": [
     "Essayer l'application",
     "Try the app",
+  ],
+  "faq.q-serveur": [
+    "Mes données partent-elles sur un serveur ?",
+    "Is my data sent to a server?",
+  ],
+  "faq.q-serveur-2": [
+    "Mes données partent-elles sur un serveur ? <span class=\"faq-chevron\">▾</span>",
+    "Is my data sent to a server? <span class=\"faq-chevron\">▾</span>",
+  ],
+  "faq.r-serveur": [
+    "Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri. Ils sont enregistrés sur votre appareil. Si vous activez la sauvegarde, une copie va dans votre propre Google Drive, hébergé par Google. La connexion avec Google passe par un serveur : voir la politique de confidentialité. La dictée par IA, facultative et éteinte au départ, envoie la phrase dictée au service que vous choisissez.",
+    "Your expenses, accounts and net worth are never sent to Stateri. They are saved on your device. If you turn on backup, a copy goes to your own Google Drive, hosted by Google. Signing in with Google goes through a server: see the privacy policy. AI voice entry, optional and off by default, sends the dictated sentence to the service you choose.",
+  ],
+  "faq.r-serveur-2": [
+    "Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri. Ils sont enregistrés sur votre appareil. Si vous activez la sauvegarde, une copie va dans votre propre Google Drive, hébergé par Google. La connexion avec Google passe par un serveur : voir la <a href=\"privacy.html\">politique de confidentialité</a>. La dictée par IA, facultative et éteinte au départ, envoie la phrase dictée au service que vous choisissez.",
+    "Your expenses, accounts and net worth are never sent to Stateri. They are saved on your device. If you turn on backup, a copy goes to your own Google Drive, hosted by Google. Signing in with Google goes through a server: see the <a href=\"privacy.html\">privacy policy</a>. AI voice entry, optional and off by default, sends the dictated sentence to the service you choose.",
+  ],
+  "faq.q-sauvegarde": [
+    "Puis-je sauvegarder mon budget sur mon propre Google Drive ?",
+    "Can I back up my budget to my own Google Drive?",
+  ],
+  "faq.q-sauvegarde-2": [
+    "Puis-je sauvegarder mon budget sur mon propre Google Drive ? <span class=\"faq-chevron\">▾</span>",
+    "Can I back up my budget to my own Google Drive? <span class=\"faq-chevron\">▾</span>",
+  ],
+  "faq.r-sauvegarde": [
+    "Oui. C'est facultatif. Connectez votre compte Google sur l'écran « Connexion & sauvegarde ». La sauvegarde se fait ensuite après vos modifications. Les sauvegardes des 3 derniers jours sont gardées. Vous restaurez depuis le même écran.",
+    "Yes. It is optional. Sign in with Google on the \"Sign-in & backup\" screen. A backup is then made after your changes. Backups from the last 3 days are kept. You restore from the same screen.",
+  ],
+  "faq.q-telephone": [
+    "Que deviennent mes données si je change de téléphone ?",
+    "What happens to my data if I change phones?",
+  ],
+  "faq.q-telephone-2": [
+    "Que deviennent mes données si je change de téléphone ? <span class=\"faq-chevron\">▾</span>",
+    "What happens to my data if I change phones? <span class=\"faq-chevron\">▾</span>",
+  ],
+  "faq.r-telephone": [
+    "Avec la sauvegarde Drive, connectez le même compte Google sur le nouvel appareil, puis restaurez. Sans sauvegarde, vos données ne sont que sur l'appareil : effacer les données du navigateur les efface.",
+    "With Drive backup, sign in with the same Google account on the new device, then restore. Without backup, your data is only on the device: clearing browser data erases it.",
   ],
 };

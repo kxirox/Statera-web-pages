@@ -485,10 +485,34 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Mes données partent-elles sur un serveur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri. Ils sont enregistrés sur votre appareil. Si vous activez la sauvegarde, une copie va dans votre propre Google Drive, hébergé par Google. La connexion avec Google passe par un serveur : voir la politique de confidentialité. La dictée par IA, facultative et éteinte au départ, envoie la phrase dictée au service que vous choisissez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je sauvegarder mon budget sur mon propre Google Drive ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. C'est facultatif. Connectez votre compte Google sur l'écran « Connexion & sauvegarde ». La sauvegarde se fait ensuite après vos modifications. Les sauvegardes des 3 derniers jours sont gardées. Vous restaurez depuis le même écran."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que deviennent mes données si je change de téléphone ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avec la sauvegarde Drive, connectez le même compte Google sur le nouvel appareil, puis restaurez. Sans sauvegarde, vos données ne sont que sur l'appareil : effacer les données du navigateur les efface."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Mes données financières sont-elles vraiment privées ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Stateri ne reçoit et ne stocke aucune de vos données financières. Toutes vos transactions, soldes, budgets et investissements sont écrits directement dans un fichier sur votre propre Google Drive. Stateri lui-même n'y a pas accès — seul votre compte Google peut lire ce fichier."
+        "text": "Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri. Pas de connexion à votre banque. La sauvegarde, si vous la voulez, va dans votre propre Drive."
       }
     },
     {
@@ -496,7 +520,7 @@
       "name": "Stateri peut-il accéder à tous mes fichiers Google Drive ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. Stateri demande une permission restreinte : il peut uniquement créer et modifier les fichiers qu'il a lui-même créés ( stateri-AAAA-MM-JJ-HH-MM.json ). Vos autres fichiers Drive, photos, documents et e-mails sont totalement inaccessibles pour l'application."
+        "text": "Non. Stateri demande une permission limitée (drive.file) : seulement les fichiers qu'il a créés. Vos autres fichiers, photos et documents ne lui sont pas accessibles."
       }
     },
     {
@@ -504,7 +528,7 @@
       "name": "Que se passe-t-il si je veux arrêter d'utiliser Stateri ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Supprimez simplement les fichiers stateri-AAAA-MM-JJ-HH-MM.json de votre Google Drive et révoquez l'accès de l'application depuis les paramètres de votre compte Google. Vos données disparaissent intégralement — il n'y a rien à supprimer côté Stateri puisque rien n'y est stocké."
+        "text": "Exportez vos opérations en CSV si vous voulez les garder. Supprimez les fichiers de sauvegarde dans votre Drive. Retirez l'accès dans les réglages de votre compte Google. Pour supprimer votre compte Stateri, écrivez à contact@stateri.fr. Effacez enfin les données du navigateur ou désinstallez l'application."
       }
     },
     {
@@ -512,7 +536,7 @@
       "name": "Y a-t-il de la publicité ou du tracking dans l'application ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Aucun. Stateri ne contient aucun outil de tracking, aucune publicité, aucune analyse comportementale. L'application n'a aucun intérêt à monétiser vos habitudes de dépense — votre budget ne quitte jamais votre téléphone et votre Drive."
+        "text": "Pas de publicité. Pas de cookie de traçage, pas de Google Analytics. La fréquentation de l'application est mesurée de façon anonyme, sans donnée financière."
       }
     },
     {
@@ -735,11 +759,44 @@
 
     <div class="faq-item open" data-group="confidentialite">
       <button class="faq-question" onclick="toggleFaq(this)">
+        Mes données partent-elles sur un serveur ? <span class="faq-chevron">▾</span>
+      </button>
+      <div class="faq-body-wrap">
+        <div class="faq-answer">
+          Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri. Ils sont enregistrés sur votre appareil. Si vous activez la sauvegarde, une copie va dans votre propre Google Drive, hébergé par Google. La connexion avec Google passe par un serveur : voir la <a href="privacy.html">politique de confidentialité</a>. La dictée par IA, facultative et éteinte au départ, envoie la phrase dictée au service que vous choisissez.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item" data-group="confidentialite">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Puis-je sauvegarder mon budget sur mon propre Google Drive ? <span class="faq-chevron">▾</span>
+      </button>
+      <div class="faq-body-wrap">
+        <div class="faq-answer">
+          Oui. C'est facultatif. Connectez votre compte Google sur l'écran « Connexion & sauvegarde ». La sauvegarde se fait ensuite après vos modifications. Les sauvegardes des 3 derniers jours sont gardées. Vous restaurez depuis le même écran.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item" data-group="confidentialite">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Que deviennent mes données si je change de téléphone ? <span class="faq-chevron">▾</span>
+      </button>
+      <div class="faq-body-wrap">
+        <div class="faq-answer">
+          Avec la sauvegarde Drive, connectez le même compte Google sur le nouvel appareil, puis restaurez. Sans sauvegarde, vos données ne sont que sur l'appareil : effacer les données du navigateur les efface.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item" data-group="confidentialite">
+      <button class="faq-question" onclick="toggleFaq(this)">
         Mes données financières sont-elles vraiment privées ? <span class="faq-chevron">▾</span>
       </button>
       <div class="faq-body-wrap">
         <div class="faq-answer">
-          Oui. Stateri <strong>ne reçoit et ne stocke aucune</strong> de vos données financières. Toutes vos transactions, soldes, budgets et investissements sont écrits directement dans un fichier sur <strong>votre propre Google Drive</strong>. Stateri lui-même n'y a pas accès — seul votre compte Google peut lire ce fichier.
+          Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri. Pas de connexion à votre banque. La sauvegarde, si vous la voulez, va dans votre propre Drive.
         </div>
       </div>
     </div>
@@ -750,7 +807,7 @@
       </button>
       <div class="faq-body-wrap">
         <div class="faq-answer">
-          Non. Stateri demande une permission <strong>restreinte</strong> : il peut uniquement créer et modifier les fichiers qu'il a lui-même créés (<code>stateri-AAAA-MM-JJ-HH-MM.json</code>). Vos autres fichiers Drive, photos, documents et e-mails sont totalement inaccessibles pour l'application.
+          Non. Stateri demande une permission limitée (drive.file) : seulement les fichiers qu'il a créés. Vos autres fichiers, photos et documents ne lui sont pas accessibles.
         </div>
       </div>
     </div>
@@ -761,7 +818,7 @@
       </button>
       <div class="faq-body-wrap">
         <div class="faq-answer">
-          Supprimez simplement les fichiers <code>stateri-AAAA-MM-JJ-HH-MM.json</code> de votre Google Drive et révoquez l'accès de l'application depuis les paramètres de votre compte Google. Vos données disparaissent intégralement — il n'y a rien à supprimer côté Stateri puisque rien n'y est stocké.
+          Exportez vos opérations en CSV si vous voulez les garder. Supprimez les fichiers de sauvegarde dans votre Drive. Retirez l'accès dans les réglages de votre compte Google. Pour supprimer votre compte Stateri, écrivez à contact@stateri.fr. Effacez enfin les données du navigateur ou désinstallez l'application.
         </div>
       </div>
     </div>
@@ -772,7 +829,7 @@
       </button>
       <div class="faq-body-wrap">
         <div class="faq-answer">
-          <strong>Aucun.</strong> Stateri ne contient aucun outil de tracking, aucune publicité, aucune analyse comportementale. L'application n'a aucun intérêt à monétiser vos habitudes de dépense — votre budget ne quitte jamais votre téléphone et votre Drive.
+          Pas de publicité. Pas de cookie de traçage, pas de Google Analytics. La fréquentation de l'application est mesurée de façon anonyme, sans donnée financière.
         </div>
       </div>
     </div>

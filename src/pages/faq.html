@@ -480,6 +480,30 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "{{json:faq.q-serveur}}",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "{{json:faq.r-serveur}}"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "{{json:faq.q-sauvegarde}}",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "{{json:faq.r-sauvegarde}}"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "{{json:faq.q-telephone}}",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "{{json:faq.r-telephone}}"
+      }
+    },
+    {
+      "@type": "Question",
       "name": "{{json:faq.mes-donnees-financieres-sont-elles}}",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -728,6 +752,39 @@
     <div class="faq-group-label"> {{faq.confidentialite-donnees}}</div>
 
     <div class="faq-item open" data-group="confidentialite">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        {{faq.q-serveur-2}}
+      </button>
+      <div class="faq-body-wrap">
+        <div class="faq-answer">
+          {{faq.r-serveur-2}}
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item" data-group="confidentialite">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        {{faq.q-sauvegarde-2}}
+      </button>
+      <div class="faq-body-wrap">
+        <div class="faq-answer">
+          {{faq.r-sauvegarde}}
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item" data-group="confidentialite">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        {{faq.q-telephone-2}}
+      </button>
+      <div class="faq-body-wrap">
+        <div class="faq-answer">
+          {{faq.r-telephone}}
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item" data-group="confidentialite">
       <button class="faq-question" onclick="toggleFaq(this)">
         {{faq.mes-donnees-financieres-sont-elles-2}}
       </button>

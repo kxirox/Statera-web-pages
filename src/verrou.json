@@ -1296,32 +1296,32 @@
   "6619149243"
  ],
  "faq.oui-stateri-ne-possede-aucun": [
-  "9b780fdab0",
-  "c4a0dd9111"
+  "23b0616708",
+  "c3d7b4f777"
  ],
  "faq.stateri-peut-il-acceder-a": [
   "b7935be733",
   "bbb2291829"
  ],
  "faq.non-stateri-demande-une-permission": [
-  "64f278e4fc",
-  "9edd57c064"
+  "e8feacb1fc",
+  "8bdf5ebc1a"
  ],
  "faq.que-se-passe-t-il": [
   "3a80e1e133",
   "edc8e3b5d3"
  ],
  "faq.supprimez-simplement-les-fichiers-st": [
-  "b0b6acfcf7",
-  "65a8ebaf34"
+  "492ae4976e",
+  "cf4bda4ab8"
  ],
  "faq.y-a-t-il-de": [
   "b6f090b754",
   "976c6cdacf"
  ],
  "faq.aucun-stateri-ne-contient-aucun": [
-  "4f3624cc9f",
-  "4842fd6f13"
+  "cf6c300446",
+  "1bf4b26649"
  ],
  "faq.stateri-fonctionne-t-il-sans": [
   "9e05fc9926",
@@ -1460,32 +1460,32 @@
   "7f025fef68"
  ],
  "faq.oui-stateri-ne-possede-aucun-2": [
-  "7cda0f514b",
-  "7a4dab492a"
+  "23b0616708",
+  "c3d7b4f777"
  ],
  "faq.stateri-peut-il-acceder-a-2": [
   "cc7d429ea7",
   "ea9260a5f0"
  ],
  "faq.non-stateri-demande-une-permission-2": [
-  "341a4eee01",
-  "92511a6c5f"
+  "e8feacb1fc",
+  "8bdf5ebc1a"
  ],
  "faq.que-se-passe-t-il-2": [
   "1314a41136",
   "64080b83d5"
  ],
  "faq.supprimez-simplement-les-fichiers-st-2": [
-  "56250c0630",
-  "b12c306b0a"
+  "492ae4976e",
+  "cf4bda4ab8"
  ],
  "faq.y-a-t-il-de-2": [
   "cf9c4e1e7a",
   "05fdf4e51b"
  ],
  "faq.aucun-stateri-ne-contient-aucun-2": [
-  "2755b4e330",
-  "ee2ef8c2a3"
+  "cf6c300446",
+  "1bf4b26649"
  ],
  "faq.stateri-fonctionne-t-il-sans-2": [
   "9b3014ffe5",
@@ -1594,6 +1594,46 @@
  "faq.essayer-l-application": [
   "73ad18c3d2",
   "8034529cb2"
+ ],
+ "faq.q-serveur": [
+  "857425c90b",
+  "de65a38f99"
+ ],
+ "faq.q-serveur-2": [
+  "9122982e86",
+  "6dd4811609"
+ ],
+ "faq.r-serveur": [
+  "85ad7e7f13",
+  "df70469bdc"
+ ],
+ "faq.r-serveur-2": [
+  "5ed6bd405d",
+  "3075da85dd"
+ ],
+ "faq.q-sauvegarde": [
+  "f185bc2cbd",
+  "3a36f0c51a"
+ ],
+ "faq.q-sauvegarde-2": [
+  "8ad4c88a14",
+  "0e837ef7d9"
+ ],
+ "faq.r-sauvegarde": [
+  "d7c6e25f81",
+  "81dbf29a85"
+ ],
+ "faq.q-telephone": [
+  "9285cd82e3",
+  "517d268b65"
+ ],
+ "faq.q-telephone-2": [
+  "b89a306a26",
+  "b15f1123b2"
+ ],
+ "faq.r-telephone": [
+  "3997727e26",
+  "f818f03001"
  ],
  "feedback.contact-feedback-stateri": [
   "796f9c659b",
@@ -3516,8 +3556,8 @@
   "ee8f3a3fc8"
  ],
  "privacy.derniere-mise-a-jour-14": [
-  "65e726909c",
-  "fdfb1c12d6"
+  "74304dfced",
+  "1de9731e42"
  ],
  "privacy.resume-en-une-phrase": [
   "a8bcbfdaa4",
@@ -3544,8 +3584,8 @@
   "b5182102d1"
  ],
  "privacy.4-google-drive-sauvegarde-optionnell": [
-  "69e001d165",
-  "c8eba20d96"
+  "1ab022403d",
+  "4d118bcd87"
  ],
  "privacy.5-formulaire-de-contact": [
   "bcead0ddf9",
@@ -3712,8 +3752,8 @@
   "f9a3f4e44c"
  ],
  "privacy.google-drive-sauvegarde-optionnelle": [
-  "b5e90e11e4",
-  "7abe1cf95e"
+  "5eb70bcec5",
+  "f62e7baa27"
  ],
  "privacy.si-vous-choisissez-d-activer": [
   "918bd7494d",
@@ -3950,6 +3990,10 @@
  "privacy.formulaire-de-contact-feedback": [
   "619a76818f",
   "d4cb1f5788"
+ ],
+ "privacy.drive-oui": [
+  "1931b686c6",
+  "d23d0a262e"
  ],
  "quoi-de-neuf.quoi-de-neuf-dans-stateri": [
   "832ca1f1e4",
