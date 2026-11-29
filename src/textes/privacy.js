@@ -186,20 +186,20 @@ export default {
     "<strong>Legal basis:</strong> your consent (Article 6.1.a of the GDPR), given by checking the box.",
   ],
   "privacy.ce-qui-est-enregistre-votre": [
-    "<strong>Ce qui est enregistré :</strong> votre choix, la date de ce choix et la version du texte affiché à ce moment-là, dans la même fiche que celle décrite ci-dessus.",
-    "<strong>What is recorded:</strong> your choice, the date of that choice and the version of the text displayed at that time, in the same record as the one described above.",
+    "<strong>Ce qui est enregistré :</strong> votre choix, la date de ce choix et la version du texte affiché à ce moment-là. Si vous êtes inscrit : la langue de la lettre et un code de désinscription aléatoire. Après un retrait : son origine (application, e-mail ou page du site). Le tout dans la même fiche que celle décrite ci-dessus.",
+    "<strong>What is recorded:</strong> your choice, the date of that choice and the version of the text displayed at that time. If you are subscribed: the language of the newsletter and a random unsubscribe code. After a withdrawal: where it came from (app, e-mail or website page). All of it in the same record as the one described above.",
   ],
   "privacy.envoi-les-e-mails-sont": [
-    "<strong>Envoi :</strong> les e-mails sont envoyés par Brevo (société française), qui agit pour le compte de Stateri dans le cadre d'un accord de traitement des données. Seule votre adresse e-mail lui est transmise. Chaque e-mail contient un lien de désinscription. Les ouvertures et les clics de la lettre sont comptés de façon globale, sans être rattachés à votre adresse.",
-    "<strong>Sending:</strong> the e-mails are sent by Brevo (a French company), which acts on behalf of Stateri under a data processing agreement. Only your e-mail address is passed on to it. Each e-mail contains an unsubscribe link. Opens and clicks of the newsletter are counted globally, without being linked to your address.",
+    "<strong>Envoi :</strong> les e-mails sont envoyés par Brevo (société française), qui agit pour le compte de Stateri dans le cadre d'un accord de traitement des données. Il reçoit votre adresse e-mail et le message à envoyer. Chaque message contient votre lien personnel de désinscription. Les ouvertures et les clics de la lettre sont comptés de façon globale, sans être rattachés à votre adresse.",
+    "<strong>Sending:</strong> the e-mails are sent by Brevo (a French company), which acts on behalf of Stateri under a data processing agreement. It receives your e-mail address and the message to send. Each message contains your personal unsubscribe link. Opens and clicks of the newsletter are counted globally, without being linked to your address.",
   ],
   "privacy.vous-retirez-votre-accord-quand": [
-    "<strong>Vous retirez votre accord quand vous voulez :</strong> en décochant la case dans l'application, par le lien de désinscription de chaque e-mail, ou en écrivant à <a href=\"mailto:contact@stateri.fr\">contact@stateri.fr</a>. Le retrait est aussi simple que l'inscription et n'a aucune incidence sur votre usage de Stateri.",
-    "<strong>You can withdraw your consent whenever you like:</strong> by unchecking the box in the app, through the unsubscribe link in each e-mail, or by writing to <a href=\"mailto:contact@stateri.fr\">contact@stateri.fr</a>. Withdrawing is as easy as subscribing and has no effect on your use of Stateri.",
+    "<strong>Vous retirez votre accord quand vous voulez :</strong> en décochant la case dans l'application, par le lien de désinscription de chaque e-mail, sur la <a href=\"desinscription.html\">page de désinscription</a>, ou en écrivant à <a href=\"mailto:contact@stateri.fr\">contact@stateri.fr</a>. Le retrait est aussi simple que l'inscription et n'a aucune incidence sur votre usage de Stateri.",
+    "<strong>You can withdraw your consent whenever you like:</strong> by unchecking the box in the app, through the unsubscribe link in each e-mail, on the <a href=\"desinscription.html\">unsubscribe page</a>, or by writing to <a href=\"mailto:contact@stateri.fr\">contact@stateri.fr</a>. Withdrawing is as easy as subscribing and has no effect on your use of Stateri.",
   ],
   "privacy.duree-jusqu-au-retrait-de": [
-    "<strong>Durée :</strong> jusqu'au retrait de votre accord. Après un retrait, seule la trace de votre choix est conservée (3 ans au plus), pour prouver que votre demande a été respectée.",
-    "<strong>Duration:</strong> until you withdraw your consent. After a withdrawal, only the record of your choice is kept (3 years at most), to prove that your request was respected.",
+    "<strong>Durée :</strong> jusqu'au retrait de votre accord. Après un retrait, la trace de votre choix est conservée (3 ans au plus), pour prouver que votre demande a été respectée. La langue et le code de désinscription restent aussi dans la fiche, pour que vos anciens liens fonctionnent toujours.",
+    "<strong>Duration:</strong> until you withdraw your consent. After a withdrawal, the record of your choice is kept (3 years at most), to prove that your request was respected. The language and the unsubscribe code also stay in the record, so that your old links always work.",
   ],
   "privacy.aucune-donnee-financiere-aucune-donn": [
     "Aucune donnée financière, aucune donnée de votre Google Drive et aucune information sur votre usage ne sont utilisées pour cette lettre.",
