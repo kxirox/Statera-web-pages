@@ -126,8 +126,8 @@ export default {
     "How is Stateri funded?",
   ],
   "faq.stateri-est-un-projet-independant": [
-    "Stateri est un projet indépendant développé avec passion. Les fonctionnalités de base sont gratuites ; il n'y a aucune publicité et vos données ne sont jamais revendues. Le modèle économique pourra évoluer avec le temps, et tout changement serait annoncé à l'avance sur ce site.",
-    "Stateri is an independent project built with passion. Core features are free; there is no advertising and your data is never resold. The business model may evolve over time, and any change would be announced in advance on this site.",
+    "Les fonctionnalités de base sont gratuites ; il n'y a aucune publicité et vos données ne sont jamais revendues. Le modèle économique pourra évoluer avec le temps, et tout changement serait annoncé à l'avance sur ce site.",
+    "Core features are free; there is no advertising and your data is never resold. The business model may evolve over time, and any change would be announced in advance on this site.",
   ],
   "faq.ouvrir-le-menu": [
     "Ouvrir le menu",

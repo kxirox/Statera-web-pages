@@ -6,8 +6,8 @@ export default {
     "Ready in 3 steps",
   ],
   "index.carte-demarrage-texte": [
-    "Installez l'application, connectez votre Google Drive, ajoutez vos comptes.",
-    "Install the app, connect your Google Drive, add your accounts.",
+    "Installez l'application et ajoutez vos comptes. La sauvegarde Google Drive est facultative.",
+    "Install the app and add your accounts. Google Drive backup is optional.",
   ],
   "index.carte-previsionnel": [
     "Budget prévisionnel",
@@ -74,20 +74,20 @@ export default {
     "Stateri — Budget and net worth interface",
   ],
   "index.compte-en-30-secondes-une": [
-    "Compte en 30 secondes<small>Une adresse e-mail suffit</small>",
-    "Account in 30 seconds<small>An e-mail address is enough</small>",
+    "Aucun compte obligatoire<small>La connexion Google est facultative</small>",
+    "No account required<small>Google sign-in is optional</small>",
   ],
   "index.donnees-sur-votre-drive-zero": [
-    "Données sur votre Drive<small>Rien n'est envoyé à Stateri</small>",
-    "Data on your Drive<small>Nothing is sent to Stateri</small>",
+    "Données sur votre appareil<small>Jamais envoyées à Stateri</small>",
+    "Data on your device<small>Never sent to Stateri</small>",
   ],
   "index.qu-est-ce-que-stateri": [
     "Qu'est-ce que Stateri ?",
     "What is Stateri?",
   ],
   "index.stateri-est-une-application-de": [
-    "Stateri est une application de budget personnel en français, dont <strong>toutes les fonctionnalités de base sont gratuites</strong> et dont les <strong>données financières restent sur votre appareil</strong>. Stateri ne reçoit ni ne stocke vos transactions, vos soldes ou vos investissements. Vous pouvez sauvegarder dans <strong>votre propre Google Drive</strong>. Elle gère plusieurs comptes et plusieurs devises (euros, francs suisses), fonctionne hors ligne et s'ouvre dans le navigateur, sans installation.",
-    "Stateri is a personal budget app whose <strong>core features are all free</strong> and whose <strong>financial data stays on your device</strong>. Stateri neither receives nor stores your transactions, balances or investments. You can back up to <strong>your own Google Drive</strong>. It handles several accounts and several currencies (euros, Swiss francs), works offline and opens in the browser, with nothing to install.",
+    "Stateri est une application de budget personnel en français et en anglais, dont <strong>toutes les fonctionnalités de base sont gratuites</strong> et dont les <strong>données financières restent sur votre appareil</strong>. Stateri ne reçoit ni ne stocke vos transactions, vos soldes ou vos investissements. Vous pouvez sauvegarder dans <strong>votre propre Google Drive</strong>. Elle gère plusieurs comptes et plusieurs devises (euros, francs suisses), fonctionne hors ligne et s'ouvre dans le navigateur, sans installation.",
+    "Stateri is a personal budget app in French and English, where <strong>all core features are free</strong> and your <strong>financial data stays on your device</strong>. Stateri neither receives nor stores your transactions, balances or investments. You can back up to <strong>your own Google Drive</strong>. It handles several accounts and currencies (euros, Swiss francs), works offline and opens in the browser, no installation needed.",
   ],
   "index.pour-qui-pour-celles-et": [
     "Pour qui ? Pour celles et ceux qui veulent suivre leur budget sans confier leurs données à une entreprise. Le compromis : pas de synchronisation bancaire automatique, on saisit ou on importe un fichier CSV.",
@@ -166,8 +166,8 @@ export default {
     "Mint shut down in 2024. 20 million users lost everything.",
   ],
   "index.avec-stateri-meme-si-on": [
-    "Avec Stateri, même si on ferme demain, vos données restent sur votre Drive. Vous les contrôlez. Toujours.",
-    "With Stateri, even if we shut down tomorrow, your data stays on your Drive. You control it. Always.",
+    "Avec Stateri, vos données sont sur votre appareil. Si vous activez la sauvegarde, une copie est dans votre propre Drive. Elle y reste, même si nous fermons.",
+    "With Stateri, your data is on your device. If you turn on backup, a copy is in your own Drive. It stays there, even if we shut down.",
   ],
   "index.bankin": [
     "Bankin'",
@@ -190,8 +190,8 @@ export default {
     "Our choice ✓",
   ],
   "index.on-ne-peut-pas-vendre": [
-    "\"On ne peut pas vendre ce qu'on n'a pas.\" Aucune donnée financière chez nous. Tout reste sur votre appareil, avec une sauvegarde facultative sur votre Drive personnel.",
-    "\"You can't sell what you don't have.\" No financial data on our side. Everything stays on your device, with an optional backup on your personal Drive.",
+    "\"On ne peut pas vendre ce qu'on n'a pas.\" Aucune donnée financière chez nous. Vos données restent sur votre appareil, avec une sauvegarde facultative sur votre propre Drive.",
+    "\"You can't sell what you don't have.\" No financial data with us. Your data stays on your device, with an optional backup to your own Drive.",
   ],
   "index.apercu": [
     "Aperçu",
@@ -250,8 +250,8 @@ export default {
     "The Stateri icon appears on your home screen. The app works even without an internet connection.",
   ],
   "index.votre-sauvegarde-google-drive-est": [
-    "Votre sauvegarde Google Drive est privée. Stateri ne peut pas accéder à votre Drive, ni lire vos données. Vos informations financières restent uniquement sur cet appareil et sur votre Google Drive personnel.",
-    "Your Google Drive backup is private. Stateri cannot access your Drive or read your data. Your financial information stays only on this device and on your personal Google Drive.",
+    "La sauvegarde est facultative. Elle va dans votre propre Google Drive. Stateri ne touche que les fichiers qu'il a créés. Vos dépenses ne sont jamais envoyées à Stateri.",
+    "Backup is optional. It goes to your own Google Drive. Stateri only touches the files it created. Your expenses are never sent to Stateri.",
   ],
   "index.commencer": [
     "Commencer",
@@ -262,8 +262,8 @@ export default {
     "Your budget, your rules.",
   ],
   "index.une-adresse-e-mail-suffit": [
-    "Une adresse e-mail suffit, aucune carte bleue. Vos données financières sur votre téléphone, sur votre Drive — nulle part ailleurs.",
-    "An e-mail address is enough, no credit card. Your financial data on your phone, on your Drive — nowhere else.",
+    "Aucun compte obligatoire, aucune carte bancaire. Vos dépenses ne sont jamais envoyées à Stateri.",
+    "No account required, no credit card. Your expenses are never sent to Stateri.",
   ],
   "index.guide-d-installation": [
     "Guide d'installation →",

@@ -6,20 +6,20 @@ export default {
     "How it works — Stateri",
   ],
   "comment-ca-marche.demarrez-avec-stateri-en-3": [
-    "Démarrez avec Stateri en 3 étapes : installez l'app, connectez votre Google Drive, ajoutez vos comptes. Fonctionnalités de base gratuites, données financières chez vous, 100% privé.",
-    "Get started with Stateri in 3 steps: install the app, connect your Google Drive, add your accounts. Core features free, financial data stays with you, 100% private.",
+    "Démarrez avec Stateri en 3 étapes : installez l'application, sauvegardez si vous voulez dans votre propre Google Drive, ajoutez vos comptes. Fonctionnalités de base gratuites, sans connexion à votre banque.",
+    "Get started with Stateri in 3 steps: install the app, back up to your own Google Drive if you want, add your accounts. Core features free, no connection to your bank.",
   ],
   "comment-ca-marche.demarrage-installation-premiers-pas": [
     "Démarrage · Installation · Premiers pas",
     "Getting started · Installation · First steps",
   ],
   "comment-ca-marche.pret-en-3-minutes-pour": [
-    "Prêt en <em>3 minutes</em>,<br />pour toujours privé.",
-    "Ready in <em>3 minutes</em>,<br />private forever.",
+    "Prêt en <em>3 minutes</em>,<br />sans connecter votre banque.",
+    "Ready in <em>3 minutes</em>,<br />without linking your bank.",
   ],
   "comment-ca-marche.une-simple-adresse-e-mail": [
-    "Une simple adresse e-mail pour créer votre compte, aucune carte bancaire. Vos données financières vivent sur votre Google Drive — et nulle part ailleurs.",
-    "Just an e-mail address to create your account, no credit card. Your financial data lives on your Google Drive — and nowhere else.",
+    "Aucun compte obligatoire, aucune carte bancaire. Vos dépenses ne sont jamais envoyées à Stateri.",
+    "No account required, no credit card. Your expenses are never sent to Stateri.",
   ],
   "comment-ca-marche.installation": [
     "Installation",
@@ -58,36 +58,36 @@ export default {
     "Stateri — Installing on Android from Chrome",
   ],
   "comment-ca-marche.connexion-google-drive": [
-    "Connexion Google Drive",
-    "Google Drive connection",
+    "Sauvegarde facultative",
+    "Optional backup",
   ],
   "comment-ca-marche.connectez-votre-google-drive": [
-    "Connectez votre<br /><em>Google Drive</em>",
-    "Connect your<br /><em>Google Drive</em>",
+    "Sauvegardez sur<br />votre <em>Google Drive</em>",
+    "Back up to<br />your <em>Google Drive</em>",
   ],
   "comment-ca-marche.au-premier-lancement-stateri-vous": [
-    "Au premier lancement, Stateri vous demande l'autorisation d'accéder à votre Google Drive. C'est là que toutes vos données seront stockées — uniquement chez vous, jamais envoyées à Stateri.",
-    "On first launch, Stateri asks for permission to access your Google Drive. That is where all your data will be stored — only with you, never sent to Stateri.",
+    "Au premier lancement, Stateri propose de connecter Google pour sauvegarder dans votre propre Drive. C'est facultatif : vous pouvez le faire plus tard.",
+    "On first launch, Stateri offers to connect Google so you can back up to your own Drive. It is optional: you can do it later.",
   ],
   "comment-ca-marche.cliquez-sur-se-connecter-avec": [
     "Cliquez sur <strong>\"Se connecter avec Google\"</strong>",
     "Tap <strong>\"Sign in with Google\"</strong>",
   ],
   "comment-ca-marche.autorisez-stateri-a-creer-un": [
-    "Autorisez Stateri à créer un fichier sur votre Drive",
-    "Allow Stateri to create a file on your Drive",
+    "Autorisez Stateri à créer ses fichiers sur votre Drive",
+    "Allow Stateri to create its files on your Drive",
   ],
   "comment-ca-marche.un-fichier-stateri-json-est": [
-    "Un fichier <strong>stateri.json</strong> est créé dans votre Drive personnel",
-    "A <strong>stateri.json</strong> file is created in your personal Drive",
+    "Les sauvegardes sont des fichiers <strong>stateri-date-heure.json</strong> dans votre Drive",
+    "Backups are <strong>stateri-date-time.json</strong> files in your Drive",
   ],
   "comment-ca-marche.vous-pouvez-le-consulter-le": [
-    "Vous pouvez le consulter, le copier ou le supprimer à tout moment",
-    "You can view, copy or delete it at any time",
+    "Vous pouvez les consulter, les copier ou les supprimer à tout moment",
+    "You can view, copy or delete them at any time",
   ],
   "comment-ca-marche.stateri-accede-uniquement-au-fichier": [
-    "Stateri accède <strong>uniquement au fichier qu'il crée</strong> — pas à vos autres fichiers Drive. L'accès est limité et révocable depuis votre compte Google à tout moment.",
-    "Stateri accesses <strong>only the file it creates</strong> — not your other Drive files. Access is limited and can be revoked from your Google account at any time.",
+    "Stateri accède <strong>seulement aux fichiers qu'il a créés</strong>, pas à vos autres fichiers Drive. Vous pouvez retirer cet accès depuis votre compte Google à tout moment.",
+    "Stateri accesses <strong>only the files it created</strong>, not your other Drive files. You can remove this access from your Google account at any time.",
   ],
   "comment-ca-marche.stateri-connexion-et-synchronisation": [
     "Stateri — Connexion et synchronisation Google Drive",
@@ -186,8 +186,8 @@ export default {
     "Import your statements",
   ],
   "comment-ca-marche.importez-un-fichier-csv-depuis": [
-    "Importez un fichier CSV depuis Crédit Mutuel, Revolut ou n'importe quelle banque.",
-    "Import a CSV file from Crédit Mutuel, Revolut or any bank.",
+    "Importez le relevé CSV ou Excel de votre banque, par exemple Crédit Mutuel ou Revolut.",
+    "Import your bank's CSV or Excel statement, for example from Crédit Mutuel or Revolut.",
   ],
   "comment-ca-marche.pret-a-demarrer": [
     "Prêt à démarrer ?",
@@ -198,8 +198,8 @@ export default {
     "3 minutes to <em style=\"font-style:italic; color:var(--accent);\">set everything up.</em>",
   ],
   "comment-ca-marche.ouvrez-l-application-connectez-votre": [
-    "Ouvrez l'application, connectez votre Drive et ajoutez votre premier compte. Aucune carte bleue nécessaire pour commencer.",
-    "Open the app, connect your Drive and add your first account. No credit card needed to get started.",
+    "Ouvrez l'application et ajoutez votre premier compte. Aucune carte bancaire pour commencer.",
+    "Open the app and add your first account. No credit card needed to get started.",
   ],
   "comment-ca-marche.ouvrir-stateri": [
     "Ouvrir Stateri",

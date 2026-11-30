@@ -32,8 +32,8 @@
   "c5e661810a"
  ],
  "application-budget-privee.il-suffit-de-se-connecter": [
-  "d2493901a6",
-  "ba37ce65e9"
+  "042cea1ddb",
+  "64568be1ee"
  ],
  "application-budget-privee.stateri-se-connecte-t-elle": [
   "2f916b7397",
@@ -52,8 +52,8 @@
   "35d7c16a27"
  ],
  "application-budget-privee.stateri-est-une-application-de-2": [
-  "8c9ff5d089",
-  "af6e6de618"
+  "c3998cf4e8",
+  "bb85e883a3"
  ],
  "application-budget-privee.vous-pouvez-en-plus-sauvegarder": [
   "9d7f529622",
@@ -88,8 +88,8 @@
   "8b3d4b7d43"
  ],
  "application-budget-privee.vous-stateri-n-a-pas": [
-  "7959405699",
-  "1f4d886aa9"
+  "30c6432d95",
+  "a1439f512e"
  ],
  "application-budget-privee.acces-a-mon-drive": [
   "bce66c90da",
@@ -108,8 +108,8 @@
   "85dfa32c97"
  ],
  "application-budget-privee.connexion-avec-un-compte-google": [
-  "f5c30e79f7",
-  "41b45ca42b"
+  "3271a0d350",
+  "cd37297a57"
  ],
  "application-budget-privee.plateformes": [
   "692c1f85d6",
@@ -144,7 +144,7 @@
   "89b86ab0e6"
  ],
  "application-budget-privee.francais": [
-  "89d70818f9",
+  "1d7e0f3296",
   "ca87defbc7"
  ],
  "application-budget-privee.transparence": [
@@ -164,12 +164,12 @@
   "67fdc0f674"
  ],
  "application-budget-privee.part-vers-votre-google-drive": [
-  "05ba3f93ce",
-  "05305671d4"
+  "c8b5b7fd48",
+  "40e0f2721d"
  ],
  "application-budget-privee.est-collecte-par-stateri-votre": [
-  "298e8c9028",
-  "04b2094c82"
+  "b714c548bd",
+  "dbe8c9e67b"
  ],
  "application-budget-privee.le-compromis-dit-franchement-comme": [
   "fe1c94dd6a",
@@ -182,6 +182,10 @@
  "application-budget-privee.plus-de-reponses-dans-la": [
   "a0bdbc6c2c",
   "46421ce933"
+ ],
+ "application-budget-privee.dictee-ia-sort": [
+  "3aa6449737",
+  "bf77576889"
  ],
  "budget-euro-franc-suisse.application-de-budget-en-euros": [
   "9b37d6e7e1",
@@ -380,20 +384,20 @@
   "42c6fe696d"
  ],
  "comment-ca-marche.demarrez-avec-stateri-en-3": [
-  "183a75e907",
-  "4655394162"
+  "b13fa9b755",
+  "baa0968634"
  ],
  "comment-ca-marche.demarrage-installation-premiers-pas": [
   "edf5513e1a",
   "013fc1a3d5"
  ],
  "comment-ca-marche.pret-en-3-minutes-pour": [
-  "f582e05f2f",
-  "4789df6ebb"
+  "814888c960",
+  "55fb89b9bf"
  ],
  "comment-ca-marche.une-simple-adresse-e-mail": [
-  "66e1a20aa2",
-  "e87a479fb1"
+  "b78f72860b",
+  "4e342c1161"
  ],
  "comment-ca-marche.installation": [
   "c81b79df3c",
@@ -432,36 +436,36 @@
   "7fa052a6ac"
  ],
  "comment-ca-marche.connexion-google-drive": [
-  "8512b6742d",
-  "5c01eb0d81"
+  "1d302e6958",
+  "5d8f18b916"
  ],
  "comment-ca-marche.connectez-votre-google-drive": [
-  "b039ad9942",
-  "04087bf6f1"
+  "ba881e6ced",
+  "54cc1767e7"
  ],
  "comment-ca-marche.au-premier-lancement-stateri-vous": [
-  "7c63166099",
-  "dae0991975"
+  "e53f1dae7c",
+  "e209a1cc23"
  ],
  "comment-ca-marche.cliquez-sur-se-connecter-avec": [
   "8177cad232",
   "e25ccf505e"
  ],
  "comment-ca-marche.autorisez-stateri-a-creer-un": [
-  "51a4879c59",
-  "a5e310ce39"
+  "47eb3cb095",
+  "653eef9ac2"
  ],
  "comment-ca-marche.un-fichier-stateri-json-est": [
-  "a33eb47f49",
-  "70481fc4d7"
+  "98cd045468",
+  "528fc996a8"
  ],
  "comment-ca-marche.vous-pouvez-le-consulter-le": [
-  "90f06f9214",
-  "c48cd62fe6"
+  "48da71666d",
+  "35f844b5be"
  ],
  "comment-ca-marche.stateri-accede-uniquement-au-fichier": [
-  "bb12d3450c",
-  "c72fdc9997"
+  "02797562fa",
+  "6edbedb72c"
  ],
  "comment-ca-marche.stateri-connexion-et-synchronisation": [
   "bbfc5261d1",
@@ -560,8 +564,8 @@
   "5675f72e07"
  ],
  "comment-ca-marche.importez-un-fichier-csv-depuis": [
-  "46730b0d20",
-  "c95d743252"
+  "7c6cbddda0",
+  "7a6905374b"
  ],
  "comment-ca-marche.pret-a-demarrer": [
   "5a85021db2",
@@ -572,8 +576,8 @@
   "dd57b6b20b"
  ],
  "comment-ca-marche.ouvrez-l-application-connectez-votre": [
-  "376241e535",
-  "dc076f5b7e"
+  "78d00188df",
+  "e2322487f5"
  ],
  "comment-ca-marche.ouvrir-stateri": [
   "9638fd1b6c",
@@ -1480,8 +1484,8 @@
   "1b86940d9b"
  ],
  "faq.stateri-est-un-projet-independant": [
-  "5d01354671",
-  "2d1a75df1f"
+  "6c12e46433",
+  "eb58245e7b"
  ],
  "faq.ouvrir-le-menu": [
   "43c7e150db",
@@ -2004,8 +2008,8 @@
   "8e11e5bd71"
  ],
  "index.carte-demarrage-texte": [
-  "1e1ed253be",
-  "6b7c845e28"
+  "88edcdfcc5",
+  "83b857b247"
  ],
  "index.carte-previsionnel": [
   "39fe7ef38b",
@@ -2072,20 +2076,20 @@
   "68381e02fb"
  ],
  "index.compte-en-30-secondes-une": [
-  "9bf879b99e",
-  "954e401175"
+  "9f0a922fe5",
+  "a3b863473b"
  ],
  "index.donnees-sur-votre-drive-zero": [
-  "58fe30b0ec",
-  "d39a47870f"
+  "3f307de177",
+  "85d924b3cf"
  ],
  "index.qu-est-ce-que-stateri": [
   "1921656f05",
   "751e9a1ae3"
  ],
  "index.stateri-est-une-application-de": [
-  "02571e7e08",
-  "4f08d839e2"
+  "cd38f8bfff",
+  "e2d61e58e7"
  ],
  "index.pour-qui-pour-celles-et": [
   "12056c86fd",
@@ -2164,8 +2168,8 @@
   "1a024e6c5b"
  ],
  "index.avec-stateri-meme-si-on": [
-  "c61bee0f5c",
-  "fee9eb23ce"
+  "a98cafccf2",
+  "f3a5cb1b11"
  ],
  "index.bankin": [
   "35766df0a2",
@@ -2188,8 +2192,8 @@
   "96534e39a5"
  ],
  "index.on-ne-peut-pas-vendre": [
-  "e877deda64",
-  "c9c9d1b16c"
+  "d325e8061c",
+  "100303b4fc"
  ],
  "index.apercu": [
   "f0f5300429",
@@ -2248,8 +2252,8 @@
   "a547f25ee9"
  ],
  "index.votre-sauvegarde-google-drive-est": [
-  "5d95339fd8",
-  "fc4aeb8705"
+  "14bb678792",
+  "ec76de2718"
  ],
  "index.commencer": [
   "d9cb4f357b",
@@ -2260,8 +2264,8 @@
   "752e939e39"
  ],
  "index.une-adresse-e-mail-suffit": [
-  "5a482b7fcd",
-  "9e8eb84572"
+  "b78f72860b",
+  "4e342c1161"
  ],
  "index.guide-d-installation": [
   "4bcf32d5ac",
@@ -2496,8 +2500,8 @@
   "b15c4ccbcb"
  ],
  "installer.stateri-s-installe-directement-depui": [
-  "8a42f78a3b",
-  "8fc4c31d1a"
+  "208a4a8413",
+  "1bdf51b279"
  ],
  "installer.adresse-de-l-application": [
   "52e143bfb9",
@@ -2656,32 +2660,32 @@
   "6b41bb7a24"
  ],
  "installer.oui-stateri-ne-stocke-aucune": [
-  "90307cba89",
-  "c54609c378"
+  "cd2614310e",
+  "fffce1928d"
  ],
  "installer.faut-il-creer-un-compte": [
   "4cad9a2155",
   "4878521436"
  ],
  "installer.oui-la-creation-d-un": [
-  "173d19fad7",
-  "5091c0b7a6"
+  "2ace520a00",
+  "a90847a240"
  ],
  "installer.l-application-fonctionne-t-elle": [
   "44f3ac98e3",
   "54d97b564e"
  ],
  "installer.oui-stateri-est-offline-first": [
-  "fdbf8df7b0",
-  "6456c17487"
+  "23e9fbd55a",
+  "24f00136d3"
  ],
  "installer.puis-je-l-utiliser-sur": [
   "9698e0e631",
   "2aaa81bf97"
  ],
  "installer.oui-installez-stateri-sur-autant": [
-  "5dd6d89231",
-  "b787eae5e1"
+  "dc8dedb587",
+  "1541cb47cf"
  ],
  "installer.pourquoi-utiliser-safari-sur-iphone": [
   "9c4b550065",
@@ -3704,8 +3708,8 @@
   "2689ad202a"
  ],
  "privacy.stateri-est-developpee-et-maintenue": [
-  "b08f844041",
-  "5a05039d72"
+  "89fcc8ba34",
+  "bdd69732da"
  ],
  "privacy.donnees-collectees": [
   "87d2d3e044",

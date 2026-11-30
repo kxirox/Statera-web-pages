@@ -18,8 +18,8 @@ export default {
     "Install <em>Stateri</em><br />on your phone",
   ],
   "installer.stateri-s-installe-directement-depui": [
-    "Stateri s'installe directement depuis votre navigateur en 30 secondes — sans App Store et sans Play Store. Seule une adresse e-mail est nécessaire pour créer votre compte. Suivez simplement les étapes ci-dessous selon votre téléphone.",
-    "Stateri installs straight from your browser in 30 seconds — no App Store and no Play Store. Only an e-mail address is needed to create your account. Just follow the steps below for your phone.",
+    "Stateri s'installe directement depuis votre navigateur en 30 secondes, sans App Store et sans Play Store. Aucun compte n'est obligatoire. Suivez simplement les étapes ci-dessous selon votre téléphone.",
+    "Stateri installs straight from your browser in 30 seconds, with no App Store and no Play Store. No account is required. Just follow the steps below for your phone.",
   ],
   "installer.adresse-de-l-application": [
     "Adresse de l'application",
@@ -178,32 +178,32 @@ export default {
     "Is my data safe?",
   ],
   "installer.oui-stateri-ne-stocke-aucune": [
-    "Oui. Stateri ne stocke aucune donnée financière sur ses propres serveurs. Toutes vos données sont sauvegardées directement sur <strong>votre compte Google Drive</strong>, qui vous appartient entièrement.",
-    "Yes. Stateri stores no financial data on its own servers. All your data is saved directly to <strong>your Google Drive account</strong>, which belongs entirely to you.",
+    "Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri. Ils sont enregistrés sur votre appareil. La sauvegarde, facultative, va dans <strong>votre propre Google Drive</strong>.",
+    "Your expenses, accounts and net worth are never sent to Stateri. They are saved on your device. The optional backup goes to <strong>your own Google Drive</strong>.",
   ],
   "installer.faut-il-creer-un-compte": [
     "Faut-il créer un compte Stateri ?",
     "Do I have to create a Stateri account?",
   ],
   "installer.oui-la-creation-d-un": [
-    "Oui. La création d'un compte se fait avec une simple adresse e-mail — c'est la seule donnée personnelle que Stateri conserve. Vos données financières, elles, ne quittent pas votre appareil et votre Google Drive.",
-    "Yes. An account is created with a simple e-mail address — it is the only personal data Stateri keeps. Your financial data stays on your device and your Google Drive.",
+    "Non, ce n'est pas obligatoire. La connexion avec Google sert à la sauvegarde sur votre Drive. Si vous vous connectez, Stateri garde une fiche de compte minimale : voir la <a href=\"privacy.html\">politique de confidentialité</a>.",
+    "No, it is not required. Signing in with Google is for backup to your Drive. If you sign in, Stateri keeps a minimal account record: see the <a href=\"privacy.html\">privacy policy</a>.",
   ],
   "installer.l-application-fonctionne-t-elle": [
     "L'application fonctionne-t-elle sans internet ?",
     "Does the app work without internet?",
   ],
   "installer.oui-stateri-est-offline-first": [
-    "Oui. Stateri est offline-first : une fois installée, elle fonctionne entièrement sans connexion. La synchronisation avec Google Drive se fait automatiquement quand une connexion est disponible.",
-    "Yes. Stateri is offline-first: once installed, it works entirely without a connection. Syncing with Google Drive happens automatically when a connection is available.",
+    "Oui. Une fois installée, Stateri fonctionne sans connexion. Il en faut une pour la sauvegarde sur Google Drive.",
+    "Yes. Once installed, Stateri works without a connection. You need one for Google Drive backup.",
   ],
   "installer.puis-je-l-utiliser-sur": [
     "Puis-je l'utiliser sur plusieurs appareils ?",
     "Can I use it on several devices?",
   ],
   "installer.oui-installez-stateri-sur-autant": [
-    "Oui. Installez Stateri sur autant d'appareils que vous voulez. Vos données se synchronisent automatiquement via votre Google Drive commun.",
-    "Yes. Install Stateri on as many devices as you like. Your data syncs automatically through your shared Google Drive.",
+    "Oui. Pour retrouver vos données d'un appareil à l'autre, activez la sauvegarde et connectez le même compte Google sur chacun. Avant un remplacement qui effacerait quelque chose, Stateri vous demande.",
+    "Yes. To find your data from one device to another, turn on backup and sign in with the same Google account on each. Before a replacement that would erase something, Stateri asks you.",
   ],
   "installer.pourquoi-utiliser-safari-sur-iphone": [
     "Pourquoi utiliser Safari sur iPhone et pas Chrome ?",

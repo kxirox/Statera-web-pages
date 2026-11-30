@@ -34,8 +34,8 @@ export default {
     "Do I have to create an account?",
   ],
   "application-budget-privee.il-suffit-de-se-connecter": [
-    "Il suffit de se connecter avec un compte Google. Seule l'adresse e-mail est collectée, pour le compte ; les données financières n'en font pas partie. Le détail est dans la politique de confidentialité.",
-    "You just sign in with a Google account. Only the e-mail address is collected, for the account; financial data is not part of it. The details are in the privacy policy.",
+    "Non. L'application fonctionne sans compte. La connexion avec Google sert à la sauvegarde sur votre Drive. Si vous vous connectez, Stateri garde une fiche de compte minimale, sans donnée financière. Le détail est dans la politique de confidentialité.",
+    "No. The app works without an account. Signing in with Google is for backup to your Drive. If you sign in, Stateri keeps a minimal account record, with no financial data. Details are in the privacy policy.",
   ],
   "application-budget-privee.stateri-se-connecte-t-elle": [
     "Stateri se connecte-t-elle automatiquement à ma banque ?",
@@ -54,8 +54,8 @@ export default {
     "A budget app<br /><em>that doesn't keep your data.</em>",
   ],
   "application-budget-privee.stateri-est-une-application-de-2": [
-    "Stateri est une application de budget personnel gratuite, en français, dont les données financières restent sur votre appareil. Stateri ne reçoit ni ne stocke vos transactions, vos soldes ou vos investissements : ils ne sont jamais envoyés à Stateri.",
-    "Stateri is a free personal budget app whose financial data stays on your device. Stateri neither receives nor stores your transactions, balances or investments: they are never sent to Stateri.",
+    "Stateri est une application de budget personnel gratuite, en français et en anglais, dont les données financières restent sur votre appareil. Stateri ne reçoit ni ne stocke vos transactions, vos soldes ou vos investissements : ils ne sont jamais envoyés à Stateri.",
+    "Stateri is a free personal budget app, in French and English, where financial data stays on your device. Stateri neither receives nor stores your transactions, balances or investments: they are never sent to Stateri.",
   ],
   "application-budget-privee.vous-pouvez-en-plus-sauvegarder": [
     "Vous pouvez en plus sauvegarder dans <strong>votre propre Google Drive</strong>, avec une permission limitée aux seuls fichiers créés par Stateri.",
@@ -90,8 +90,8 @@ export default {
     "Who can read it?",
   ],
   "application-budget-privee.vous-stateri-n-a-pas": [
-    "Vous. Stateri ne les reçoit jamais, donc ne peut pas les lire.",
-    "You. Stateri never receives it, so it cannot read it.",
+    "Stateri ne les reçoit jamais, donc ne peut pas les lire. La sauvegarde, si vous l'activez, est hébergée par Google, dans votre compte.",
+    "Stateri never receives them, so it cannot read them. The backup, if you turn it on, is hosted by Google, in your account.",
   ],
   "application-budget-privee.acces-a-mon-drive": [
     "Accès à mon Drive",
@@ -110,8 +110,8 @@ export default {
     "Account",
   ],
   "application-budget-privee.connexion-avec-un-compte-google": [
-    "Connexion avec un compte Google ; seule l'adresse e-mail est collectée.",
-    "Sign in with a Google account; only the e-mail address is collected.",
+    "Facultatif, avec un compte Google.",
+    "Optional, with a Google account.",
   ],
   "application-budget-privee.plateformes": [
     "Plateformes",
@@ -146,7 +146,7 @@ export default {
     "Language",
   ],
   "application-budget-privee.francais": [
-    "Français.",
+    "Français et anglais.",
     "French and English.",
   ],
   "application-budget-privee.transparence": [
@@ -166,12 +166,12 @@ export default {
     "<strong>Stays on your device:</strong> your transactions, balances, budgets, accounts and investments.",
   ],
   "application-budget-privee.part-vers-votre-google-drive": [
-    "<strong>Part vers votre Google Drive, si vous activez la sauvegarde :</strong> un fichier de sauvegarde que vous seul pouvez lire, dans votre compte.",
-    "<strong>Goes to your Google Drive, if you turn on backup:</strong> a backup file that only you can read, in your own account.",
+    "<strong>Part vers votre Google Drive, si vous activez la sauvegarde :</strong> un fichier de sauvegarde, dans votre propre compte, hébergé par Google.",
+    "<strong>Goes to your Google Drive, if you turn on backup:</strong> a backup file, in your own account, hosted by Google.",
   ],
   "application-budget-privee.est-collecte-par-stateri-votre": [
-    "<strong>Est collecté par Stateri :</strong> votre adresse e-mail, pour votre compte. C'est tout ; voir la <a href=\"privacy.html\">politique de confidentialité</a>.",
-    "<strong>Is collected by Stateri:</strong> your e-mail address, for your account. That's all; see the <a href=\"privacy.html\">privacy policy</a>.",
+    "<strong>Est gardé par Stateri, si vous vous connectez :</strong> une fiche de compte minimale. Des mesures de visite anonymes sont aussi faites. Jamais vos dépenses. Voir la <a href=\"privacy.html\">politique de confidentialité</a>.",
+    "<strong>Kept by Stateri, if you sign in:</strong> a minimal account record. Anonymous visit statistics are also measured. Never your expenses. See the <a href=\"privacy.html\">privacy policy</a>.",
   ],
   "application-budget-privee.le-compromis-dit-franchement-comme": [
     "<strong>Le compromis, dit franchement.</strong> Comme vos opérations ne passent par aucun serveur de Stateri, Stateri ne peut pas se brancher seule à votre banque. Vous importez un fichier ou vous saisissez. Si vous voulez une synchronisation automatique, regardez le <a href=\"comparatif.html\">comparatif</a>.",
@@ -184,5 +184,9 @@ export default {
   "application-budget-privee.plus-de-reponses-dans-la": [
     "Plus de réponses dans la <a href=\"faq.html\">FAQ complète</a>.",
     "More answers in the <a href=\"faq.html\">full FAQ</a>.",
+  ],
+  "application-budget-privee.dictee-ia-sort": [
+    "<strong>Part vers un service tiers, si vous activez la dictée par IA :</strong> la phrase dictée, envoyée au service que vous choisissez. Elle est éteinte au départ.",
+    "<strong>Goes to a third-party service, if you turn on AI voice entry:</strong> the dictated sentence, sent to the service you choose. It is off by default.",
   ],
 };

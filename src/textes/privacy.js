@@ -94,8 +94,8 @@ export default {
     "Stateri is a progressive web app (PWA) for personal budget management available at <a href=\"https://app.stateri.fr\" target=\"_blank\" rel=\"noopener\">app.stateri.fr</a>.",
   ],
   "privacy.stateri-est-developpee-et-maintenue": [
-    "Stateri est développée et maintenue par un développeur indépendant (ci-après « nous » ou « l'éditeur »).",
-    "Stateri is developed and maintained by an independent developer (hereinafter \"we\" or \"the publisher\").",
+    "Stateri est développée et maintenue par son éditeur (ci-après « nous »).",
+    "Stateri is developed and maintained by its publisher (hereinafter \"we\").",
   ],
   "privacy.donnees-collectees": [
     "Données collectées",
