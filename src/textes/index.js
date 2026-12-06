@@ -133,13 +133,13 @@ export default {
     "Camemberts par catégorie, histogramme 12 mois, évolution du solde et vue 30 jours glissants.",
     "Pie charts by category, 12-month histogram, balance over time and a rolling 30-day view.",
   ],
-  "index.import-csv-et-credit-mutuel": [
-    "Import CSV et Crédit Mutuel",
-    "CSV and Crédit Mutuel import",
+  "index.import-releve-titre": [
+    "Importer un relevé",
+    "Import a statement",
   ],
-  "index.importez-vos-releves-bancaires-en": [
-    "Importez vos relevés bancaires en un clic. Format CSV personnalisé, Excel Crédit Mutuel et Revolut.",
-    "Import your bank statements in one click. Custom CSV format, Crédit Mutuel Excel and Revolut.",
+  "index.import-releve-texte": [
+    "Importez le relevé de votre banque (Excel ou CSV), vérifiez ce que Stateri a compris, puis classez.",
+    "Import your bank statement (Excel or CSV), check what Stateri understood, then sort.",
   ],
   "index.patrimoine-et-investissements": [
     "Patrimoine et investissements",
@@ -294,8 +294,8 @@ export default {
     "Net worth and investment tracking",
   ],
   "index.schema-feature-6": [
-    "Import CSV (Crédit Mutuel, Revolut) et export",
-    "CSV import (Crédit Mutuel, Revolut) and export",
+    "Import de relevés bancaires (Excel ou CSV) et export",
+    "Bank statement import (Excel or CSV) and export",
   ],
   "index.schema-feature-7": [
     "Budget prévisionnel et dépenses récurrentes",

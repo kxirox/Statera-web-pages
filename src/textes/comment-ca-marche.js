@@ -186,8 +186,8 @@ export default {
     "Import your statements",
   ],
   "comment-ca-marche.importez-un-fichier-csv-depuis": [
-    "Importez le relevé CSV ou Excel de votre banque, par exemple Crédit Mutuel ou Revolut.",
-    "Import your bank's CSV or Excel statement, for example from Crédit Mutuel or Revolut.",
+    "Importez le relevé CSV ou Excel de votre banque, puis vérifiez ce que Stateri a compris.",
+    "Import your bank's CSV or Excel statement, then check what Stateri understood.",
   ],
   "comment-ca-marche.pret-a-demarrer": [
     "Prêt à démarrer ?",

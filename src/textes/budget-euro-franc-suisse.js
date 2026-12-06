@@ -42,8 +42,8 @@ export default {
     "Are my bank accounts connected to Stateri?",
   ],
   "budget-euro-franc-suisse.non-il-n-y-a": [
-    "Non, il n'y a pas de synchronisation bancaire automatique. Vous saisissez vos opérations ou vous importez un fichier CSV (modèle fourni, Crédit Mutuel, Revolut). Vos données restent sur votre appareil, avec une sauvegarde facultative dans votre propre Google Drive.",
-    "No, there is no automatic bank sync. You enter your transactions or import a CSV file (provided template, Crédit Mutuel, Revolut). Your data stays on your device, with an optional backup to your own Google Drive.",
+    "Non, il n'y a pas de synchronisation bancaire automatique. Vous saisissez vos opérations ou vous importez le relevé de votre banque (Excel ou CSV). Vos données restent sur votre appareil, avec une sauvegarde facultative dans votre propre Google Drive.",
+    "No, there is no automatic bank sync. You enter your transactions or import your bank statement (Excel or CSV). Your data stays on your device, with an optional backup to your own Google Drive.",
   ],
   "budget-euro-franc-suisse.euro-franc-suisse-budget-unique": [
     "Euro · Franc suisse · Budget unique",

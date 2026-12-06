@@ -42,8 +42,8 @@ export default {
     "Does Stateri connect to my bank automatically?",
   ],
   "application-budget-privee.non-il-n-y-a": [
-    "Non. Il n'y a pas de synchronisation bancaire : on saisit ses opérations (y compris à la voix) ou on importe un fichier CSV, par exemple de Crédit Mutuel ou de Revolut. C'est le prix à payer pour que vos identifiants bancaires ne passent jamais par Stateri.",
-    "No. There is no bank sync: you enter your transactions (including by voice) or import a CSV file, for example from Crédit Mutuel or Revolut. That is the price of making sure your bank credentials never pass through Stateri.",
+    "Non. Il n'y a pas de synchronisation bancaire : on saisit ses opérations (y compris à la voix) ou on importe le relevé de sa banque (Excel ou CSV). C'est le prix à payer pour que vos identifiants bancaires ne passent jamais par Stateri.",
+    "No. There is no bank sync: you enter your transactions (including by voice) or import your bank statement (Excel or CSV). That is the price of making sure your bank credentials never pass through Stateri.",
   ],
   "application-budget-privee.budget-prive-sans-serveur-gratuit": [
     "Budget privé · Données sur l'appareil · Gratuit",

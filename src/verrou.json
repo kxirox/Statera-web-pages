@@ -40,8 +40,8 @@
   "dd34512f78"
  ],
  "application-budget-privee.non-il-n-y-a": [
-  "893c8303fc",
-  "c664b1ba7a"
+  "4f74b3f19c",
+  "785695c2cc"
  ],
  "application-budget-privee.budget-prive-sans-serveur-gratuit": [
   "e53dc4440d",
@@ -228,8 +228,8 @@
   "1066badc47"
  ],
  "budget-euro-franc-suisse.non-il-n-y-a": [
-  "fb1380c44d",
-  "f06c72a691"
+  "f5a6bf5be2",
+  "404a54c83e"
  ],
  "budget-euro-franc-suisse.euro-franc-suisse-budget-unique": [
   "8f960b4310",
@@ -564,8 +564,8 @@
   "5675f72e07"
  ],
  "comment-ca-marche.importez-un-fichier-csv-depuis": [
-  "7c6cbddda0",
-  "7a6905374b"
+  "976e3aa536",
+  "2df81773a7"
  ],
  "comment-ca-marche.pret-a-demarrer": [
   "5a85021db2",
@@ -1888,8 +1888,8 @@
   "174e2e3231"
  ],
  "guide.par-import-fichier-csv-modele": [
-  "921bb4efd0",
-  "d276c7c553"
+  "7ecce2c34c",
+  "cc07e69177"
  ],
  "guide.recurrences-loyer-abonnements-salair": [
   "78c2822bcb",
@@ -2135,13 +2135,13 @@
   "ddfd8de834",
   "1da0211d05"
  ],
- "index.import-csv-et-credit-mutuel": [
-  "946fb3ae33",
-  "a90afbb4f2"
+ "index.import-releve-titre": [
+  "75bae47271",
+  "168dd47f93"
  ],
- "index.importez-vos-releves-bancaires-en": [
-  "a9964bd171",
-  "7e1e9022a6"
+ "index.import-releve-texte": [
+  "6f8fd1d368",
+  "b321ccbe4a"
  ],
  "index.patrimoine-et-investissements": [
   "176902440f",
@@ -2296,8 +2296,8 @@
   "33c0d31b4a"
  ],
  "index.schema-feature-6": [
-  "8301695863",
-  "ba83aebc4f"
+  "395d5b45f9",
+  "951ffc2bcf"
  ],
  "index.schema-feature-7": [
   "0fc7059dd5",

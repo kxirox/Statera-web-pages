@@ -110,8 +110,8 @@ export default {
     "<strong>By voice</strong>: dictation is understood by a local engine, on your device. An external artificial-intelligence connector exists; it is off by default and only turns on with your own key.",
   ],
   "guide.par-import-fichier-csv-modele": [
-    "<strong>Par import</strong> : fichier CSV (modèle fourni), Crédit Mutuel, Revolut. Voir <a href=\"transactions.html\">Transactions</a>.",
-    "<strong>By import</strong>: CSV file (provided template), Crédit Mutuel, Revolut. See <a href=\"transactions.html\">Transactions</a>.",
+    "<strong>Par import</strong> : relevé de votre banque (Excel ou CSV) ou fichier au format Stateri. Voir <a href=\"transactions.html\">Transactions</a>.",
+    "<strong>By import</strong>: your bank statement (Excel or CSV) or a file in the Stateri format. See <a href=\"transactions.html\">Transactions</a>.",
   ],
   "guide.recurrences-loyer-abonnements-salair": [
     "<strong>Récurrences</strong> : loyer, abonnements, salaire, configurés une fois. Voir <a href=\"recurrences.html\">Dépenses récurrentes</a>.",
