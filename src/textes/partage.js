@@ -218,8 +218,8 @@ export default {
     "Your share, finally calculated precisely",
   ],
   "partage.installez-stateri-configurez-votre-t": [
-    "Installez Stateri, configurez votre taux de contribution, et obtenez une vision 100 % personnelle de votre budget — même en partageant des comptes. Données 100% privées sur votre Drive.",
-    "Install Stateri, set your contribution rate, and get a 100% personal view of your budget — even while sharing accounts. 100% private data on your Drive.",
+    "Installez Stateri, configurez votre taux de contribution, et obtenez une vision personnelle de votre budget — même en partageant des comptes. Vos données restent sur votre appareil, avec une sauvegarde facultative dans votre Drive.",
+    "Install Stateri, set your contribution rate, and get a personal view of your budget — even while sharing accounts. Your data stays on your device, with an optional backup to your Drive.",
   ],
   "partage.multi-devise": [
     "Multi-devise",

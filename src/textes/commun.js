@@ -121,9 +121,9 @@ export default {
     "Multi-devises<small>EUR, CHF et plus</small>",
     "Multi-currency<small>EUR, CHF and more</small>",
   ],
-  "commun.open-source-transparent-et-verifiabl": [
-    "Open source<small>Transparent et vérifiable</small>",
-    "Open source<small>Transparent and verifiable</small>",
+  "commun.sans-pub-aucune-publicite-jamais": [
+    "Sans pub<small>Aucune publicité, jamais</small>",
+    "No ads<small>No advertising, ever</small>",
   ],
   "commun.vos-donnees-votre-controle": [
     "Vos données, votre contrôle.",

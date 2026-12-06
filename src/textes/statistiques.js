@@ -6,8 +6,8 @@ export default {
     "Statistics — Analyze your spending — Stateri",
   ],
   "statistiques.visualisez-vos-depenses-par-categori": [
-    "Visualisez vos dépenses par catégorie, suivez l'évolution de votre solde et analysez vos habitudes budgétaires avec les statistiques Stateri. Données 100% privées sur votre Drive.",
-    "Visualize your spending by category, follow the evolution of your balance and analyze your budget habits with Stateri's statistics. 100% private data on your Drive.",
+    "Visualisez vos dépenses par catégorie, suivez l'évolution de votre solde et analysez vos habitudes budgétaires avec les statistiques Stateri. Vos données restent sur votre appareil, avec une sauvegarde facultative dans votre Drive.",
+    "Visualize your spending by category, follow the evolution of your balance and analyze your budget habits with Stateri's statistics. Your data stays on your device, with an optional backup to your Drive.",
   ],
   "statistiques.statistiques-analyse-graphiques": [
     "Statistiques · Analyse · Graphiques",
@@ -18,8 +18,8 @@ export default {
     "Understand your budget,<br /><em>at a glance.</em>",
   ],
   "statistiques.l-onglet-statistiques-de-stateri": [
-    "L'onglet Statistiques de Stateri vous donne une vision claire et détaillée de vos dépenses — par période, par catégorie, par compte. Tout ce dont vous avez besoin pour piloter votre budget. Données 100% privées.",
-    "Stateri's Statistics tab gives you a clear, detailed view of your spending — by period, by category, by account. Everything you need to steer your budget. 100% private data.",
+    "L'onglet Statistiques de Stateri vous donne une vision claire et détaillée de vos dépenses — par période, par catégorie, par compte. Tout ce dont vous avez besoin pour piloter votre budget. Vos données restent sur votre appareil.",
+    "Stateri's Statistics tab gives you a clear, detailed view of your spending — by period, by category, by account. Everything you need to steer your budget. Your data stays on your device.",
   ],
   "statistiques.7-jours-1-mois-1": [
     "7 jours / 1 mois / 1 an / Tout",
@@ -274,8 +274,8 @@ export default {
     "Ready to analyze your budget?",
   ],
   "statistiques.installez-stateri-en-quelques-second": [
-    "Installez Stateri en quelques secondes et accédez à vos statistiques dès la première transaction. Vos données restent sur votre Drive — 100% privées.",
-    "Install Stateri in a few seconds and access your statistics from the very first transaction. Your data stays on your Drive — 100% private.",
+    "Installez Stateri en quelques secondes et accédez à vos statistiques dès la première transaction. Vos données restent sur votre appareil.",
+    "Install Stateri in a few seconds and access your statistics from the very first transaction. Your data stays on your device.",
   ],
   "statistiques.ouvrir-l-application": [
     "Ouvrir l'application",

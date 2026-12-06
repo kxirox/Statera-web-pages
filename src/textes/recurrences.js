@@ -354,7 +354,7 @@ export default {
     "Record once,<br /><em style=\"font-style:italic; color:var(--accent);\">enjoy every month.</em>",
   ],
   "recurrences.installez-stateri-configurez-vos-rec": [
-    "Installez Stateri, configurez vos récurrences en quelques minutes et laissez l'app gérer l'essentiel. Données 100% privées sur votre Google Drive.",
-    "Install Stateri, set up your recurring items in a few minutes and let the app handle the essentials. 100% private data on your Google Drive.",
+    "Installez Stateri, configurez vos récurrences en quelques minutes et laissez l'app gérer l'essentiel. Vos données restent sur votre appareil, avec une sauvegarde facultative dans votre Drive.",
+    "Install Stateri, set up your recurring items in a few minutes and let the app handle the essentials. Your data stays on your device, with an optional backup to your Drive.",
   ],
 };

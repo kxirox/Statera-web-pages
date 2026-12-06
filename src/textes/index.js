@@ -161,37 +161,37 @@ export default {
     "Pourquoi Stateri",
     "Why Stateri",
   ],
-  "index.mint-a-ferme-en-2024": [
-    "Mint a fermé en 2024. 20 millions d'utilisateurs ont tout perdu.",
-    "Mint shut down in 2024. 20 million users lost everything.",
+  "index.priv-titre": [
+    "Vos données restent chez vous.",
+    "Your data stays with you.",
+  ],
+  "index.priv-carte-1-nom": [
+    "Sur votre appareil",
+    "On your device",
+  ],
+  "index.priv-carte-1-texte": [
+    "Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri.",
+    "Your expenses, accounts and net worth are never sent to Stateri.",
+  ],
+  "index.priv-carte-2-nom": [
+    "Sans lien avec votre banque",
+    "No link to your bank",
+  ],
+  "index.priv-carte-2-texte": [
+    "Pas de connexion à votre banque. Vous importez un relevé, vous gardez la main.",
+    "No connection to your bank. You import a statement, you stay in control.",
+  ],
+  "index.priv-badge": [
+    "Notre façon de faire",
+    "Our way of doing it",
+  ],
+  "index.priv-carte-3-texte": [
+    "La sauvegarde, si vous la voulez, va dans votre propre Drive.",
+    "Backup, if you want it, goes to your own Drive.",
   ],
   "index.avec-stateri-meme-si-on": [
     "Avec Stateri, vos données sont sur votre appareil. Si vous activez la sauvegarde, une copie est dans votre propre Drive. Elle y reste, même si nous fermons.",
     "With Stateri, your data is on your device. If you turn on backup, a copy is in your own Drive. It stays there, even if we shut down.",
-  ],
-  "index.bankin": [
-    "Bankin'",
-    "Bankin'",
-  ],
-  "index.agrege-vos-donnees-bancaires-sur": [
-    "Agrège vos données bancaires sur ses serveurs. Modèle économique basé sur la monétisation de vos habitudes financières.",
-    "Aggregates your banking data on its servers. Business model based on monetizing your financial habits.",
-  ],
-  "index.finary": [
-    "Finary",
-    "Finary",
-  ],
-  "index.stocke-vos-donnees-sur-ses": [
-    "Stocke vos données sur ses serveurs. Si l'entreprise ferme ou change de politique, vos données sont compromises.",
-    "Stores your data on its servers. If the company shuts down or changes its policy, your data is at risk.",
-  ],
-  "index.notre-choix": [
-    "Notre choix ✓",
-    "Our choice ✓",
-  ],
-  "index.on-ne-peut-pas-vendre": [
-    "\"On ne peut pas vendre ce qu'on n'a pas.\" Aucune donnée financière chez nous. Vos données restent sur votre appareil, avec une sauvegarde facultative sur votre propre Drive.",
-    "\"You can't sell what you don't have.\" No financial data with us. Your data stays on your device, with an optional backup to your own Drive.",
   ],
   "index.apercu": [
     "Aperçu",

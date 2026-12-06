@@ -62,8 +62,8 @@ export default {
     "Do I have to connect my bank credentials?",
   ],
   "faq.non-stateri-ne-se-connecte": [
-    "Non. Stateri ne se connecte jamais à votre banque. Vous saisissez vos dépenses manuellement (ou par dictée vocale), ou vous importez un fichier CSV exporté depuis votre espace bancaire. Vos identifiants de banque restent exclusivement entre vous et votre banque.",
-    "No. Stateri never connects to your bank. You enter your expenses manually (or by voice), or you import a CSV file exported from your online banking. Your bank credentials stay strictly between you and your bank.",
+    "Non. Stateri ne se connecte jamais à votre banque. Vous saisissez vos dépenses manuellement (ou par dictée vocale), ou vous importez le relevé (Excel ou CSV) téléchargé depuis votre espace bancaire. Vos identifiants de banque restent exclusivement entre vous et votre banque.",
+    "No. Stateri never connects to your bank. You enter your expenses manually (or by voice), or you import the statement (Excel or CSV) downloaded from your online banking. Your bank credentials stay strictly between you and your bank.",
   ],
   "faq.comment-installer-stateri-sur-mon": [
     "Comment installer Stateri sur mon téléphone ?",
@@ -86,8 +86,8 @@ export default {
     "How do I import my bank transactions?",
   ],
   "faq.exportez-un-fichier-csv-ou": [
-    "Exportez un fichier CSV ou Excel depuis votre espace bancaire en ligne, puis importez-le dans Stateri depuis l'onglet Transactions. Stateri est compatible avec les formats Crédit Mutuel, Revolut, et tout CSV standard. L'auto-catégorisation reconnaît automatiquement les marchands courants. Voir le guide d'import →",
-    "Export a CSV or Excel file from your online banking, then import it into Stateri from the Transactions tab. Stateri is compatible with the Crédit Mutuel and Revolut formats, and any standard CSV. Auto-categorization recognizes common merchants automatically. See the import guide →",
+    "Exportez un fichier CSV ou Excel depuis votre espace bancaire en ligne, puis importez-le dans Stateri avec Ajouter puis Importer. Stateri repère les colonnes, vous montre ce qu'il a compris, puis vous choisissez le compte et la catégorie. Ensuite, vos règles de catégorisation (par exemple « sncf » → Transport) rangent d'un coup les opérations que vous avez définies. Les opérations déjà présentes ne sont jamais ajoutées deux fois. Voir le guide d'import →",
+    "Export a CSV or Excel file from your online banking, then import it into Stateri with Add then Import. Stateri spots the columns, shows you what it understood, then you choose the account and the category. Afterwards, your categorisation rules (for example “sncf” → Transport) sort the transactions you have set them up for. Transactions already there are never added twice. See the import guide →",
   ],
   "faq.le-budget-previsionnel-est-il": [
     "Le budget prévisionnel est-il difficile à configurer ?",
@@ -150,12 +150,12 @@ export default {
     "Clear",
   ],
   "faq.100-prive-zero-donnee-financiere": [
-    "100% privé<small>Zéro donnée financière sur nos serveurs</small>",
-    "100% private<small>Zero financial data on our servers</small>",
+    "Vos données chez vous<small>Jamais envoyées à Stateri</small>",
+    "Your data stays with you<small>Never sent to Stateri</small>",
   ],
-  "faq.sans-pub-aucune-publicite-jamais": [
-    "Sans pub<small>Aucune publicité, jamais</small>",
-    "No ads<small>No advertising, ever</small>",
+  "faq.sauvegarde-facultative-votre-drive": [
+    "Sauvegarde facultative<small>Dans votre propre Drive</small>",
+    "Optional backup<small>In your own Drive</small>",
   ],
   "faq.tout-afficher": [
     "Tout afficher",
@@ -222,8 +222,8 @@ export default {
     "Do I have to connect my bank credentials? <span class=\"faq-chevron\">▾</span>",
   ],
   "faq.non-stateri-ne-se-connecte-2": [
-    "<strong>Non.</strong> Stateri ne se connecte jamais à votre banque. Vous saisissez vos dépenses manuellement (ou par dictée vocale), ou vous importez un fichier CSV exporté depuis votre espace bancaire. Vos identifiants de banque restent exclusivement entre vous et votre banque.",
-    "<strong>No.</strong> Stateri never connects to your bank. You enter your expenses manually (or by voice), or you import a CSV file exported from your online banking. Your bank credentials stay strictly between you and your bank.",
+    "<strong>Non.</strong> Stateri ne se connecte jamais à votre banque. Vous saisissez vos dépenses manuellement (ou par dictée vocale), ou vous importez le relevé (Excel ou CSV) téléchargé depuis votre espace bancaire. Vos identifiants de banque restent exclusivement entre vous et votre banque.",
+    "<strong>No.</strong> Stateri never connects to your bank. You enter your expenses manually (or by voice), or you import the statement (Excel or CSV) downloaded from your online banking. Your bank credentials stay strictly between you and your bank.",
   ],
   "faq.comment-installer-stateri-sur-mon-2": [
     "Comment installer Stateri sur mon téléphone ? <span class=\"faq-chevron\">▾</span>",
@@ -246,8 +246,8 @@ export default {
     "How do I import my bank transactions? <span class=\"faq-chevron\">▾</span>",
   ],
   "faq.exportez-un-fichier-csv-ou-2": [
-    "Exportez un fichier CSV ou Excel depuis votre espace bancaire en ligne, puis importez-le dans Stateri depuis l'onglet Transactions. Stateri est compatible avec les formats Crédit Mutuel, Revolut, et tout CSV standard. L'auto-catégorisation reconnaît automatiquement les marchands courants. <a href=\"transactions.html\">Voir le guide d'import →</a>",
-    "Export a CSV or Excel file from your online banking, then import it into Stateri from the Transactions tab. Stateri is compatible with the Crédit Mutuel and Revolut formats, and any standard CSV. Auto-categorization recognizes common merchants automatically. <a href=\"transactions.html\">See the import guide →</a>",
+    "Exportez un fichier CSV ou Excel depuis votre espace bancaire en ligne, puis importez-le dans Stateri avec Ajouter puis Importer. Stateri repère les colonnes, vous montre ce qu'il a compris, puis vous choisissez le compte et la catégorie. Ensuite, vos règles de catégorisation (par exemple « sncf » → Transport) rangent d'un coup les opérations que vous avez définies. Les opérations déjà présentes ne sont jamais ajoutées deux fois. <a href=\"transactions.html\">Voir le guide d'import →</a>",
+    "Export a CSV or Excel file from your online banking, then import it into Stateri with Add then Import. Stateri spots the columns, shows you what it understood, then you choose the account and the category. Afterwards, your categorisation rules (for example “sncf” → Transport) sort the transactions you have set them up for. Transactions already there are never added twice. <a href=\"transactions.html\">See the import guide →</a>",
   ],
   "faq.le-budget-previsionnel-est-il-2": [
     "Le budget prévisionnel est-il difficile à configurer ? <span class=\"faq-chevron\">▾</span>",

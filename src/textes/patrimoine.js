@@ -6,8 +6,8 @@ export default {
     "Net worth — Steer your net worth — Stateri",
   ],
   "patrimoine.suivez-votre-patrimoine-net-votre": [
-    "Suivez votre patrimoine net, votre répartition par banque et par type de compte, et calculez votre autonomie financière avec l'onglet Patrimoine de Stateri. Données 100% privées sur votre Drive.",
-    "Track your net worth, your breakdown by bank and account type, and calculate your financial independence with Stateri's Net worth tab. 100% private data on your Drive.",
+    "Suivez votre patrimoine net, votre répartition par banque et par type de compte, et calculez votre autonomie financière avec l'onglet Patrimoine de Stateri. Vos données restent sur votre appareil, avec une sauvegarde facultative dans votre Drive.",
+    "Track your net worth, your breakdown by bank and account type, and calculate your financial independence with Stateri's Net worth tab. Your data stays on your device, with an optional backup to your Drive.",
   ],
   "patrimoine.patrimoine-bilan-time-freedom": [
     "Patrimoine · Bilan · Time Freedom",
