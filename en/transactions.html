@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Transactions — Import & Export — Stateri</title>
-  <meta name="description" content="Import your data from Crédit Mutuel, Revolut or a custom CSV. Export all your transactions in one click." />
+  <title>Import a statement, export your data - Stateri</title>
+  <meta name="description" content="Import your bank statement (Excel or CSV), check what Stateri understood, then sort your transactions. The file stays on your device. Full CSV export." />
   <link rel="canonical" href="https://stateri.fr/en/transactions.html" />
   <link rel="alternate" hreflang="fr" href="https://stateri.fr/transactions.html" />
   <link rel="alternate" hreflang="en" href="https://stateri.fr/en/transactions.html" />
@@ -232,24 +232,47 @@
 
 <!-- HERO -->
 <div class="page-hero">
-  <div class="hero-eyebrow">Transactions · Import · Export</div>
-  <h1>Import, export,<br /><em>with no friction.</em></h1>
-  <p>Stateri supports direct import from your bank and full export of all your data. Your bank statements automatically become categorized transactions — in a few seconds.</p>
+  <div class="hero-eyebrow">Import · Export</div>
+  <h1>Import your statement,<br /><em>sort afterwards.</em></h1>
+  <p>You download the statement from your bank's website (Excel or CSV), drop it into Stateri, and check what it understood before anything is added. The file stays on your device.</p>
 </div>
 
 <!-- JUMP LINKS -->
 <div class="jump-links">
+  <a href="#import" class="jump-link"> Import a statement</a>
   <a href="#export" class="jump-link"> CSV export</a>
-  <a href="#import-csv" class="jump-link"> CSV import</a>
-  <a href="#credit-mutuel" class="jump-link"> Crédit Mutuel</a>
-  <a href="#revolut" class="jump-link"> Revolut</a>
-  <a href="#autres-banques" class="jump-link"> Other banks</a>
+  <a href="#import-csv" class="jump-link"> CSV format</a>
+</div>
+
+<!-- ══════════════════════════════════════════
+     IMPORT D'UN RELEVÉ
+═══════════════════════════════════════════ -->
+<div class="content-section" id="import">
+  <div class="section-inner">
+    <div class="bank-badge bb-csv"> Import</div>
+    <div class="section-tag">Import</div>
+    <h2 class="section-title">Your bank statement, with no connection to your bank</h2>
+    <p class="section-desc">Stateri is not linked to any bank account. You choose a file, Stateri reads it on your device and shows you what it understood.</p>
+
+    <div class="steps-compact">
+      <div class="step-c"><div class="step-c-num">1</div><p>On your bank's website or app, look for <strong>Download</strong> or <strong>Export</strong> next to your list of transactions, and choose Excel or CSV.</p></div>
+      <div class="step-c"><div class="step-c-num">2</div><p>In Stateri, tap <strong>Add</strong> then <strong>Import</strong>, and choose the file.</p></div>
+      <div class="step-c"><div class="step-c-num">3</div><p>Check the columns: Stateri guesses what each one is for (date, label, amount). Tap a column name to change it.</p></div>
+      <div class="step-c"><div class="step-c-num">4</div><p>Choose the period, then compare the summary with your statement: number of transactions, dates, expenses and income.</p></div>
+      <div class="step-c"><div class="step-c-num">5</div><p>Choose the account and a category. It is given to all imported transactions, and you refine them afterwards in History or with your categorisation rules (for example “sncf” → Transport).</p></div>
+      <div class="step-c"><div class="step-c-num">6</div><p>Import: transactions already there are never added twice, so you can safely re-import a statement.</p></div>
+    </div>
+
+    <div class="info-box green" style="margin-top: 1.5rem;">
+      <div>The file is read on your device, nothing is uploaded. Stateri never guesses a category for you: you choose.</div>
+    </div>
+  </div>
 </div>
 
 <!-- ══════════════════════════════════════════
      EXPORT CSV
 ═══════════════════════════════════════════ -->
-<div class="content-section" id="export">
+<div class="content-section alt" id="export">
   <div class="section-inner">
     <div class="two-col">
       <div>
@@ -289,12 +312,12 @@
 <!-- ══════════════════════════════════════════
      IMPORT CSV
 ═══════════════════════════════════════════ -->
-<div class="content-section alt" id="import-csv">
+<div class="content-section" id="import-csv">
   <div class="section-inner">
     <div class="bank-badge bb-csv"> CSV import</div>
     <div class="section-tag">CSV import</div>
-    <h2 class="section-title">Import your data from a CSV file</h2>
-    <p class="section-desc">Use Stateri's standard CSV format to bulk-import your transactions from any source — a prepared bank statement, an existing spreadsheet, or an export from another app.</p>
+    <h2 class="section-title">Re-import a Stateri export, or prepare your own file</h2>
+    <p class="section-desc">A CSV exported by Stateri can be re-imported as is, with its categories, accounts and reimbursements. You can also prepare a file in the same format in a spreadsheet.</p>
 
     <!-- FORMAT TABLE -->
     <div class="csv-format">
@@ -394,7 +417,7 @@
       <div>
         <h3 style="font-size: 1rem; font-weight: 500; margin-bottom: 1rem;">Download the template</h3>
         <p style="font-size: 0.875rem; color: var(--ink-2); font-weight: 300; line-height: 1.65; margin-bottom: 1.5rem;">
-          Download the template CSV file, fill it in with your data (in Excel, Google Sheets or Numbers), then import it directly into Stateri via <strong>Settings → Import CSV</strong>.
+          Download the sample CSV file, fill it in with your data (in Excel, Google Sheets or Numbers), then import it into Stateri with <strong>Add → Import</strong>.
         </p>
         <a href="/template-import.csv" download="template-stateri-import.csv" class="download-btn">
            Download the CSV template
@@ -411,11 +434,11 @@
           </div>
           <div class="step-c">
             <div class="step-c-num">2</div>
-            <p>In Stateri: <strong>Settings → Import CSV</strong></p>
+            <p>In Stateri: <strong>Add → Import</strong>, then choose the file</p>
           </div>
           <div class="step-c">
             <div class="step-c-num">3</div>
-            <p>Choose the <strong>default bank</strong> and the <strong>account type</strong> then select your file</p>
+            <p>Stateri recognises the format, shows how many transactions it read and asks you to confirm</p>
           </div>
           <div class="step-c">
             <div class="step-c-num">4</div>
@@ -432,163 +455,6 @@
   </div>
 </div>
 
-<!-- ══════════════════════════════════════════
-     CRÉDIT MUTUEL
-═══════════════════════════════════════════ -->
-<div class="content-section" id="credit-mutuel">
-  <div class="section-inner">
-    <div class="bank-badge bb-cm"> Crédit Mutuel</div>
-    <div class="section-tag">Bank import</div>
-    <h2 class="section-title">Direct import from Crédit Mutuel</h2>
-    <p class="section-desc">Download your account statement directly from your Crédit Mutuel online space, and import it in one click into Stateri. All your transactions are imported automatically.</p>
-
-    <div class="two-col">
-      <div>
-        <h3 style="font-size: 1rem; font-weight: 500; margin-bottom: 1.25rem;">How to download your Crédit Mutuel statement</h3>
-        <div class="steps-compact">
-          <div class="step-c">
-            <div class="step-c-num blue">1</div>
-            <p>Sign in to your <strong>Crédit Mutuel online</strong> customer area</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num blue">2</div>
-            <p>Go to <strong>Mes comptes → Relevés de compte</strong> (My accounts → Account statements) and select the period you want</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num blue">3</div>
-            <p>Download the file in <strong>Excel format (.xls or .xlsx)</strong> — it is Crédit Mutuel's native format</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num blue">4</div>
-            <p>In Stateri: <strong>Settings → Import Crédit Mutuel (Excel)</strong>, choose your bank and account, then select the file</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num blue">5</div>
-            <p>Stateri automatically reads every line of the statement and creates the matching transactions</p>
-          </div>
-        </div>
-
-        <div class="info-box blue">
-                    <div>The import recognizes the standard format of Crédit Mutuel's Excel exports. The <strong>Date, Label, Debit, Credit</strong> columns are read automatically — no prior manipulation is needed.</div>
-        </div>
-      </div>
-
-      <!-- Screenshot du fichier Excel CM - vue comptes -->
-      <div>
-        <p style="font-size: 0.75rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); margin-bottom: 0.75rem;">Preview of the Crédit Mutuel Excel file — Accounts view</p>
-        <div class="app-screenshot" style="margin-bottom: 1.25rem;">
-          <img src="/cm-excel-comptes.png" alt="Crédit Mutuel Excel file — Your accounts sheet" />
-        </div>
-        <p style="font-size: 0.75rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); margin-bottom: 0.75rem;">Preview of the Crédit Mutuel Excel file — Transaction detail</p>
-        <div class="app-screenshot">
-          <img src="/cm-excel-transactions.png" alt="Crédit Mutuel Excel file — Transaction detail" />
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════════
-     REVOLUT
-═══════════════════════════════════════════ -->
-<div class="content-section alt" id="revolut">
-  <div class="section-inner">
-    <div class="bank-badge bb-revolut"> Revolut</div>
-    <div class="section-tag">Bank import</div>
-    <h2 class="section-title">Direct import from Revolut</h2>
-    <p class="section-desc">Export your transaction history from the Revolut app and import it directly into Stateri. All your Revolut transactions are brought in within seconds.</p>
-
-    <div class="two-col reverse">
-      <div>
-        <h3 style="font-size: 1rem; font-weight: 500; margin-bottom: 1.25rem;">How to export from Revolut</h3>
-        <div class="steps-compact">
-          <div class="step-c">
-            <div class="step-c-num purple">1</div>
-            <p>Open the <strong>Revolut</strong> app on your smartphone</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num purple">2</div>
-            <p>Go to <strong>Account → Statement</strong> (or from the Revolut web space)</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num purple">3</div>
-            <p>Select the period, choose the <strong>Excel</strong> format and download</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num purple">4</div>
-            <p>In Stateri: <strong>Settings → Import Revolut (Excel)</strong>, select your file</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num purple">5</div>
-            <p>Transactions are imported with their original date, amount and label</p>
-          </div>
-        </div>
-
-        <div class="info-box purple">
-                    <div>Revolut offers multi-currency exports. Stateri automatically detects the currency of each transaction during import.</div>
-        </div>
-      </div>
-
-      <!-- Placeholder screenshot Revolut -->
-      <div class="app-screenshot" style="background: var(--surface-3); min-height: 220px; display: flex; align-items: center; justify-content: center;">
-        <div style="text-align: center; color: var(--ink-3); padding: 2rem;">
-          <div style="font-size: 0.82rem; font-weight: 300;">Revolut screenshot coming soon</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════════
-     AUTRES BANQUES
-═══════════════════════════════════════════ -->
-<section class="request-section" id="autres-banques">
-  <div class="request-inner">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: var(--accent-mid); margin-bottom: 0.75rem;">Your bank isn't listed?</div>
-      <h2>Your bank isn't supported <em>yet</em>?</h2>
-      <p>Stateri currently supports Crédit Mutuel and Revolut. More banks are coming — tell us which one you want first and we'll add it.</p>
-
-      <form class="request-form" onsubmit="submitRequest(event)">
-        <input type="text" class="request-input" placeholder="Your bank's name (e.g. BNP Paribas, LCL, Boursorama...)" id="bank-name" required />
-        <input type="email" class="request-input" placeholder="Your e-mail (optional — so we can let you know)" id="user-email" />
-        <button type="submit" class="request-submit">Send the request →</button>
-        <div id="request-success"> Thank you! Your request has been sent.</div>
-      </form>
-    </div>
-
-    <div>
-      <div style="font-size: 0.78rem; opacity: 0.4; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.08em;">Current compatibility</div>
-      <div class="banks-list">
-        <div class="bank-row">
-                    <div class="bank-row-name">Crédit Mutuel</div>
-          <span class="bank-status bs-ok">✓ Available</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name">Revolut</div>
-          <span class="bank-status bs-ok">✓ Available</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name">BNP Paribas</div>
-          <span class="bank-status bs-soon">Coming soon</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name">Boursorama</div>
-          <span class="bank-status bs-soon">Coming soon</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name">LCL</div>
-          <span class="bank-status bs-soon">Coming soon</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name" style="color:rgba(255,255,255,0.4); font-style:italic;">Yours?</div>
-          <span class="bank-status bs-soon">Suggest it</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <footer>
   <div class="footer-inner">
     <div class="footer-logo"><img class="logo-mark" src="/logo-header-64.png" alt="" width="28" height="28" />Stateri</div>
@@ -600,63 +466,6 @@
     <div> 2026 Stateri — Personal budget app</div>
   </div>
 </footer>
-
-<script>
-  async function submitRequest(e) {
-    e.preventDefault();
-
-    const bankName = document.getElementById('bank-name').value.trim();
-    const userEmail = document.getElementById('user-email').value.trim();
-    const btn = document.querySelector('.request-submit');
-
-    if (!bankName) return;
-
-    btn.textContent = 'Sending…';
-    btn.disabled = true;
-
-    const issueTitle = `[Demande] Import banque : ${bankName}`;
-    const issueBody = [
-      `## Demande d'import bancaire`,
-      ``,
-      `**Banque souhaitée :** ${bankName}`,
-      userEmail ? `**Email de contact :** ${userEmail}` : `**Email de contact :** non renseigné`,
-      ``,
-      `---`,
-      `*Demande envoyée depuis la page web Stateri le ${new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'long', year: 'numeric' })}*`
-    ].join('\n');
-
-    try {
-      const _a = 'github_pa', _b = 't_11ANW7EDY0fN6BgNJHtYrs_', _c = '8B4FmjuqRWrcSiTAWDTygzUWQb85SY7K2KHDLced9RoTQPF2LLEKORzIAlF';
-      const response = await fetch('https://api.github.com/repos/kxirox/Statera-web-pages/issues', {
-        method: 'POST',
-        headers: {
-          'Authorization': 'Bearer ' + _a + _b + _c,
-          'Content-Type': 'application/json',
-          'Accept': 'application/vnd.github+json'
-        },
-        body: JSON.stringify({
-          title: issueTitle,
-          body: issueBody,
-          labels: ['bank-request']
-        })
-      });
-
-      if (response.ok) {
-        document.getElementById('request-success').style.display = 'block';
-        document.getElementById('bank-name').value = '';
-        document.getElementById('user-email').value = '';
-        setTimeout(() => { document.getElementById('request-success').style.display = 'none'; }, 6000);
-      } else {
-        alert('An error occurred. Please try again in a few moments.');
-      }
-    } catch (err) {
-      alert('Impossible d\'envoyer la demande. Vérifiez votre connexion.');
-    }
-
-    btn.textContent = 'Send the request →';
-    btn.disabled = false;
-  }
-</script>
 
 </body>
 </html>

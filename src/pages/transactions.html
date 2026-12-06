@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{transactions.transactions-import-export-stateri}}</title>
-  <meta name="description" content="{{transactions.importez-vos-donnees-depuis-credit}}" />
+  <meta name="description" content="{{transactions.meta-description}}" />
   <link rel="canonical" href="https://stateri.fr/transactions.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -228,22 +228,45 @@
 <div class="page-hero">
   <div class="hero-eyebrow">{{transactions.transactions-import-export}}</div>
   <h1>{{transactions.importez-exportez-sans-friction}}</h1>
-  <p>{{transactions.stateri-prend-en-charge-l}}</p>
+  <p>{{transactions.hero-texte}}</p>
 </div>
 
 <!-- JUMP LINKS -->
 <div class="jump-links">
+  <a href="#import" class="jump-link"> {{transactions.importer-un-releve}}</a>
   <a href="#export" class="jump-link"> {{transactions.export-csv}}</a>
-  <a href="#import-csv" class="jump-link"> {{transactions.import-csv}}</a>
-  <a href="#credit-mutuel" class="jump-link"> {{transactions.credit-mutuel}}</a>
-  <a href="#revolut" class="jump-link"> {{transactions.revolut}}</a>
-  <a href="#autres-banques" class="jump-link"> {{transactions.autres-banques}}</a>
+  <a href="#import-csv" class="jump-link"> {{transactions.format-csv}}</a>
+</div>
+
+<!-- ══════════════════════════════════════════
+     IMPORT D'UN RELEVÉ
+═══════════════════════════════════════════ -->
+<div class="content-section" id="import">
+  <div class="section-inner">
+    <div class="bank-badge bb-csv"> {{transactions.import}}</div>
+    <div class="section-tag">{{transactions.import}}</div>
+    <h2 class="section-title">{{transactions.titre-import}}</h2>
+    <p class="section-desc">{{transactions.desc-import}}</p>
+
+    <div class="steps-compact">
+      <div class="step-c"><div class="step-c-num">1</div><p>{{transactions.imp-1}}</p></div>
+      <div class="step-c"><div class="step-c-num">2</div><p>{{transactions.imp-2}}</p></div>
+      <div class="step-c"><div class="step-c-num">3</div><p>{{transactions.imp-3}}</p></div>
+      <div class="step-c"><div class="step-c-num">4</div><p>{{transactions.imp-4}}</p></div>
+      <div class="step-c"><div class="step-c-num">5</div><p>{{transactions.imp-5}}</p></div>
+      <div class="step-c"><div class="step-c-num">6</div><p>{{transactions.imp-6}}</p></div>
+    </div>
+
+    <div class="info-box green" style="margin-top: 1.5rem;">
+      <div>{{transactions.imp-note}}</div>
+    </div>
+  </div>
 </div>
 
 <!-- ══════════════════════════════════════════
      EXPORT CSV
 ═══════════════════════════════════════════ -->
-<div class="content-section" id="export">
+<div class="content-section alt" id="export">
   <div class="section-inner">
     <div class="two-col">
       <div>
@@ -283,12 +306,12 @@
 <!-- ══════════════════════════════════════════
      IMPORT CSV
 ═══════════════════════════════════════════ -->
-<div class="content-section alt" id="import-csv">
+<div class="content-section" id="import-csv">
   <div class="section-inner">
     <div class="bank-badge bb-csv"> {{transactions.import-csv}}</div>
     <div class="section-tag">{{transactions.import-csv}}</div>
-    <h2 class="section-title">{{transactions.importez-vos-donnees-depuis-un}}</h2>
-    <p class="section-desc">{{transactions.utilisez-le-format-csv-standard}}</p>
+    <h2 class="section-title">{{transactions.titre-csv}}</h2>
+    <p class="section-desc">{{transactions.desc-csv}}</p>
 
     <!-- FORMAT TABLE -->
     <div class="csv-format">
@@ -388,7 +411,7 @@
       <div>
         <h3 style="font-size: 1rem; font-weight: 500; margin-bottom: 1rem;">{{transactions.telechargez-le-modele}}</h3>
         <p style="font-size: 0.875rem; color: var(--ink-2); font-weight: 300; line-height: 1.65; margin-bottom: 1.5rem;">
-          {{transactions.telechargez-le-fichier-csv-modele}}
+          {{transactions.modele-texte}}
         </p>
         <a href="template-import.csv" download="template-stateri-import.csv" class="download-btn">
            {{transactions.telecharger-le-modele-csv}}
@@ -405,11 +428,11 @@
           </div>
           <div class="step-c">
             <div class="step-c-num">2</div>
-            <p>{{transactions.dans-stateri-parametres-importer-csv}}</p>
+            <p>{{transactions.csv-etape-2}}</p>
           </div>
           <div class="step-c">
             <div class="step-c-num">3</div>
-            <p>{{transactions.choisissez-la-banque-par-defaut}}</p>
+            <p>{{transactions.csv-etape-3}}</p>
           </div>
           <div class="step-c">
             <div class="step-c-num">4</div>
@@ -426,163 +449,6 @@
   </div>
 </div>
 
-<!-- ══════════════════════════════════════════
-     CRÉDIT MUTUEL
-═══════════════════════════════════════════ -->
-<div class="content-section" id="credit-mutuel">
-  <div class="section-inner">
-    <div class="bank-badge bb-cm"> {{transactions.credit-mutuel}}</div>
-    <div class="section-tag">{{transactions.import-banque}}</div>
-    <h2 class="section-title">{{transactions.import-direct-depuis-credit-mutuel}}</h2>
-    <p class="section-desc">{{transactions.telechargez-votre-releve-de-compte}}</p>
-
-    <div class="two-col">
-      <div>
-        <h3 style="font-size: 1rem; font-weight: 500; margin-bottom: 1.25rem;">{{transactions.comment-telecharger-votre-releve-cre}}</h3>
-        <div class="steps-compact">
-          <div class="step-c">
-            <div class="step-c-num blue">1</div>
-            <p>{{transactions.connectez-vous-a-votre-espace}}</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num blue">2</div>
-            <p>{{transactions.allez-dans-mes-comptes-releves}}</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num blue">3</div>
-            <p>{{transactions.telechargez-le-fichier-au-format}}</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num blue">4</div>
-            <p>{{transactions.dans-stateri-parametres-importer-cre}}</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num blue">5</div>
-            <p>{{transactions.stateri-lit-automatiquement-toutes-l}}</p>
-          </div>
-        </div>
-
-        <div class="info-box blue">
-                    <div>{{transactions.l-import-reconnait-le-format}}</div>
-        </div>
-      </div>
-
-      <!-- Screenshot du fichier Excel CM - vue comptes -->
-      <div>
-        <p style="font-size: 0.75rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); margin-bottom: 0.75rem;">{{transactions.apercu-du-fichier-excel-credit}}</p>
-        <div class="app-screenshot" style="margin-bottom: 1.25rem;">
-          <img src="cm-excel-comptes.png" alt="{{transactions.fichier-excel-credit-mutuel-feuille}}" />
-        </div>
-        <p style="font-size: 0.75rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); margin-bottom: 0.75rem;">{{transactions.apercu-du-fichier-excel-credit-2}}</p>
-        <div class="app-screenshot">
-          <img src="cm-excel-transactions.png" alt="{{transactions.fichier-excel-credit-mutuel-detail}}" />
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════════
-     REVOLUT
-═══════════════════════════════════════════ -->
-<div class="content-section alt" id="revolut">
-  <div class="section-inner">
-    <div class="bank-badge bb-revolut"> {{transactions.revolut}}</div>
-    <div class="section-tag">{{transactions.import-banque}}</div>
-    <h2 class="section-title">{{transactions.import-direct-depuis-revolut}}</h2>
-    <p class="section-desc">{{transactions.exportez-votre-historique-de-transac}}</p>
-
-    <div class="two-col reverse">
-      <div>
-        <h3 style="font-size: 1rem; font-weight: 500; margin-bottom: 1.25rem;">{{transactions.comment-exporter-depuis-revolut}}</h3>
-        <div class="steps-compact">
-          <div class="step-c">
-            <div class="step-c-num purple">1</div>
-            <p>{{transactions.ouvrez-l-application-revolut-sur}}</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num purple">2</div>
-            <p>{{transactions.allez-dans-compte-releve-de}}</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num purple">3</div>
-            <p>{{transactions.selectionnez-la-periode-choisissez-l}}</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num purple">4</div>
-            <p>{{transactions.dans-stateri-parametres-importer-rev}}</p>
-          </div>
-          <div class="step-c">
-            <div class="step-c-num purple">5</div>
-            <p>{{transactions.les-transactions-sont-importees-avec}}</p>
-          </div>
-        </div>
-
-        <div class="info-box purple">
-                    <div>{{transactions.revolut-propose-des-exports-multi}}</div>
-        </div>
-      </div>
-
-      <!-- Placeholder screenshot Revolut -->
-      <div class="app-screenshot" style="background: var(--surface-3); min-height: 220px; display: flex; align-items: center; justify-content: center;">
-        <div style="text-align: center; color: var(--ink-3); padding: 2rem;">
-          <div style="font-size: 0.82rem; font-weight: 300;">{{transactions.screenshot-revolut-a-venir}}</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════════
-     AUTRES BANQUES
-═══════════════════════════════════════════ -->
-<section class="request-section" id="autres-banques">
-  <div class="request-inner">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: var(--accent-mid); margin-bottom: 0.75rem;">{{transactions.votre-banque-n-est-pas}}</div>
-      <h2>{{transactions.votre-banque-n-est-pas-2}}</h2>
-      <p>{{transactions.stateri-supporte-actuellement-le-cre}}</p>
-
-      <form class="request-form" onsubmit="submitRequest(event)">
-        <input type="text" class="request-input" placeholder="{{transactions.nom-de-votre-banque-ex}}" id="bank-name" required />
-        <input type="email" class="request-input" placeholder="{{transactions.votre-email-optionnel-pour-vous}}" id="user-email" />
-        <button type="submit" class="request-submit">{{transactions.envoyer-la-demande}}</button>
-        <div id="request-success"> {{transactions.merci-votre-demande-a-bien}}</div>
-      </form>
-    </div>
-
-    <div>
-      <div style="font-size: 0.78rem; opacity: 0.4; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.08em;">{{transactions.compatibilite-actuelle}}</div>
-      <div class="banks-list">
-        <div class="bank-row">
-                    <div class="bank-row-name">{{transactions.credit-mutuel}}</div>
-          <span class="bank-status bs-ok">{{transactions.disponible}}</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name">{{transactions.revolut}}</div>
-          <span class="bank-status bs-ok">{{transactions.disponible}}</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name">{{transactions.bnp-paribas}}</div>
-          <span class="bank-status bs-soon">{{transactions.a-venir}}</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name">{{transactions.boursorama}}</div>
-          <span class="bank-status bs-soon">{{transactions.a-venir}}</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name">{{transactions.lcl}}</div>
-          <span class="bank-status bs-soon">{{transactions.a-venir}}</span>
-        </div>
-        <div class="bank-row">
-                    <div class="bank-row-name" style="color:rgba(255,255,255,0.4); font-style:italic;">{{transactions.la-votre}}</div>
-          <span class="bank-status bs-soon">{{transactions.proposez-la}}</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <footer>
   <div class="footer-inner">
     <div class="footer-logo"><img class="logo-mark" src="logo-header-64.png" alt="" width="28" height="28" />{{commun.stateri}}</div>
@@ -594,63 +460,6 @@
     <div> {{commun.2026-stateri-application-de-budget}}</div>
   </div>
 </footer>
-
-<script>
-  async function submitRequest(e) {
-    e.preventDefault();
-
-    const bankName = document.getElementById('bank-name').value.trim();
-    const userEmail = document.getElementById('user-email').value.trim();
-    const btn = document.querySelector('.request-submit');
-
-    if (!bankName) return;
-
-    btn.textContent = '{{js:transactions.envoi-en-cours}}';
-    btn.disabled = true;
-
-    const issueTitle = `[Demande] Import banque : ${bankName}`;
-    const issueBody = [
-      `## Demande d'import bancaire`,
-      ``,
-      `**Banque souhaitée :** ${bankName}`,
-      userEmail ? `**Email de contact :** ${userEmail}` : `**Email de contact :** non renseigné`,
-      ``,
-      `---`,
-      `*Demande envoyée depuis la page web Stateri le ${new Date().toLocaleDateString('{{@locale}}', { day: '2-digit', month: 'long', year: 'numeric' })}*`
-    ].join('\n');
-
-    try {
-      const _a = 'github_pa', _b = 't_11ANW7EDY0fN6BgNJHtYrs_', _c = '8B4FmjuqRWrcSiTAWDTygzUWQb85SY7K2KHDLced9RoTQPF2LLEKORzIAlF';
-      const response = await fetch('https://api.github.com/repos/kxirox/Statera-web-pages/issues', {
-        method: 'POST',
-        headers: {
-          'Authorization': 'Bearer ' + _a + _b + _c,
-          'Content-Type': 'application/json',
-          'Accept': 'application/vnd.github+json'
-        },
-        body: JSON.stringify({
-          title: issueTitle,
-          body: issueBody,
-          labels: ['bank-request']
-        })
-      });
-
-      if (response.ok) {
-        document.getElementById('request-success').style.display = 'block';
-        document.getElementById('bank-name').value = '';
-        document.getElementById('user-email').value = '';
-        setTimeout(() => { document.getElementById('request-success').style.display = 'none'; }, 6000);
-      } else {
-        alert('{{js:transactions.une-erreur-est-survenue-reessayez}}');
-      }
-    } catch (err) {
-      alert('Impossible d\'envoyer la demande. Vérifiez votre connexion.');
-    }
-
-    btn.textContent = '{{js:transactions.envoyer-la-demande}}';
-    btn.disabled = false;
-  }
-</script>
 
 </body>
 </html>
