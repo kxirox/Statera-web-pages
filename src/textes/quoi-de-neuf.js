@@ -6,8 +6,8 @@ export default {
     "What's new in Stateri: latest changes — Stateri",
   ],
   "quoi-de-neuf.les-dernieres-evolutions-de-stateri": [
-    "Les dernières évolutions de Stateri : saisie vocale, scanner d'abonnement, comparaison aux années précédentes, thèmes, export filtré. Mises à jour datées.",
-    "The latest changes in Stateri: voice entry, subscription scanner, comparison with previous years, themes, filtered export. Dated updates.",
+    "Le journal des versions de Stateri, de la plus récente à la plus ancienne : synchronisation, remboursements, filtres de l'Historique, Prévisionnel, import d'un relevé. Mises à jour datées.",
+    "Stateri's version log, from the most recent to the oldest: sync, reimbursements, History filters, Forecast, statement import. Dated updates.",
   ],
   "quoi-de-neuf.quoi-de-neuf-dans-stateri-2": [
     "Quoi de neuf dans Stateri",
@@ -22,8 +22,8 @@ export default {
     "What's new<br /><em>in Stateri?</em>",
   ],
   "quoi-de-neuf.les-evolutions-de-l-application": [
-    "Les évolutions de l'application, de la plus récente à la plus ancienne. Dernière mise à jour : 18 novembre 2026.",
-    "The changes in the app, from the most recent to the oldest. Last updated: November 18, 2026.",
+    "Le journal des versions, de la plus récente à la plus ancienne. Dernière mise à jour : 6 décembre 2026.",
+    "The version log, from the most recent to the oldest. Last updated: December 6, 2026.",
   ],
   "quoi-de-neuf.stateri-reste-une-application-dont": [
     "Stateri reste une application dont les données financières restent sur votre appareil. Cette page ne liste que ce qui est déjà disponible.",
@@ -124,5 +124,69 @@ export default {
   "quoi-de-neuf.enregistrez-la-valeur-du-jour": [
     "Enregistrez la valeur du jour d'un investissement depuis sa carte.",
     "Record an investment's value for the day from its card.",
+  ],
+  "quoi-de-neuf.v-112-titre": [
+    "Version 1.1.2",
+    "Version 1.1.2",
+  ],
+  "quoi-de-neuf.v-112-date": [
+    "30 novembre 2026",
+    "November 30, 2026",
+  ],
+  "quoi-de-neuf.v-derniere": [
+    "Dernière",
+    "Latest",
+  ],
+  "quoi-de-neuf.p-nouveau": [
+    "Nouveau",
+    "New",
+  ],
+  "quoi-de-neuf.p-ameliore": [
+    "Amélioré",
+    "Improved",
+  ],
+  "quoi-de-neuf.p-corrige": [
+    "Corrigé",
+    "Fixed",
+  ],
+  "quoi-de-neuf.v-112-a1": [
+    "Synchronisation entre deux appareils plus sûre.",
+    "Safer sync between two devices.",
+  ],
+  "quoi-de-neuf.v-112-a2": [
+    "Remboursements : vous choisissez la ou les dépenses remboursées.",
+    "Reimbursements: you choose which expense or expenses are reimbursed.",
+  ],
+  "quoi-de-neuf.v-112-a3": [
+    "Historique : de nouveaux filtres pour retrouver une opération.",
+    "History: new filters to find a transaction.",
+  ],
+  "quoi-de-neuf.v-112-c1": [
+    "Des corrections diverses, sur les montants et l'affichage.",
+    "Various fixes, on amounts and display.",
+  ],
+  "quoi-de-neuf.v-nov-titre": [
+    "Novembre 2026",
+    "November 2026",
+  ],
+  "quoi-de-neuf.v-nov-sous": [
+    "avant le journal par version",
+    "before the version log",
+  ],
+  "quoi-de-neuf.v-nov-n1": [
+    "Prévisionnel : un grand chiffre, une courbe, et la possibilité d'essayer une dépense.",
+    "Forecast: one big figure, a curve, and the option to try out an expense.",
+  ],
+  "quoi-de-neuf.v-nov-n2": [
+    "Importer le relevé de votre banque, en Excel ou en CSV.",
+    "Import your bank statement, in Excel or CSV.",
+  ],
+  "quoi-de-neuf.anciennes-resume": [
+    "Voir les entrées plus anciennes",
+    "See older entries",
+  ],
+  "quoi-de-neuf.prochaine": [
+    "La prochaine version arrivera ici dès qu'elle sera sur le Play Store. Rien n'est annoncé avant.",
+    "The next version will appear here as soon as it is on the Play Store. Nothing is announced before.",
   ],
 };

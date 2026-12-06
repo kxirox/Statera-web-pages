@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>What's new in Stateri: latest changes — Stateri</title>
-  <meta name="description" content="The latest changes in Stateri: voice entry, subscription scanner, comparison with previous years, themes, filtered export. Dated updates." />
+  <meta name="description" content="Stateri's version log, from the most recent to the oldest: sync, reimbursements, History filters, Forecast, statement import. Dated updates." />
   <link rel="canonical" href="https://stateri.fr/en/quoi-de-neuf.html" />
   <link rel="alternate" hreflang="fr" href="https://stateri.fr/quoi-de-neuf.html" />
   <link rel="alternate" hreflang="en" href="https://stateri.fr/en/quoi-de-neuf.html" />
   <link rel="alternate" hreflang="x-default" href="https://stateri.fr/quoi-de-neuf.html" />
   <meta property="og:title" content="What's new in Stateri: latest changes — Stateri" />
-  <meta property="og:description" content="The latest changes in Stateri: voice entry, subscription scanner, comparison with previous years, themes, filtered export. Dated updates." />
+  <meta property="og:description" content="Stateri's version log, from the most recent to the oldest: sync, reimbursements, History filters, Forecast, statement import. Dated updates." />
   <meta property="og:url" content="https://stateri.fr/en/quoi-de-neuf.html" />
   <meta property="og:type" content="article" />
   <meta property="og:image" content="https://stateri.fr/tel-apercu-en.png" />
@@ -168,7 +168,7 @@
       "about": {
         "@id": "https://stateri.fr/en/#app"
       },
-      "dateModified": "2026-11-18"
+      "dateModified": "2026-12-06"
     }
   ]
 }
@@ -227,6 +227,31 @@
     .footer-logo { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.16em; font-size: 1.05rem; }
     .footer-logo .logo-mark { width: 24px; height: 24px; }
     .page-hero { animation: none; }
+
+    /* ===== Journal des versions (SITE-14) ===== */
+    .frise { margin-top: 0.5rem; border-left: 2px solid var(--border); padding-left: 1.8rem; display: flex; flex-direction: column; gap: 1.6rem; }
+    .version { position: relative; background: #fffdf8; border: 1px solid var(--border); border-radius: 4px; padding: 1.4rem 1.5rem 1.2rem; }
+    .version::before { content: ""; position: absolute; left: calc(-1.8rem - 7px); top: 1.7rem; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 2px solid var(--accent-mid); }
+    .version.actuelle::before { background: var(--gold); border-color: var(--gold); box-shadow: 0 0 0 5px rgba(176,106,47,0.18); }
+    .version-tete { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.9rem; }
+    .version-tete h2 { font-size: 1.65rem; }
+    .version-tete span.date { font-size: 0.85rem; color: var(--ink-3); }
+    .badge-actuel { font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; color: var(--gold); border: 1px solid rgba(176,106,47,0.4); border-radius: 20px; padding: 1px 9px; margin-left: 8px; vertical-align: 3px; font-family: var(--font-body); }
+    .groupe { margin-top: 0.9rem; }
+    .pastille { display: inline-block; font-size: 0.7rem; letter-spacing: 0.07em; text-transform: uppercase; font-weight: 600; padding: 1px 10px; border-radius: 20px; margin-bottom: 0.35rem; }
+    .p-nouveau { background: var(--accent); color: #fff; }
+    .p-ameliore { background: #e3ebdd; color: var(--accent); }
+    .p-corrige { background: #f3e3d0; color: #7d4a1c; }
+    .version ul { list-style: none; }
+    .version li { padding: 0.18rem 0 0.18rem 1.1rem; position: relative; font-size: 0.97rem; color: var(--ink-2); }
+    .version li::before { content: ""; position: absolute; left: 0; top: 0.8rem; width: 5px; height: 5px; border-radius: 50%; background: var(--accent-mid); }
+    details.anciennes { margin-top: 1rem; border-top: 1px dashed var(--border); padding-top: 0.7rem; }
+    details.anciennes summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 0.92rem; }
+    details.anciennes .qa { margin-top: 1rem; }
+    details.anciennes .qa h3 { margin-top: 1.1rem; }
+    .prochaine { display: flex; align-items: center; gap: 1.2rem; margin-top: 2.4rem; padding: 1.2rem 1.4rem; border: 1px dashed var(--border); border-radius: 4px; }
+    .prochaine img { width: 64px; flex: none; }
+    .prochaine p { font-size: 0.95rem; color: var(--ink-2); margin: 0; }
     @media (max-width: 700px) { [style*="repeat(3, 1fr)"], [style*="repeat(2, 1fr)"] { grid-template-columns: 1fr !important; } }
     @media (max-width: 700px) { body { overflow-x: hidden; } .footer-inner { flex-direction: column; align-items: flex-start; } .footer-links { flex-wrap: wrap; gap: 0.5rem 1.25rem; } .tab-divider-inner { flex-wrap: wrap; } }
     @media (max-width: 500px) { nav { padding: 0.8rem 1rem; } .nav-logo { letter-spacing: 0.1em; font-size: 1.05rem; } .nav-back { white-space: nowrap; font-size: 0.76rem; } }
@@ -244,21 +269,56 @@
   <div>
     <div class="hero-eyebrow">News · Changelog</div>
     <h1>What's new<br /><em>in Stateri?</em></h1>
-    <p class="lead">The changes in the app, from the most recent to the oldest. Last updated: November 18, 2026.</p>
+    <p class="lead">The version log, from the most recent to the oldest. Last updated: December 6, 2026.</p>
     <p>Stateri remains an app whose financial data stays on your device. This page only lists what is already available.</p>
   </div>
 </div>
 
-<div class="content-section qa">
+<div class="content-section">
   <div class="section-inner">
+    <div class="frise">
+
+      <section class="version actuelle">
+        <div class="version-tete">
+          <h2>Version 1.1.2<span class="badge-actuel">Latest</span></h2>
+          <span class="date">November 30, 2026</span>
+        </div>
+        <div class="groupe">
+          <span class="pastille p-ameliore">Improved</span>
+          <ul>
+            <li>Safer sync between two devices.</li>
+            <li>Reimbursements: you choose which expense or expenses are reimbursed.</li>
+            <li>History: new filters to find a transaction.</li>
+          </ul>
+        </div>
+        <div class="groupe">
+          <span class="pastille p-corrige">Fixed</span>
+          <ul>
+            <li>Various fixes, on amounts and display.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="version">
+        <div class="version-tete">
+          <h2>November 2026</h2>
+          <span class="date">before the version log</span>
+        </div>
+        <div class="groupe">
+          <span class="pastille p-nouveau">New</span>
+          <ul>
+            <li>Forecast: one big figure, a curve, and the option to try out an expense.</li>
+            <li>Import your bank statement, in Excel or CSV.</li>
+          </ul>
+        </div>
+        <details class="anciennes">
+          <summary>See older entries</summary>
+          <div class="qa">
     <div class="section-tag">November 2026</div>
     <h3>Account security <span style="font-family:var(--font-body);font-size:.8rem;color:var(--ink-3);font-weight:400">· Nov 14</span></h3>
     <p>Access to your account record (e-mail address and status) is now verified by a Google token. Your financial data was never stored at Stateri anyway.</p>
-  </div>
-</div>
-
-<div class="content-section alt qa">
-  <div class="section-inner">
+          </div>
+          <div class="qa">
     <div class="section-tag">September 2026</div>
     <h3>Richer voice entry <span style="font-family:var(--font-body);font-size:.8rem;color:var(--ink-3);font-weight:400">· Sep 16</span></h3>
     <p>Dictate an expense: a local engine understands the amount, the date and the merchant on your device. An external AI connector is offered as an option, off by default, with your own key.</p>
@@ -280,6 +340,16 @@
     <p>Fix for a defect that prevented opening without a connection.</p>
     <h3>Quick valuation of an asset <span style="font-family:var(--font-body);font-size:.8rem;color:var(--ink-3);font-weight:400">· Sep 1</span></h3>
     <p>Record an investment's value for the day from its card.</p>
+          </div>
+        </details>
+      </section>
+
+    </div>
+
+    <div class="prochaine">
+      <img src="/mascot-satisfied.svg" alt="" width="64" height="64" loading="lazy" decoding="async" />
+      <p>The next version will appear here as soon as it is on the Play Store. Nothing is announced before.</p>
+    </div>
   </div>
 </div>
 
