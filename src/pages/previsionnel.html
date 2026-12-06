@@ -225,7 +225,7 @@
       <span class="pill"> {{previsionnel.projection-fin-de-mois}}</span>
       <span class="pill"> {{previsionnel.alerte-seuil}}</span>
       <span class="pill"> {{previsionnel.certitude-probable}}</span>
-      <span class="pill"> {{previsionnel.conversion-en-depense-reelle}}</span>
+      <span class="pill"> {{previsionnel.ajouter-ou-essayer}}</span>
     </div>
   </div>
   <div class="hero-img">
@@ -238,7 +238,7 @@
   <a class="jump-link" href="#projection">{{previsionnel.projection-en-temps-reel}}</a>
   <a class="jump-link" href="#certitude">{{previsionnel.niveaux-de-certitude}}</a>
   <a class="jump-link" href="#alerte">{{previsionnel.alerte-seuil}}</a>
-  <a class="jump-link" href="#conversion">{{previsionnel.conversion-en-depense}}</a>
+  <a class="jump-link" href="#conversion">{{previsionnel.ajouter-ou-essayer}}</a>
 </div>
 
 <!-- ══ PROJECTION ══ -->
@@ -288,8 +288,8 @@
         <p>{{previsionnel.une-sortie-au-restaurant-prevue}}</p>
       </div>
       <div class="certitude-card">
-        <div class="badge badge-incertain"> {{previsionnel.incertain}}</div>
-        <h3>{{previsionnel.scenario-hypothetique}}</h3>
+        <div class="badge badge-incertain"> {{previsionnel.optionnel}}</div>
+        <h3>{{previsionnel.depense-facultative}}</h3>
         <p>{{previsionnel.un-achat-en-reflexion-une}}</p>
       </div>
     </div>
@@ -328,44 +328,40 @@
   </div>
 </div>
 
-<!-- ══ CONVERSION ══ -->
+<!-- ══ AJOUTER OU ESSAYER ══ -->
 <div class="content-section alt" id="conversion">
   <div class="section-inner">
-    <div class="section-tag">{{previsionnel.conversion}}</div>
-    <h2 class="section-title">{{previsionnel.transformez-une-prevision-en-depense}}</h2>
-    <p class="section-desc">{{previsionnel.quand-une-depense-prevue-se}}</p>
+    <div class="section-tag">{{previsionnel.essayer-etiquette}}</div>
+    <h2 class="section-title">{{previsionnel.essayer-titre}}</h2>
+    <p class="section-desc">{{previsionnel.essayer-intro}}</p>
 
     <div class="convert-block">
       <div>
-        <h3>{{previsionnel.du-plan-a-la-realite}}</h3>
-        <p>{{previsionnel.vos-lignes-previsionnelles-servent-d}}</p>
+        <h3>{{previsionnel.essayer-bloc-titre}}</h3>
+        <p>{{previsionnel.essayer-bloc-texte}}</p>
         <ul>
-          <li>{{previsionnel.convertir-une-ligne-selectionnee}}</li>
-          <li>{{previsionnel.convertir-toutes-les-lignes-filtrees}}</li>
-          <li>{{previsionnel.choix-du-compte-cible-au}}</li>
-          <li>{{previsionnel.la-ligne-disparait-du-previsionnel}}</li>
+          <li>{{previsionnel.essayer-puce-1}}</li>
+          <li>{{previsionnel.essayer-puce-2}}</li>
+          <li>{{previsionnel.essayer-puce-3}}</li>
+          <li>{{previsionnel.essayer-puce-4}}</li>
         </ul>
       </div>
       <div class="convert-visual">
         <div class="convert-visual-row">
-          <span class="label">{{commun.loyer}}</span>
-          <span class="value">{{previsionnel.850-certain}}</span>
-        </div>
-        <div class="convert-visual-row">
-          <span class="label">{{previsionnel.courses-semaine}}</span>
-          <span class="value">{{previsionnel.120-probable}}</span>
-        </div>
-        <div class="convert-visual-row">
-          <span class="label">{{previsionnel.sortie-restaurant}}</span>
-          <span class="value">{{previsionnel.60-incertain}}</span>
+          <span class="label">{{previsionnel.a-venir}}</span>
+          <span class="value"></span>
         </div>
         <div class="convert-visual-row">
           <span class="label">{{previsionnel.salaire}}</span>
-          <span class="value green">{{previsionnel.2-400-certain}}</span>
+          <span class="value green">+2 850 €</span>
         </div>
-        <div class="convert-visual-row" style="margin-top: 0.5rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.15); border-bottom: none;">
-          <span class="label">{{previsionnel.projection-fin-de-mois}}</span>
-          <span class="value green">+1 370 €</span>
+        <div class="convert-visual-row">
+          <span class="label">{{commun.loyer}}</span>
+          <span class="value">−860 €</span>
+        </div>
+        <div class="convert-visual-row">
+          <span class="label">{{previsionnel.video-en-ligne}}</span>
+          <span class="value">−13,99 €</span>
         </div>
       </div>
     </div>
@@ -385,8 +381,8 @@
         <p>{{previsionnel.la-projection-se-recalcule-a}}</p>
       </div>
       <div class="kpi-card">
-                <h3>{{previsionnel.100-prive}}</h3>
-        <p>{{previsionnel.vos-previsions-sont-stockees-sur}}</p>
+                <h3>{{previsionnel.sans-banque}}</h3>
+        <p>{{previsionnel.sans-banque-texte}}</p>
       </div>
       <div class="kpi-card">
                 <h3>{{previsionnel.sur-mobile}}</h3>

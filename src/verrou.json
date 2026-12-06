@@ -707,9 +707,9 @@
   "f407228b51",
   "32b9b4efb6"
  ],
- "commun.open-source-transparent-et-verifiabl": [
-  "160a6cb8ee",
-  "d35a928eed"
+ "commun.sans-pub-aucune-publicite-jamais": [
+  "e2e32b2385",
+  "ab950ac0d6"
  ],
  "commun.vos-donnees-votre-controle": [
   "d258255f0c",
@@ -1420,8 +1420,8 @@
   "73fadc82ee"
  ],
  "faq.non-stateri-ne-se-connecte": [
-  "a77ce66298",
-  "660ac47a94"
+  "63eaa3f11a",
+  "5b59f2cc93"
  ],
  "faq.comment-installer-stateri-sur-mon": [
   "d22c276c81",
@@ -1444,8 +1444,8 @@
   "14a94e408c"
  ],
  "faq.exportez-un-fichier-csv-ou": [
-  "edde819e39",
-  "997df4b5c1"
+  "ce42788e5b",
+  "2653c50ff9"
  ],
  "faq.le-budget-previsionnel-est-il": [
   "e6919f251f",
@@ -1508,12 +1508,12 @@
   "719ea396ad"
  ],
  "faq.100-prive-zero-donnee-financiere": [
-  "4cec90a870",
-  "3de3e028f8"
+  "990ebac6e6",
+  "e628da2ca9"
  ],
- "faq.sans-pub-aucune-publicite-jamais": [
-  "e2e32b2385",
-  "ab950ac0d6"
+ "faq.sauvegarde-facultative-votre-drive": [
+  "1a016a0d32",
+  "5bda0791f5"
  ],
  "faq.tout-afficher": [
   "a3b5b59668",
@@ -1580,8 +1580,8 @@
   "799d8ab8b2"
  ],
  "faq.non-stateri-ne-se-connecte-2": [
-  "bc9d7f778c",
-  "29cb5547aa"
+  "6de375e6c5",
+  "f86dc13e2a"
  ],
  "faq.comment-installer-stateri-sur-mon-2": [
   "1cc2c5f0ba",
@@ -1604,8 +1604,8 @@
   "a05c60b3e0"
  ],
  "faq.exportez-un-fichier-csv-ou-2": [
-  "898c3a4443",
-  "953cfe5d33"
+  "04353a201c",
+  "69045d7190"
  ],
  "faq.le-budget-previsionnel-est-il-2": [
   "26c8bde327",
@@ -2163,37 +2163,37 @@
   "98e5d74001",
   "40770c763e"
  ],
- "index.mint-a-ferme-en-2024": [
-  "4d639aa71c",
-  "1a024e6c5b"
+ "index.priv-titre": [
+  "141aa6c54f",
+  "36ad9198cd"
+ ],
+ "index.priv-carte-1-nom": [
+  "09132490fd",
+  "9f8fd65afa"
+ ],
+ "index.priv-carte-1-texte": [
+  "ebf88d3034",
+  "ff80a2f5ee"
+ ],
+ "index.priv-carte-2-nom": [
+  "0323758bd6",
+  "5da8c409e3"
+ ],
+ "index.priv-carte-2-texte": [
+  "19846d0d9c",
+  "181e8d5dcc"
+ ],
+ "index.priv-badge": [
+  "e242ccf360",
+  "2470597f7a"
+ ],
+ "index.priv-carte-3-texte": [
+  "59868370e2",
+  "5be39997a4"
  ],
  "index.avec-stateri-meme-si-on": [
   "a98cafccf2",
   "f3a5cb1b11"
- ],
- "index.bankin": [
-  "35766df0a2",
-  "35766df0a2"
- ],
- "index.agrege-vos-donnees-bancaires-sur": [
-  "202ca271e5",
-  "b0cc4f1868"
- ],
- "index.finary": [
-  "c8a847dd96",
-  "c8a847dd96"
- ],
- "index.stocke-vos-donnees-sur-ses": [
-  "4ac1cd50ee",
-  "dbb7008dc5"
- ],
- "index.notre-choix": [
-  "0754b99740",
-  "96534e39a5"
- ],
- "index.on-ne-peut-pas-vendre": [
-  "d325e8061c",
-  "100303b4fc"
  ],
  "index.apercu": [
   "f0f5300429",
@@ -2924,8 +2924,8 @@
   "ae404175da"
  ],
  "partage.installez-stateri-configurez-votre-t": [
-  "c1dedf4278",
-  "84939c2934"
+  "92cbd585fd",
+  "ed5c176bd4"
  ],
  "partage.multi-devise": [
   "7a980a5bbd",
@@ -2936,8 +2936,8 @@
   "1dcba0b51c"
  ],
  "patrimoine.suivez-votre-patrimoine-net-votre": [
-  "30bdf297b0",
-  "55cefe5c34"
+  "4635753995",
+  "a4e020613c"
  ],
  "patrimoine.patrimoine-bilan-time-freedom": [
   "69e1c6f44e",
@@ -3336,100 +3336,96 @@
   "9bea836bb4"
  ],
  "previsionnel.budget-previsionnel-stateri": [
-  "42696d7d6e",
-  "dbc0229aa0"
+  "863c18fe01",
+  "67756c52f3"
  ],
  "previsionnel.anticipez-vos-fins-de-mois": [
-  "f52f276b3c",
-  "5b22303cab"
+  "b779ef8839",
+  "e00b2a0fda"
  ],
  "previsionnel.budget-prevision-projection": [
-  "56ff2771e8",
-  "7fb7957330"
+  "7c622dafc5",
+  "5856b8908d"
  ],
  "previsionnel.anticipez-vos-fins-de-mois-2": [
-  "33dca4c35d",
-  "cbbb636207"
+  "6e818d79f3",
+  "11c9c5e68b"
  ],
  "previsionnel.le-budget-previsionnel-de-stateri": [
-  "5b79381356",
-  "d4f1bc8429"
+  "209bb28d87",
+  "a52f03e102"
  ],
  "previsionnel.projection-fin-de-mois": [
-  "b6fa6dc525",
-  "99119b1b2d"
+  "4796fbbc46",
+  "4e079ac943"
  ],
  "previsionnel.alerte-seuil": [
-  "fe7926b946",
-  "cd04ad8127"
+  "02c9c885e7",
+  "f962096024"
  ],
  "previsionnel.certitude-probable": [
-  "d295613670",
-  "328c239432"
+  "193be30f74",
+  "d60ad87a35"
  ],
- "previsionnel.conversion-en-depense-reelle": [
-  "7fb2d6e91f",
-  "c7c89230fb"
+ "previsionnel.ajouter-ou-essayer": [
+  "606e173af2",
+  "63f4377d86"
  ],
  "previsionnel.stateri-budget-previsionnel-avec-pro": [
-  "7de3ed4a6e",
-  "ca627a6cd8"
+  "2b18d870f9",
+  "ec0b260793"
  ],
  "previsionnel.projection-en-temps-reel": [
-  "eb09b882f1",
-  "9de56d500e"
+  "bee5bbdb3c",
+  "de1bdddbbd"
  ],
  "previsionnel.niveaux-de-certitude": [
   "193be30f74",
   "d60ad87a35"
  ],
- "previsionnel.conversion-en-depense": [
-  "2f6bd709be",
-  "c0e062f821"
- ],
  "previsionnel.projection": [
   "8aa49fe840",
-  "8aa49fe840"
+  "528bc4bc38"
  ],
  "previsionnel.votre-solde-fin-de-mois": [
-  "b16100f056",
-  "f941a818d2"
+  "0b95169da6",
+  "ebf1c9eaf4"
  ],
  "previsionnel.renseignez-vos-depenses-et-revenus": [
-  "67d8193a6f",
-  "dfcb6e15e9"
+  "1868888d2d",
+  "8964a1ea7d"
  ],
  "previsionnel.solde-actuel-mis-a-jour": [
-  "d5921c4e06",
-  "c74d08073c"
+  "6e281b8611",
+  "86ee056d3d"
  ],
  "previsionnel.projection-fin-de-mois-basee": [
-  "053d125999",
-  "cb19748346"
+  "c23e929c72",
+  "e782840718"
  ],
  "previsionnel.ecart-affiche-clairement-entre-maint": [
-  "b039ce647a",
-  "8c380d51b0"
+  "8839d41858",
+  "4a00889ab0"
  ],
  "previsionnel.filtrable-par-compte-ou-par": [
-  "0f41fa4013",
-  "01f965a51d"
+  "930576fe2e",
+  "46a57997c7"
  ],
  "previsionnel.les-lignes-previsionnelles-n-impacte": [
-  "a6ea2cf121",
-  "22ea8eabdc"
+  "328c8c2ef9",
+  "07a9fdc7ff"
  ],
  "previsionnel.stateri-solde-actuel-et-projection": [
-  "0449e17c50",
-  "e08415f704"
+  "a41e0dee1d",
+  "dff539ebef"
  ],
  "previsionnel.planifiez-selon-ce-que-vous": [
-  "490ae10d60",
-  "6f7b6b3d5e"
+  "6f110d308d",
+  "bad2150c3d"
  ],
  "previsionnel.chaque-ligne-previsionnelle-a-un": [
-  "a94b052069",
-  "91de9fedea"
+  "1fdec3cf5f",
+  "c346acbbcc"
  ],
  "previsionnel.certain": [
   "228e8c6d9d",
@@ -3440,180 +3436,164 @@
   "d95cc061e0"
  ],
  "previsionnel.un-loyer-un-prelevement-automatique": [
-  "1cf53f8513",
-  "671cbf2f03"
+  "d230536a4b",
+  "5c5d0d7f31"
  ],
  "previsionnel.probable": [
   "3d99626645",
-  "3d99626645"
+  "bb111d0bf5"
  ],
  "previsionnel.depense-probable": [
   "aa59fff605",
-  "4877a4e640"
+  "7408c280d0"
  ],
  "previsionnel.une-sortie-au-restaurant-prevue": [
-  "d5431bf9eb",
-  "e4a07f3791"
+  "63a144339a",
+  "d62e6bdb68"
  ],
- "previsionnel.incertain": [
-  "5a04b630a0",
-  "c6a143441b"
+ "previsionnel.optionnel": [
+  "879d6b169d",
+  "0c6c4102d4"
  ],
- "previsionnel.scenario-hypothetique": [
-  "d4456126b9",
-  "40374609bb"
+ "previsionnel.depense-facultative": [
+  "bf95f60a6c",
+  "bfaa87050c"
  ],
  "previsionnel.un-achat-en-reflexion-une": [
-  "8b66cce356",
-  "187ad59446"
+  "ce7b3e18f7",
+  "1f6ab195e6"
  ],
  "previsionnel.stateri-peut-filtrer-la-projection": [
-  "b07efd447a",
-  "c693ee2ca5"
+  "7be095a16c",
+  "5fd76faf4b"
  ],
  "previsionnel.definissez-le-solde-minimum-a": [
-  "6ac60c88b6",
-  "640e388ac7"
+  "d3c33abc0d",
+  "55d0baae7d"
  ],
  "previsionnel.fixez-un-seuil-d-alerte": [
-  "2defe8aa3c",
-  "8013e4f387"
+  "f96d54e151",
+  "ffaf9cc2d4"
  ],
  "previsionnel.seuil-configurable-en-euros-par": [
-  "0f8d61a47a",
-  "8f39f29dfd"
+  "45cd15b5f9",
+  "fd546eec52"
  ],
  "previsionnel.alerte-visuelle-si-la-projection": [
-  "538833309a",
-  "e4138eab99"
+  "38f60322b3",
+  "e996741eed"
  ],
  "previsionnel.ideal-pour-maintenir-un-matelas": [
-  "f29a9e8a01",
-  "537843aabd"
+  "8f6500245b",
+  "be3b1d8572"
  ],
  "previsionnel.peut-etre-couple-avec-votre": [
-  "435ed56a51",
-  "edd64219a8"
+  "9187cea89f",
+  "28b8c2df8f"
  ],
  "previsionnel.combinez-l-alerte-seuil-avec": [
-  "b37ff86ac2",
-  "26769b9fde"
+  "e57c0efab2",
+  "0265c0c5d9"
  ],
  "previsionnel.stateri-alerte-seuil-dans-le": [
-  "2054355683",
-  "f558759d08"
+  "c63bcebbc8",
+  "90269cba2c"
  ],
- "previsionnel.conversion": [
-  "9151f8433f",
-  "9151f8433f"
+ "previsionnel.essayer-etiquette": [
+  "606e173af2",
+  "63f4377d86"
  ],
- "previsionnel.transformez-une-prevision-en-depense": [
-  "0344766c93",
-  "89863e9bd0"
+ "previsionnel.essayer-titre": [
+  "e3bfef50d2",
+  "12743ddd10"
  ],
- "previsionnel.quand-une-depense-prevue-se": [
-  "b6030117c9",
-  "7355cc8484"
+ "previsionnel.essayer-intro": [
+  "8fd79e75d0",
+  "68c1ae707c"
  ],
- "previsionnel.du-plan-a-la-realite": [
-  "29e854b060",
-  "42b51c750f"
+ "previsionnel.essayer-bloc-titre": [
+  "96914f9ba8",
+  "3d60d2b02c"
  ],
- "previsionnel.vos-lignes-previsionnelles-servent-d": [
-  "bbd82d4b42",
-  "80dbec61d9"
+ "previsionnel.essayer-bloc-texte": [
+  "526495947a",
+  "96b8999e43"
  ],
- "previsionnel.convertir-une-ligne-selectionnee": [
-  "e4191663d0",
-  "f749b01783"
+ "previsionnel.essayer-puce-1": [
+  "d54e791398",
+  "295cb1eb8d"
  ],
- "previsionnel.convertir-toutes-les-lignes-filtrees": [
-  "4e395fd736",
-  "022c05f962"
+ "previsionnel.essayer-puce-2": [
+  "1503af9387",
+  "211c412a5c"
  ],
- "previsionnel.choix-du-compte-cible-au": [
-  "26b7a32c4a",
-  "859181182a"
+ "previsionnel.essayer-puce-3": [
+  "db726a2d79",
+  "3678c351b0"
  ],
- "previsionnel.la-ligne-disparait-du-previsionnel": [
-  "f99e7dffb3",
-  "452bb7e3be"
+ "previsionnel.essayer-puce-4": [
+  "2cde61958a",
+  "07225e7651"
  ],
- "previsionnel.850-certain": [
-  "57a9285404",
-  "57a9285404"
- ],
- "previsionnel.courses-semaine": [
-  "85a4fa0d43",
-  "a7fa990b1b"
- ],
- "previsionnel.120-probable": [
-  "fb831db77d",
-  "fb831db77d"
- ],
- "previsionnel.sortie-restaurant": [
-  "1e883c2268",
-  "9c925c3841"
- ],
- "previsionnel.60-incertain": [
-  "7eb07a038e",
-  "bd1e1fc924"
+ "previsionnel.a-venir": [
+  "5ae4e5874c",
+  "f582e20e72"
  ],
  "previsionnel.salaire": [
   "b33807c6ed",
   "595a803cf3"
  ],
- "previsionnel.2-400-certain": [
-  "22419d090f",
-  "22419d090f"
+ "previsionnel.video-en-ligne": [
+  "6c8eefab98",
+  "275d6fe72c"
  ],
  "previsionnel.en-resume": [
   "ea06da9123",
   "7b0a223418"
  ],
  "previsionnel.un-budget-previsionnel-pense-pour": [
-  "185c3ee109",
-  "9706b6fa50"
+  "fc10eb727e",
+  "58089a08e8"
  ],
  "previsionnel.pas-de-configuration-complexe-vous": [
-  "b7540f1a76",
-  "31b931c73c"
+  "9db9189adf",
+  "3594df7ec7"
  ],
  "previsionnel.instantane": [
   "f4666f9259",
   "e5dd7083ff"
  ],
  "previsionnel.la-projection-se-recalcule-a": [
-  "3626448efa",
-  "ca2f6a3320"
+  "e1cc10388c",
+  "cc04615a7d"
  ],
- "previsionnel.100-prive": [
-  "d3fa79603d",
-  "986087f229"
+ "previsionnel.sans-banque": [
+  "1d0db2d9f2",
+  "074099664e"
  ],
- "previsionnel.vos-previsions-sont-stockees-sur": [
-  "1e88d9d2a5",
-  "7b022d588d"
+ "previsionnel.sans-banque-texte": [
+  "3465762f52",
+  "89111dcb30"
  ],
  "previsionnel.sur-mobile": [
-  "d392a9c177",
-  "acd844aa39"
+  "ef63843ece",
+  "fd136e3e2d"
  ],
  "previsionnel.accessible-depuis-l-onglet-prevision": [
-  "04aee787f1",
-  "c841f8fb61"
+  "94ee82c1bd",
+  "023111b6e1"
  ],
  "previsionnel.finis-les-fins-de-mois": [
   "0617aa6f49",
-  "a27acd62e7"
+  "cf31d4d718"
  ],
  "previsionnel.anticipez-planifiez-maitrisez": [
   "9b73ff7210",
-  "cbf179b419"
+  "01b45a622c"
  ],
  "previsionnel.installez-stateri-ouvrez-l-onglet": [
-  "de2e38428f",
-  "8a4d149296"
+  "a8f0fa7840",
+  "76b331ccb0"
  ],
  "privacy.politique-de-confidentialite-stateri": [
   "6b26fbc4a4",
@@ -4548,16 +4528,16 @@
   "a94d88dc08"
  ],
  "recurrences.installez-stateri-configurez-vos-rec": [
-  "e10279ca53",
-  "4372e5ca63"
+  "f7ac49c098",
+  "506f4f107e"
  ],
  "statistiques.statistiques-analysez-vos-depenses-s": [
   "fc79fc2b8e",
   "b50a7627ee"
  ],
  "statistiques.visualisez-vos-depenses-par-categori": [
-  "6d807d2114",
-  "19f127866b"
+  "169b58bd40",
+  "a34523a54c"
  ],
  "statistiques.statistiques-analyse-graphiques": [
   "a9c58cdad3",
@@ -4568,8 +4548,8 @@
   "fd67794c70"
  ],
  "statistiques.l-onglet-statistiques-de-stateri": [
-  "404ac1687d",
-  "b1729e5337"
+  "1a7ad07cd2",
+  "554965490c"
  ],
  "statistiques.7-jours-1-mois-1": [
   "9e60aa6196",
@@ -4824,32 +4804,24 @@
   "ed425814ac"
  ],
  "statistiques.installez-stateri-en-quelques-second": [
-  "4c3db04f12",
-  "75dbaa87bc"
+  "a935c347e7",
+  "1d1882739f"
  ],
  "statistiques.ouvrir-l-application": [
   "ddf54c81db",
   "75e361aa64"
  ],
  "transactions.transactions-import-export-stateri": [
-  "b052ddd5ae",
-  "b052ddd5ae"
- ],
- "transactions.importez-vos-donnees-depuis-credit": [
-  "7c9b5ad1b3",
-  "87d40bebaa"
+  "4abed27ff0",
+  "c136a878ec"
  ],
  "transactions.transactions-import-export": [
-  "2765140385",
-  "2765140385"
+  "7df0ec47f4",
+  "7df0ec47f4"
  ],
  "transactions.importez-exportez-sans-friction": [
-  "86038c524c",
-  "4be7657b60"
- ],
- "transactions.stateri-prend-en-charge-l": [
-  "614db57802",
-  "466bbf82eb"
+  "f4932baf41",
+  "75973949d5"
  ],
  "transactions.export-csv": [
   "5755f9ac0a",
@@ -4862,14 +4834,6 @@
  "transactions.credit-mutuel": [
   "810f6672aa",
   "810f6672aa"
- ],
- "transactions.revolut": [
-  "36d4b29132",
-  "36d4b29132"
- ],
- "transactions.autres-banques": [
-  "0dd505294c",
-  "6f8e8b588f"
  ],
  "transactions.export": [
   "f3e4fadb9e",
@@ -4902,14 +4866,6 @@
  "transactions.stateri-section-import-export-dans": [
   "bd68d9479e",
   "57f8a35cd2"
- ],
- "transactions.importez-vos-donnees-depuis-un": [
-  "2c970e64db",
-  "1fe3680fc7"
- ],
- "transactions.utilisez-le-format-csv-standard": [
-  "2f6d57c813",
-  "399506d5e9"
  ],
  "transactions.format-des-colonnes": [
   "599ee57fa9",
@@ -5079,10 +5035,6 @@
   "6ccdd8ed11",
   "5da621d4ab"
  ],
- "transactions.telechargez-le-fichier-csv-modele": [
-  "1eb6949026",
-  "e391a3b28e"
- ],
  "transactions.telecharger-le-modele-csv": [
   "09360952ea",
   "bbd6589216"
@@ -5095,14 +5047,6 @@
   "d082125850",
   "8600787e1e"
  ],
- "transactions.dans-stateri-parametres-importer-csv": [
-  "54b68b287c",
-  "3202031684"
- ],
- "transactions.choisissez-la-banque-par-defaut": [
-  "31482441c9",
-  "d1b285e701"
- ],
  "transactions.vos-transactions-apparaissent-instan": [
   "7c1120cb20",
   "2255c3a720"
@@ -5111,168 +5055,80 @@
   "7114970399",
   "ffbf1b04d0"
  ],
- "transactions.import-banque": [
-  "cddef0f2e0",
-  "75b92b43b8"
+ "transactions.meta-description": [
+  "1555d4c4a5",
+  "718c64de97"
  ],
- "transactions.import-direct-depuis-credit-mutuel": [
-  "bd254ce706",
-  "5ba9156710"
+ "transactions.hero-texte": [
+  "9c64b79e91",
+  "9f936356c6"
  ],
- "transactions.telechargez-votre-releve-de-compte": [
-  "a72b6c57f8",
-  "bc345c78b0"
+ "transactions.importer-un-releve": [
+  "75bae47271",
+  "168dd47f93"
  ],
- "transactions.comment-telecharger-votre-releve-cre": [
-  "858415aa30",
-  "ad8aca6b85"
+ "transactions.format-csv": [
+  "5730a7c7e9",
+  "6111a3501f"
  ],
- "transactions.connectez-vous-a-votre-espace": [
-  "fddb6470b7",
-  "faaf1010d2"
+ "transactions.import": [
+  "d6fbc9d2bd",
+  "d6fbc9d2bd"
  ],
- "transactions.allez-dans-mes-comptes-releves": [
-  "d505e88fbb",
-  "b8b0a4126a"
+ "transactions.titre-import": [
+  "f7278329bf",
+  "a3f7a4438a"
  ],
- "transactions.telechargez-le-fichier-au-format": [
-  "98f1801b7b",
-  "7ba4b6c5c9"
+ "transactions.desc-import": [
+  "cc29e25078",
+  "5f2c072487"
  ],
- "transactions.dans-stateri-parametres-importer-cre": [
-  "32819c405c",
-  "9c08362b6b"
+ "transactions.imp-1": [
+  "373deca102",
+  "4786d65576"
  ],
- "transactions.stateri-lit-automatiquement-toutes-l": [
-  "a8cfe49f68",
-  "06f29adb4a"
+ "transactions.imp-2": [
+  "35810ab47e",
+  "7435a067dc"
  ],
- "transactions.l-import-reconnait-le-format": [
-  "705c2e65b1",
-  "46e75f08e8"
+ "transactions.imp-3": [
+  "c740625726",
+  "b9666872d6"
  ],
- "transactions.apercu-du-fichier-excel-credit": [
-  "fcefa022ac",
-  "8f6be01769"
+ "transactions.imp-4": [
+  "67415978c3",
+  "7e08a3d2c2"
  ],
- "transactions.fichier-excel-credit-mutuel-feuille": [
-  "add88b253e",
-  "55225808cd"
+ "transactions.imp-5": [
+  "8bd6c0241d",
+  "3f98fba56f"
  ],
- "transactions.apercu-du-fichier-excel-credit-2": [
-  "63e9ca30d3",
-  "b0d554eea3"
+ "transactions.imp-6": [
+  "51e8072318",
+  "6b99f2325c"
  ],
- "transactions.fichier-excel-credit-mutuel-detail": [
-  "43434d84c4",
-  "84aae9daa1"
+ "transactions.imp-note": [
+  "aa1374e08a",
+  "6d7b081332"
  ],
- "transactions.import-direct-depuis-revolut": [
-  "adb2568bc0",
-  "549940b85b"
+ "transactions.titre-csv": [
+  "1be4f5b929",
+  "dd981c0490"
  ],
- "transactions.exportez-votre-historique-de-transac": [
-  "a4d39b2833",
-  "c8a3abd1e7"
+ "transactions.desc-csv": [
+  "83f8cc1276",
+  "fd8f032a97"
  ],
- "transactions.comment-exporter-depuis-revolut": [
-  "b7326c0a31",
-  "6261beaebf"
+ "transactions.modele-texte": [
+  "51f2a0d4be",
+  "d1ac63205b"
  ],
- "transactions.ouvrez-l-application-revolut-sur": [
-  "8f57ab5a3e",
-  "d492073d10"
+ "transactions.csv-etape-2": [
+  "a574e657a9",
+  "f14a7e7a04"
  ],
- "transactions.allez-dans-compte-releve-de": [
-  "46a9d249ef",
-  "c1329cc3cb"
- ],
- "transactions.selectionnez-la-periode-choisissez-l": [
-  "a901f2f347",
-  "4f10252d63"
- ],
- "transactions.dans-stateri-parametres-importer-rev": [
-  "f1bf723c3f",
-  "2f33788a8f"
- ],
- "transactions.les-transactions-sont-importees-avec": [
-  "cfded26b98",
-  "cb4eb8dadc"
- ],
- "transactions.revolut-propose-des-exports-multi": [
-  "837b942aed",
-  "dfaec4dc28"
- ],
- "transactions.screenshot-revolut-a-venir": [
-  "829bdc332d",
-  "644b5e36e5"
- ],
- "transactions.votre-banque-n-est-pas": [
-  "35c037927e",
-  "fb6d754b99"
- ],
- "transactions.votre-banque-n-est-pas-2": [
-  "79d96322de",
-  "7a65063819"
- ],
- "transactions.stateri-supporte-actuellement-le-cre": [
-  "837fe6f499",
-  "daaf382e14"
- ],
- "transactions.nom-de-votre-banque-ex": [
-  "546e3031b3",
-  "68e2bb7bae"
- ],
- "transactions.votre-email-optionnel-pour-vous": [
-  "a27524b698",
-  "536c7e0343"
- ],
- "transactions.envoyer-la-demande": [
-  "6b80f3ec8d",
-  "29215ea308"
- ],
- "transactions.merci-votre-demande-a-bien": [
-  "e1d3bc18ec",
-  "8459b92b0d"
- ],
- "transactions.compatibilite-actuelle": [
-  "ae176e25f5",
-  "b29abca3ff"
- ],
- "transactions.disponible": [
-  "5ea66c609f",
-  "aeed20b382"
- ],
- "transactions.bnp-paribas": [
-  "377200f2cc",
-  "377200f2cc"
- ],
- "transactions.a-venir": [
-  "5ae4e5874c",
-  "e4115be258"
- ],
- "transactions.boursorama": [
-  "3b93d3dc7c",
-  "3b93d3dc7c"
- ],
- "transactions.lcl": [
-  "9eb2a41d61",
-  "9eb2a41d61"
- ],
- "transactions.la-votre": [
-  "696a4438eb",
-  "f9492b94a4"
- ],
- "transactions.proposez-la": [
-  "60aec9de75",
-  "1886b7f088"
- ],
- "transactions.envoi-en-cours": [
-  "2de800695a",
-  "cf765512cc"
- ],
- "transactions.une-erreur-est-survenue-reessayez": [
-  "9d98ce55cc",
-  "220a47b47d"
+ "transactions.csv-etape-3": [
+  "c48bf9b98f",
+  "c08dfbc1e5"
  ]
 }

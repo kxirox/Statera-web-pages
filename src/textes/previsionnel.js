@@ -2,100 +2,96 @@
 // Modifier UN texte : toujours les DEUX langues, puis « node scripts/site.mjs build ».
 export default {
   "previsionnel.budget-previsionnel-stateri": [
-    "Budget prévisionnel — Stateri",
-    "Forecast budget — Stateri",
+    "Budget prévisionnel | Stateri",
+    "Forecast budget | Stateri",
   ],
   "previsionnel.anticipez-vos-fins-de-mois": [
-    "Anticipez vos fins de mois avec le budget prévisionnel de Stateri : projection en temps réel, lignes certaines ou probables, alerte seuil et conversion en vraie dépense.",
-    "Anticipate your month-ends with Stateri's forecast budget: real-time projection, certain or probable lines, threshold alert and conversion into a real expense.",
+    "Voyez où en sera votre solde à la fin du mois, jour par jour. Courbe du solde, seuil d'alerte, essais sans rien enregistrer. Vos données financières ne sont jamais envoyées à Stateri.",
+    "See where your balance will stand at the end of the month, day by day. Balance curve, alert threshold, tests without saving anything. Your financial data is never sent to Stateri.",
   ],
   "previsionnel.budget-prevision-projection": [
-    "Budget · Prévision · Projection",
-    "Budget · Forecast · Projection",
+    "Budget · Prévision · Courbe",
+    "Budget · Forecast · Curve",
   ],
   "previsionnel.anticipez-vos-fins-de-mois-2": [
-    "Anticipez vos fins de mois,<br /><em>sans mauvaises surprises.</em>",
-    "Anticipate your month-ends,<br /><em>with no nasty surprises.</em>",
+    "Voyez venir<br /><em>la fin du mois.</em>",
+    "See the end of<br /><em>the month coming.</em>",
   ],
   "previsionnel.le-budget-previsionnel-de-stateri": [
-    "Le budget prévisionnel de Stateri projette votre solde en temps réel à partir de vos dépenses planifiées — avec des niveaux de certitude pour distinguer ce qui est sûr de ce qui est probable.",
-    "Stateri's forecast budget projects your balance in real time from your planned expenses — with certainty levels to tell what is sure from what is probable.",
+    "Stateri prévoit votre solde à partir de votre budget, de vos opérations récurrentes et de ce que vous ajoutez. Un grand chiffre, une courbe, et la possibilité d'essayer une dépense sans rien enregistrer.",
+    "Stateri forecasts your balance from your budget, your recurring operations and what you add. One big figure, one curve, and the option to try an expense without saving anything.",
   ],
   "previsionnel.projection-fin-de-mois": [
-    "Projection fin de mois",
-    "End-of-month projection",
+    "Solde de fin de mois",
+    "End-of-month balance",
   ],
   "previsionnel.alerte-seuil": [
-    "Alerte seuil",
-    "Threshold alert",
+    "Seuil d'alerte",
+    "Alert threshold",
   ],
   "previsionnel.certitude-probable": [
-    "Certitude / Probable",
-    "Certain / Probable",
+    "Niveaux de certitude",
+    "Certainty levels",
   ],
-  "previsionnel.conversion-en-depense-reelle": [
-    "Conversion en dépense réelle",
-    "Conversion into a real expense",
+  "previsionnel.ajouter-ou-essayer": [
+    "Ajouter ou essayer",
+    "Add or try",
   ],
   "previsionnel.stateri-budget-previsionnel-avec-pro": [
-    "Stateri — Budget prévisionnel avec projection de fin de mois",
-    "Stateri — Forecast budget with end-of-month projection",
+    "Stateri : le prévisionnel, avec le solde prévu et la courbe du solde",
+    "Stateri: the forecast, with the expected balance and the balance curve",
   ],
   "previsionnel.projection-en-temps-reel": [
-    "Projection en temps réel",
-    "Real-time projection",
+    "La courbe",
+    "The curve",
   ],
   "previsionnel.niveaux-de-certitude": [
     "Niveaux de certitude",
     "Certainty levels",
   ],
-  "previsionnel.conversion-en-depense": [
-    "Conversion en dépense",
-    "Conversion into an expense",
-  ],
   "previsionnel.projection": [
     "Projection",
-    "Projection",
+    "Forecast",
   ],
   "previsionnel.votre-solde-fin-de-mois": [
-    "Votre solde fin de mois, calculé maintenant",
-    "Your end-of-month balance, calculated now",
+    "Votre solde de fin de mois, jour par jour",
+    "Your end-of-month balance, day by day",
   ],
   "previsionnel.renseignez-vos-depenses-et-revenus": [
-    "Renseignez vos dépenses et revenus prévus pour le mois — Stateri calcule instantanément votre solde projeté à fin de mois. Vous savez en avance si vous allez être à l'aise ou à l'étroit.",
-    "Enter your expected expenses and income for the month — Stateri instantly calculates your projected end-of-month balance. You know in advance whether you will be comfortable or tight.",
+    "Un grand chiffre en haut : le solde prévu à la fin de la période. Dessous, la courbe : trait plein pour le réel, pointillés pour le prévu. Touchez la courbe pour lire un jour.",
+    "One big figure at the top: the expected balance at the end of the period. Below, the curve: solid line for what happened, dashed for what is expected. Tap the curve to read a day.",
   ],
   "previsionnel.solde-actuel-mis-a-jour": [
-    "Solde actuel mis à jour en temps réel depuis vos transactions",
-    "Current balance updated in real time from your transactions",
+    "Le point le plus bas, indiqué sur la courbe",
+    "The lowest point, shown on the curve",
   ],
   "previsionnel.projection-fin-de-mois-basee": [
-    "Projection fin de mois basée sur toutes vos lignes planifiées",
-    "End-of-month projection based on all your planned lines",
+    "Une barre par mois : touchez-en une pour la voir jour par jour",
+    "One bar per month: tap one to see it day by day",
   ],
   "previsionnel.ecart-affiche-clairement-entre-maint": [
-    "Écart affiché clairement entre maintenant et la fin du mois",
-    "Gap clearly displayed between now and the end of the month",
+    "Une liste « À venir » avec vos prochaines opérations",
+    "A “Coming up” list with your next operations",
   ],
   "previsionnel.filtrable-par-compte-ou-par": [
-    "Filtrable par compte ou par banque",
-    "Filterable by account or by bank",
+    "Le choix de la période et des comptes",
+    "Your choice of period and accounts",
   ],
   "previsionnel.les-lignes-previsionnelles-n-impacte": [
-    "Les lignes prévisionnelles <strong>n'impactent pas votre historique réel</strong> — elles servent uniquement à simuler et anticiper. Rien n'est enregistré tant que vous ne le validez pas.",
-    "Forecast lines <strong>do not affect your real history</strong> — they are only used to simulate and anticipate. Nothing is recorded until you confirm it.",
+    "Ce que vous ajoutez ici <strong>n'est pas une dépense réelle</strong>. Rien n'entre dans votre historique : la dépense réelle se saisit ou s'importe, comme d'habitude.",
+    "What you add here <strong>is not a real expense</strong>. Nothing enters your history: the real expense is entered or imported as usual.",
   ],
   "previsionnel.stateri-solde-actuel-et-projection": [
-    "Stateri — Solde actuel et projection fin de mois dans le budget prévisionnel",
-    "Stateri — Current balance and end-of-month projection in the forecast budget",
+    "Stateri : les barres de fin de mois, le bouton Ajouter ou essayer et la liste À venir",
+    "Stateri: the end-of-month bars, the Add or try button and the Coming up list",
   ],
   "previsionnel.planifiez-selon-ce-que-vous": [
-    "Planifiez selon ce que vous savez vraiment",
-    "Plan according to what you really know",
+    "Dites à quel point c'est sûr",
+    "Say how sure it is",
   ],
   "previsionnel.chaque-ligne-previsionnelle-a-un": [
-    "Chaque ligne prévisionnelle a un niveau de certitude. Cela vous permet de distinguer les dépenses garanties de celles qui sont encore incertaines — et de comprendre la fiabilité de votre projection.",
-    "Each forecast line has a certainty level. This lets you tell guaranteed expenses from those that are still uncertain — and understand how reliable your projection is.",
+    "Quand vous ajoutez une ligne, vous pouvez indiquer son niveau de certitude, sous « Plus d'options ».",
+    "When you add a line, you can give it a certainty level, under “More options”.",
   ],
   "previsionnel.certain": [
     "Certain",
@@ -106,179 +102,163 @@ export default {
     "Guaranteed expense",
   ],
   "previsionnel.un-loyer-un-prelevement-automatique": [
-    "Un loyer, un prélèvement automatique, un abonnement. Vous savez avec précision que cette dépense aura lieu et pour quel montant.",
-    "A rent payment, a direct debit, a subscription. You know precisely that this expense will happen and for how much.",
+    "Un loyer, un abonnement : vous savez que cette dépense aura lieu.",
+    "A rent payment, a subscription: you know this expense will happen.",
   ],
   "previsionnel.probable": [
     "Probable",
-    "Probable",
+    "Likely",
   ],
   "previsionnel.depense-probable": [
     "Dépense probable",
-    "Probable expense",
+    "Likely expense",
   ],
   "previsionnel.une-sortie-au-restaurant-prevue": [
-    "Une sortie au restaurant prévue, des courses estimées, un achat envisagé. La dépense est prévue mais le montant ou la date peut encore varier.",
-    "A planned restaurant outing, estimated groceries, a purchase under consideration. The expense is planned but the amount or date may still vary.",
+    "Une sortie prévue, des courses estimées : la dépense est prévue, mais le montant ou la date peut varier.",
+    "A planned night out, estimated groceries: the expense is planned, but the amount or the date may vary.",
   ],
-  "previsionnel.incertain": [
-    "Incertain",
-    "Uncertain",
+  "previsionnel.optionnel": [
+    "Optionnel",
+    "Optional",
   ],
-  "previsionnel.scenario-hypothetique": [
-    "Scénario hypothétique",
-    "Hypothetical scenario",
+  "previsionnel.depense-facultative": [
+    "Dépense facultative",
+    "Optional expense",
   ],
   "previsionnel.un-achat-en-reflexion-une": [
-    "Un achat en réflexion, une réparation éventuelle. Vous souhaitez tester l'impact sur votre budget sans l'intégrer à la projection principale.",
-    "A purchase you're thinking about, a possible repair. You want to test the impact on your budget without including it in the main projection.",
+    "Un achat en réflexion : vous voulez voir l'effet sur votre solde, sans en faire une certitude.",
+    "A purchase you are considering: you want to see the effect on your balance, without treating it as certain.",
   ],
   "previsionnel.stateri-peut-filtrer-la-projection": [
-    "Stateri peut filtrer la projection selon le niveau de certitude — pour voir votre solde <strong>au pire</strong> (tout inclus) ou <strong>au mieux</strong> (uniquement les certains), selon comment vous préférez anticiper.",
-    "Stateri can filter the projection by certainty level — to see your balance in the <strong>worst case</strong> (everything included) or the <strong>best case</strong> (only the certain ones), depending on how you prefer to anticipate.",
+    "Dans les réglages du prévisionnel (la roue), vous choisissez quels niveaux comptent dans la projection.",
+    "In the forecast settings (the wheel), you choose which levels count in the projection.",
   ],
   "previsionnel.definissez-le-solde-minimum-a": [
-    "Définissez le solde minimum à ne pas dépasser",
-    "Set the minimum balance not to go below",
+    "Choisissez le solde sous lequel vous voulez être prévenu",
+    "Choose the balance below which you want to be warned",
   ],
   "previsionnel.fixez-un-seuil-d-alerte": [
-    "Fixez un seuil d'alerte — par exemple 200 € — et Stateri met en évidence visuellement si votre projection passe en dessous de ce montant. Vous repérez immédiatement les mois à risque.",
-    "Set an alert threshold — for example €200 — and Stateri visually highlights if your projection falls below that amount. You immediately spot the months at risk.",
+    "Dans la roue des réglages, « Me prévenir sous ce solde » : indiquez un montant en euros. La courbe trace le seuil, et un message dit le jour où vous passez dessous.",
+    "In the settings wheel, “Warn me below this balance”: enter an amount in euros. The curve draws the threshold, and a message tells you the day you drop below it.",
   ],
   "previsionnel.seuil-configurable-en-euros-par": [
-    "Seuil configurable en euros, par compte ou global",
-    "Threshold configurable in euros, per account or global",
+    "Un seuil en euros, réglé une fois",
+    "A threshold in euros, set once",
   ],
   "previsionnel.alerte-visuelle-si-la-projection": [
-    "Alerte visuelle si la projection passe sous le seuil",
-    "Visual alert if the projection falls below the threshold",
+    "Une ligne de seuil sur la courbe",
+    "A threshold line on the curve",
   ],
   "previsionnel.ideal-pour-maintenir-un-matelas": [
-    "Idéal pour maintenir un matelas de sécurité",
-    "Ideal for maintaining a safety cushion",
+    "Un message quand la projection passe dessous",
+    "A message when the forecast drops below it",
   ],
   "previsionnel.peut-etre-couple-avec-votre": [
-    "Peut être couplé avec votre budget mensuel global",
-    "Can be combined with your overall monthly budget",
+    "Dépenses courantes : la moyenne de vos Statistiques, ou la somme de vos budgets",
+    "Everyday expenses: the average from your Statistics, or the sum of your budgets",
   ],
   "previsionnel.combinez-l-alerte-seuil-avec": [
-    "Combinez l'alerte seuil avec les dépenses récurrentes pré-enregistrées pour une projection <strong>totalement automatique</strong> chaque début de mois.",
-    "Combine the threshold alert with pre-recorded recurring expenses for a <strong>fully automatic</strong> projection at the start of each month.",
+    "Vos opérations récurrentes sont comptées à leur date. Votre revenu net, noté une fois dans Budgets, alimente le prévisionnel.",
+    "Your recurring operations are counted on their date. Your net income, entered once in Budgets, feeds the forecast.",
   ],
   "previsionnel.stateri-alerte-seuil-dans-le": [
-    "Stateri — Alerte seuil dans le budget prévisionnel",
-    "Stateri — Threshold alert in the forecast budget",
+    "Stateri : les réglages du prévisionnel, avec les dépenses courantes, les revenus et le seuil d'alerte",
+    "Stateri: the forecast settings, with everyday expenses, income and the alert threshold",
   ],
-  "previsionnel.conversion": [
-    "Conversion",
-    "Conversion",
+  "previsionnel.essayer-etiquette": [
+    "Ajouter ou essayer",
+    "Add or try",
   ],
-  "previsionnel.transformez-une-prevision-en-depense": [
-    "Transformez une prévision en dépense réelle en un clic",
-    "Turn a forecast into a real expense in one tap",
+  "previsionnel.essayer-titre": [
+    "Essayez une dépense avant de la garder",
+    "Try an expense before you keep it",
   ],
-  "previsionnel.quand-une-depense-prevue-se": [
-    "Quand une dépense prévue se réalise, convertissez-la directement depuis le prévisionnel. Elle passe dans votre historique réel — sans re-saisie.",
-    "When a planned expense happens, convert it directly from the forecast. It moves into your real history — with no re-entry.",
+  "previsionnel.essayer-intro": [
+    "Un voyage, une prime, un achat en réflexion : ajoutez-le et regardez la courbe bouger. Rien n'est enregistré sans « Garder ».",
+    "A trip, a bonus, a purchase you are considering: add it and watch the curve move. Nothing is saved until you tap “Keep”.",
   ],
-  "previsionnel.du-plan-a-la-realite": [
-    "Du plan à la réalité, sans ressaisie",
-    "From plan to reality, with no re-entry",
+  "previsionnel.essayer-bloc-titre": [
+    "Du « et si » à la ligne prévue",
+    "From “what if” to a planned line",
   ],
-  "previsionnel.vos-lignes-previsionnelles-servent-d": [
-    "Vos lignes prévisionnelles servent de modèle. Une fois la dépense effectuée, un simple bouton la bascule dans votre historique réel avec toutes ses informations déjà renseignées.",
-    "Your forecast lines serve as a template. Once the expense is made, a simple button moves it into your real history with all its information already filled in.",
+  "previsionnel.essayer-bloc-texte": [
+    "Touchez « Ajouter ou essayer » et tapez un montant : la courbe réagit tout de suite. Vous gardez la ligne, ou vous laissez tomber.",
+    "Tap “Add or try” and type an amount: the curve reacts right away. You keep the line, or you drop it.",
   ],
-  "previsionnel.convertir-une-ligne-selectionnee": [
-    "Convertir une ligne sélectionnée",
-    "Convert a selected line",
+  "previsionnel.essayer-puce-1": [
+    "Catégorie, compte et certitude : sous « Plus d'options »",
+    "Category, account and certainty: under “More options”",
   ],
-  "previsionnel.convertir-toutes-les-lignes-filtrees": [
-    "Convertir toutes les lignes filtrées en une fois",
-    "Convert all the filtered lines at once",
+  "previsionnel.essayer-puce-2": [
+    "Une charge qui revient chaque mois : créez plutôt une opération récurrente",
+    "A cost that comes back every month: create a recurring operation instead",
   ],
-  "previsionnel.choix-du-compte-cible-au": [
-    "Choix du compte cible au moment de la conversion",
-    "Choice of target account at the time of conversion",
+  "previsionnel.essayer-puce-3": [
+    "Une ligne dont la date est passée : dites si c'est payé, ou pas encore",
+    "A line whose date has passed: say whether it is paid, or not yet",
   ],
-  "previsionnel.la-ligne-disparait-du-previsionnel": [
-    "La ligne disparaît du prévisionnel une fois convertie",
-    "The line disappears from the forecast once converted",
+  "previsionnel.essayer-puce-4": [
+    "La dépense réelle se saisit ou s'importe, comme d'habitude",
+    "The real expense is entered or imported as usual",
   ],
-  "previsionnel.850-certain": [
-    "−850 €&nbsp;<span class=\"convert-badge certain\"> Certain</span>",
-    "−850 €&nbsp;<span class=\"convert-badge certain\"> Certain</span>",
-  ],
-  "previsionnel.courses-semaine": [
-    "Courses semaine",
-    "Weekly groceries",
-  ],
-  "previsionnel.120-probable": [
-    "−120 €&nbsp;<span class=\"convert-badge probable\"> Probable</span>",
-    "−120 €&nbsp;<span class=\"convert-badge probable\"> Probable</span>",
-  ],
-  "previsionnel.sortie-restaurant": [
-    "Sortie restaurant",
-    "Restaurant outing",
-  ],
-  "previsionnel.60-incertain": [
-    "−60 €&nbsp;<span class=\"convert-badge incertain\"> Incertain</span>",
-    "−60 €&nbsp;<span class=\"convert-badge incertain\"> Uncertain</span>",
+  "previsionnel.a-venir": [
+    "À venir",
+    "Coming up",
   ],
   "previsionnel.salaire": [
     "Salaire",
     "Salary",
   ],
-  "previsionnel.2-400-certain": [
-    "+2 400 €&nbsp;<span class=\"convert-badge certain\"> Certain</span>",
-    "+2 400 €&nbsp;<span class=\"convert-badge certain\"> Certain</span>",
+  "previsionnel.video-en-ligne": [
+    "Vidéo en ligne",
+    "Online video",
   ],
   "previsionnel.en-resume": [
     "En résumé",
     "In short",
   ],
   "previsionnel.un-budget-previsionnel-pense-pour": [
-    "Un budget prévisionnel pensé pour la réalité",
-    "A forecast budget designed for real life",
+    "Un prévisionnel simple à lire",
+    "A forecast that is simple to read",
   ],
   "previsionnel.pas-de-configuration-complexe-vous": [
-    "Pas de configuration complexe. Vous ajoutez vos dépenses planifiées au fil de l'eau, et Stateri fait le reste.",
-    "No complex setup. You add your planned expenses as you go, and Stateri does the rest.",
+    "Peu de réglages : votre budget, vos opérations récurrentes, et ce que vous ajoutez. Stateri fait le reste.",
+    "Few settings: your budget, your recurring operations, and what you add. Stateri does the rest.",
   ],
   "previsionnel.instantane": [
     "Instantané",
     "Instant",
   ],
   "previsionnel.la-projection-se-recalcule-a": [
-    "La projection se recalcule à chaque ligne ajoutée ou modifiée — sans rechargement.",
-    "The projection is recalculated with every line added or edited — with no reload.",
+    "La projection se recalcule à chaque ligne ajoutée ou modifiée, sans rechargement.",
+    "The forecast is recalculated with every line added or edited, with no reload.",
   ],
-  "previsionnel.100-prive": [
-    "100 % privé",
-    "100% private",
+  "previsionnel.sans-banque": [
+    "Sans connexion bancaire",
+    "No bank connection",
   ],
-  "previsionnel.vos-previsions-sont-stockees-sur": [
-    "Vos prévisions sont stockées sur votre Google Drive, comme toutes vos données Stateri.",
-    "Your forecasts are stored on your Google Drive, like all your Stateri data.",
+  "previsionnel.sans-banque-texte": [
+    "Le calcul se fait sur votre appareil, à partir de ce que vous saisissez ou importez. Vos dépenses, vos comptes et votre patrimoine ne sont jamais envoyés à Stateri.",
+    "The calculation runs on your device, from what you enter or import. Your expenses, your accounts and your net worth are never sent to Stateri.",
   ],
   "previsionnel.sur-mobile": [
-    "Sur mobile",
-    "On mobile",
+    "Sur téléphone et sur ordinateur",
+    "On phone and on computer",
   ],
   "previsionnel.accessible-depuis-l-onglet-prevision": [
-    "Accessible depuis l'onglet \"Prévisionnel\" de l'app installée sur votre téléphone.",
-    "Available from the \"Forecast\" tab of the app installed on your phone.",
+    "Dans l'onglet « Prévisionnel » sur téléphone, dans le menu à gauche sur ordinateur.",
+    "In the “Forecast” tab on a phone, in the left-hand menu on a computer.",
   ],
   "previsionnel.finis-les-fins-de-mois": [
     "Finis les fins de mois à l'aveugle",
-    "No more blind month-ends",
+    "No more flying blind at the end of the month",
   ],
   "previsionnel.anticipez-planifiez-maitrisez": [
     "Anticipez. Planifiez. <em style=\"font-style:italic; color:var(--accent);\">Maîtrisez.</em>",
-    "Anticipate. Plan. <em style=\"font-style:italic; color:var(--accent);\">Master it.</em>",
+    "Anticipate. Plan. <em style=\"font-style:italic; color:var(--accent);\">Stay in control.</em>",
   ],
   "previsionnel.installez-stateri-ouvrez-l-onglet": [
-    "Installez Stateri, ouvrez l'onglet Prévisionnel, et planifiez votre mois en quelques minutes. Données 100% privées sur votre Drive.",
-    "Install Stateri, open the Forecast tab, and plan your month in a few minutes. 100% private data on your Drive.",
+    "Installez Stateri, ouvrez le Prévisionnel et voyez votre mois en quelques minutes. Vos données financières ne sont jamais envoyées à Stateri.",
+    "Install Stateri, open the Forecast and see your month in a few minutes. Your financial data is never sent to Stateri.",
   ],
 };
