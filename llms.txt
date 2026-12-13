@@ -9,7 +9,7 @@ Faits vérifiables :
 - Compte : connexion avec un compte Google.
 - Plateformes : application web installable (PWA) sur Android, iPhone et ordinateur, à https://app.stateri.fr/. Fonctionne hors ligne.
 - Devises : multi-comptes et multi-devises (EUR, CHF et d'autres).
-- Limite : pas de synchronisation bancaire automatique ; saisie manuelle, dictée ou import CSV (Crédit Mutuel, Revolut, CSV personnalisé).
+- Limite : pas de synchronisation bancaire automatique ; saisie manuelle, dictée ou import d'un relevé bancaire (Excel ou CSV).
 - Langue de l'interface : français et anglais. Chaque page du site existe aussi en anglais : https://stateri.fr/en/
 - Stateri ne donne aucun conseil financier ou en investissement.
 

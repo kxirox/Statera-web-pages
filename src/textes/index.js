@@ -90,8 +90,8 @@ export default {
     "Stateri is a personal budget and net worth app in French and English, where <strong>all core features are free</strong> and your <strong>financial data stays on your device</strong>. Stateri neither receives nor stores your transactions, balances or investments. It shows where your money goes and what you own. You can back up to <strong>your own Google Drive</strong>. It handles several accounts and currencies (euros, Swiss francs), works offline and opens in the browser, no installation needed.",
   ],
   "index.pour-qui-pour-celles-et": [
-    "Pour qui ? Pour celles et ceux qui veulent suivre leur budget sans confier leurs données à une entreprise. Le compromis : pas de synchronisation bancaire automatique, on saisit ou on importe un fichier CSV.",
-    "Who is it for? For people who want to track their budget without handing their data to a company. The trade-off: no automatic bank sync, you enter transactions or import a CSV file.",
+    "Pour qui ? Pour celles et ceux qui veulent suivre leur budget sans confier leurs données à une entreprise. Le compromis : pas de synchronisation bancaire automatique, on saisit ou on importe un fichier Excel ou CSV.",
+    "Who is it for? For people who want to track their budget without handing their data to a company. The trade-off: no automatic bank sync, you enter transactions or import an Excel or CSV file.",
   ],
   "index.application-de-budget-privee-les": [
     "<a href=\"application-budget-privee.html\">Application de budget privée : les faits →</a> &nbsp;·&nbsp; <a href=\"comparatif.html\">Comparatif honnête →</a>",
