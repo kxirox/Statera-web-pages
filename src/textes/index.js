@@ -30,8 +30,8 @@ export default {
     "Stateri — Manage your budget. Your data stays with you.",
   ],
   "index.stateri-est-une-app-de": [
-    "Stateri est une app de budget qui garde vos transactions sur votre appareil, sans jamais les envoyer à Stateri. Sauvegarde sur votre propre Google Drive. Multi-compte, multi-devise, investissements.",
-    "Stateri is a budget app that keeps your transactions on your device and never sends them to Stateri. Backup to your own Google Drive. Multi-account, multi-currency, investments.",
+    "Stateri est une app de budget et de patrimoine qui garde vos transactions sur votre appareil, sans jamais les envoyer à Stateri. Sauvegarde sur votre propre Google Drive. Multi-compte, multi-devise, investissements.",
+    "Stateri is a budget and net worth app that keeps your transactions on your device and never sends them to Stateri. Backup to your own Google Drive. Multi-account, multi-currency, investments.",
   ],
   "index.application-de-budget-gratuite-vos": [
     "Application de budget gratuite : vos données financières restent sur votre appareil, sauvegarde dans votre propre Google Drive.",
@@ -86,8 +86,8 @@ export default {
     "What is Stateri?",
   ],
   "index.stateri-est-une-application-de": [
-    "Stateri est une application de budget personnel en français et en anglais, dont <strong>toutes les fonctionnalités de base sont gratuites</strong> et dont les <strong>données financières restent sur votre appareil</strong>. Stateri ne reçoit ni ne stocke vos transactions, vos soldes ou vos investissements. Vous pouvez sauvegarder dans <strong>votre propre Google Drive</strong>. Elle gère plusieurs comptes et plusieurs devises (euros, francs suisses), fonctionne hors ligne et s'ouvre dans le navigateur, sans installation.",
-    "Stateri is a personal budget app in French and English, where <strong>all core features are free</strong> and your <strong>financial data stays on your device</strong>. Stateri neither receives nor stores your transactions, balances or investments. You can back up to <strong>your own Google Drive</strong>. It handles several accounts and currencies (euros, Swiss francs), works offline and opens in the browser, no installation needed.",
+    "Stateri est une application de budget personnel et de patrimoine, en français et en anglais, dont <strong>toutes les fonctionnalités de base sont gratuites</strong> et dont les <strong>données financières restent sur votre appareil</strong>. Stateri ne reçoit ni ne stocke vos transactions, vos soldes ou vos investissements. Elle montre où part votre argent et ce que vous possédez. Vous pouvez sauvegarder dans <strong>votre propre Google Drive</strong>. Elle gère plusieurs comptes et plusieurs devises (euros, francs suisses), fonctionne hors ligne et s'ouvre dans le navigateur, sans installation.",
+    "Stateri is a personal budget and net worth app in French and English, where <strong>all core features are free</strong> and your <strong>financial data stays on your device</strong>. Stateri neither receives nor stores your transactions, balances or investments. It shows where your money goes and what you own. You can back up to <strong>your own Google Drive</strong>. It handles several accounts and currencies (euros, Swiss francs), works offline and opens in the browser, no installation needed.",
   ],
   "index.pour-qui-pour-celles-et": [
     "Pour qui ? Pour celles et ceux qui veulent suivre leur budget sans confier leurs données à une entreprise. Le compromis : pas de synchronisation bancaire automatique, on saisit ou on importe un fichier CSV.",
