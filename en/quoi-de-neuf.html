@@ -168,7 +168,7 @@
       "about": {
         "@id": "https://stateri.fr/en/#app"
       },
-      "dateModified": "2026-12-06"
+      "dateModified": "2027-01-01"
     }
   ]
 }
@@ -228,6 +228,18 @@
     .footer-logo .logo-mark { width: 24px; height: 24px; }
     .page-hero { animation: none; }
 
+    /* ===== Vous nous l'avez dit ===== */
+    .retours { background: var(--accent-light); border: 1px solid var(--border); border-radius: 18px; padding: 1.4rem; margin-bottom: 2.4rem; }
+    .retours-tete { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.6rem; }
+    .retours-tete img { width: 52px; height: auto; flex: none; }
+    .retours-tete h2 { font-size: 1.75rem; line-height: 1.15; }
+    .retours-tete p { font-size: 0.95rem; color: var(--ink-2); margin: 0; }
+    .retour { background: #fffdf8; border: 1px solid var(--border); border-radius: 14px; padding: 1rem 1.1rem; margin-top: 0.7rem; }
+    .retour .dit { font-family: var(--font-display); font-style: italic; font-size: 1.3rem; line-height: 1.25; }
+    .retour .fait { font-size: 0.97rem; color: var(--ink-2); margin: 0.35rem 0 0; }
+    .retour-puces { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 0.6rem; }
+    .retour-puces .pastille { margin: 0; letter-spacing: 0; text-transform: none; font-size: 0.76rem; }
+    .retours-ecrire { display: inline-flex; align-items: center; min-height: 44px; margin-top: 1rem; padding: 0 20px; border-radius: 99px; border: 1px solid var(--accent); color: var(--accent); font-weight: 600; font-size: 0.92rem; text-decoration: none; }
     /* ===== Journal des versions (SITE-14) ===== */
     .frise { margin-top: 0.5rem; border-left: 2px solid var(--border); padding-left: 1.8rem; display: flex; flex-direction: column; gap: 1.6rem; }
     .version { position: relative; background: #fffdf8; border: 1px solid var(--border); border-radius: 4px; padding: 1.4rem 1.5rem 1.2rem; }
@@ -269,13 +281,34 @@
   <div>
     <div class="hero-eyebrow">News · Changelog</div>
     <h1>What's new<br /><em>in Stateri?</em></h1>
-    <p class="lead">The version log, from the most recent to the oldest. Last updated: December 6, 2026.</p>
+    <p class="lead">The version log, from the most recent to the oldest. Last updated: January 1, 2027.</p>
     <p>Stateri remains an app whose financial data stays on your device. This page only lists what is already available.</p>
   </div>
 </div>
 
 <div class="content-section">
   <div class="section-inner">
+    <section class="retours" aria-labelledby="retours-titre">
+      <div class="retours-tete">
+        <img src="/mascot-satisfied.png" alt="" width="52" height="78" decoding="async" />
+        <div>
+          <h2 id="retours-titre">You told us</h2>
+          <p>Your feedback, and what we did with it.</p>
+        </div>
+      </div>
+      <article class="retour">
+        <p class="dit">A French LDD savings account was counted as a checking account.</p>
+        <p class="fait">It is now filed under savings. And you can set the kind of each account.</p>
+        <div class="retour-puces"><span class="pastille p-nouveau">Done on the web</span><span class="pastille p-corrige">Coming to the app: 1.1.3</span></div>
+      </article>
+      <article class="retour">
+        <p class="dit">The subcategory chart ignored the "My share" filter.</p>
+        <p class="fait">It now follows "My share" and "Actual spending".</p>
+        <div class="retour-puces"><span class="pastille p-nouveau">Done on the web</span><span class="pastille p-corrige">Coming to the app: 1.1.3</span></div>
+      </article>
+      <a class="retours-ecrire" href="feedback.html">Tell us something</a>
+    </section>
+
     <div class="frise">
 
       <section class="version actuelle">

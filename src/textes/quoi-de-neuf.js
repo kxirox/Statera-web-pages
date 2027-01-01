@@ -22,8 +22,8 @@ export default {
     "What's new<br /><em>in Stateri?</em>",
   ],
   "quoi-de-neuf.les-evolutions-de-l-application": [
-    "Le journal des versions, de la plus récente à la plus ancienne. Dernière mise à jour : 6 décembre 2026.",
-    "The version log, from the most recent to the oldest. Last updated: December 6, 2026.",
+    "Le journal des versions, de la plus récente à la plus ancienne. Dernière mise à jour : 1er janvier 2027.",
+    "The version log, from the most recent to the oldest. Last updated: January 1, 2027.",
   ],
   "quoi-de-neuf.stateri-reste-une-application-dont": [
     "Stateri reste une application dont les données financières restent sur votre appareil. Cette page ne liste que ce qui est déjà disponible.",
@@ -188,5 +188,41 @@ export default {
   "quoi-de-neuf.prochaine": [
     "La prochaine version arrivera ici dès qu'elle sera sur le Play Store. Rien n'est annoncé avant.",
     "The next version will appear here as soon as it is on the Play Store. Nothing is announced before.",
+  ],
+  "quoi-de-neuf.retours-titre": [
+    "Vous nous l'avez dit",
+    "You told us",
+  ],
+  "quoi-de-neuf.retours-sous": [
+    "Vos remarques, et ce qu'on en a fait.",
+    "Your feedback, and what we did with it.",
+  ],
+  "quoi-de-neuf.retour-1-dit": [
+    "Un livret LDD était compté dans les comptes courants.",
+    "A French LDD savings account was counted as a checking account.",
+  ],
+  "quoi-de-neuf.retour-1-fait": [
+    "Il est rangé dans l'épargne. Et vous choisissez le genre de chaque compte.",
+    "It is now filed under savings. And you can set the kind of each account.",
+  ],
+  "quoi-de-neuf.retour-2-dit": [
+    "Le graphique des sous-catégories ignorait le filtre « Ma part ».",
+    "The subcategory chart ignored the \"My share\" filter.",
+  ],
+  "quoi-de-neuf.retour-2-fait": [
+    "Il suit maintenant « Ma part » et « Dépenses réelles ».",
+    "It now follows \"My share\" and \"Actual spending\".",
+  ],
+  "quoi-de-neuf.retour-web": [
+    "Fait sur le web",
+    "Done on the web",
+  ],
+  "quoi-de-neuf.retour-appli-113": [
+    "Bientôt dans l'appli : 1.1.3",
+    "Coming to the app: 1.1.3",
+  ],
+  "quoi-de-neuf.retours-ecrire": [
+    "Nous dire quelque chose",
+    "Tell us something",
   ],
 };
